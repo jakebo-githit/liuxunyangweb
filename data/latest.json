@@ -1,64 +1,50 @@
 {
-  "updatedAt": "2026-11-28T08:56:20.519Z",
+  "updatedAt": "2026-11-29T08:46:00.069Z",
   "topics": {
-    "htn_kidney": [
-      {
-        "title": "Nephrinuria as a marker of podocyte dysfunction in hypertensive nephropathy: relationship with renal functional reserve and changes during renin-angiotensin system blockade.",
-        "journal": "Frontiers in nephrology",
-        "pubDate": "2026",
-        "studyType": "Journal Article",
-        "authors": "Zokirov V, Tillakobilov I, Isroilov I",
-        "zhSummary": "该文聚焦高血压肾病，属于临床研究（样本量约为 17）。核心观点：该英文报道关注最新动态：Hypertensive kidney injury is often detected late by conventional markers.... 临床提示：该英文报道关注最新动态：Urinary nephrin excretion (nephrinuria) reflects podocyte injury and may help id...",
-        "abstract": "Hypertensive kidney injury is often detected late by conventional markers. Urinary nephrin excretion (nephrinuria) reflects podocyte injury and may help identify renal involvement in essential hypertension. In this prospective, single-centre study, 60 adults with essential hypertension (20 per 2018 ESC/ESH stage, I-III; 20 men, 40 women) were assessed at baseline and after 6 months of antihypertensive treatment based on renin-angiotensin system (RAS) blockade (enalapril, n = 17; azilsartan, n = 43; add-on eplerenone, n = 21). Urinary nephrin, serum TGF-β1, VEGF-A and aldosterone, cystatin C-based eGFR, renal functional reserve (RFR; protein-loading test), 24-h albuminuria, echocardiography a...",
-        "pmid": "43100632",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43100632/",
-        "doiUrl": "https://doi.org/10.3389/fneph.2026.1928627",
-        "url": "https://doi.org/10.3389/fneph.2026.1928627"
-      }
-    ],
+    "htn_kidney": [],
     "portal_hypertension": []
   },
   "news": {
     "world": [
       {
-        "titleZh": "该英文报道关注最新动态：Spanish PM and rivals rally supporters in final pitch for votes...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Spanish PM and rivals rally supporters in final pitch for votes...”。核心要点：该英文报道关注最新动态：Prime Minister Pedro Sánchez wants to defy the polls, and his main r...",
+        "titleZh": "该英文报道关注最新动态：Israeli leadership rivals to hold critical talks to break election deadlock...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Israeli leadership rivals to hold critical talks to break election deadlock...”。核心要点：该英文报道关注最新动态：Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot,...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Fri, 27 Nov 2026 21:55:53 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sun, 29 Nov 2026 07:19:21 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC...”。核心要点：该英文报道关注最新动态：The headquarters of Halk TV were raided last month, the latest in a ...",
+        "titleZh": "该英文报道关注最新动态：'They just kept killing': Ex-president's murder trial to re-open memories of vio...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：'They just kept killing': Ex-president's murder trial to re-open memories of vio...”。核心要点：该英文报道关注最新动态：It offers thousands of victims of Rodrigo Duterte's anti-drug campai...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sat, 28 Nov 2026 04:13:45 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sat, 28 Nov 2026 23:14:55 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Eight killed in Peruvian military helicopter crash...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Eight killed in Peruvian military helicopter crash...”。核心要点：该英文报道关注最新动态：The pilot was the sole survivor of the crash during a rescue mission...",
+        "titleZh": "该英文报道关注最新动态：Spaniards vote in general election with PM Sanchez in tight race...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Spaniards vote in general election with PM Sanchez in tight race...”。核心要点：该英文报道关注最新动态：The prime minister called a snap election after MPs rejected planned...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sat, 28 Nov 2026 04:19:16 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sun, 29 Nov 2026 08:04:28 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：'Poison seller' Kenneth Law apologises in court to the families of his victims...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：'Poison seller' Kenneth Law apologises in court to the families of his victims...”。核心要点：该英文报道关注最新动态：The Canadian man, who pleaded guilty to 14 counts of aiding and abet...",
+        "titleZh": "该英文报道关注最新动态：Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty...”。核心要点：该英文报道关注最新动态：But the ruling DPP, a party which Beijing views as separatists, won ...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sat, 28 Nov 2026 00:56:55 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sun, 29 Nov 2026 02:17:31 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Australian wrestler Bronson Reed dies aged 38, WWE says...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Australian wrestler Bronson Reed dies aged 38, WWE says...”。核心要点：该英文报道关注最新动态：Tributes have flooded in for the 38-year-old Australian who is survi...",
+        "titleZh": "该英文报道关注最新动态：Google halts 'illegal construction' of Belgian AI data centre...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Google halts 'illegal construction' of Belgian AI data centre...”。核心要点：该英文报道关注最新动态：The legal row comes as global backlash against data centres grows ov...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sat, 28 Nov 2026 07:31:14 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sun, 29 Nov 2026 02:28:05 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
