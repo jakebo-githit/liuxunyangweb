@@ -1,92 +1,106 @@
 {
-  "updatedAt": "2026-11-30T09:53:18.087Z",
+  "updatedAt": "2026-12-01T17:24:12.548Z",
   "topics": {
-    "htn_kidney": [],
+    "htn_kidney": [
+      {
+        "title": "Nonsurgical Management of Postpartum Arterial Mesenteric Thrombosis: An Exceptional Outcome.",
+        "journal": "Cureus",
+        "pubDate": "2026 Oct",
+        "studyType": "Case Reports / Journal Article",
+        "authors": "Lafquir J, El Mangoub F, Bouya MS",
+        "zhSummary": "该文聚焦高血压肾病，属于病例研究。核心观点：该英文报道关注最新动态：Acute arterial mesenteric ischemia is exceptional in the postpartum period, and ... 临床提示：该英文报道关注最新动态：We report the case of a 37-year-old woman with hypertensive nephropathy and chro...",
+        "abstract": "Acute arterial mesenteric ischemia is exceptional in the postpartum period, and the few published cases mainly describe proximal occlusions of the superior mesenteric artery with a poor prognosis. We report the case of a 37-year-old woman with hypertensive nephropathy and chronic kidney disease who underwent cesarean delivery at 38 weeks of gestation for superimposed preeclampsia. On postpartum day 15, eight days after discontinuation of enoxaparin thromboprophylaxis, she presented with sudden abdominal pain out of proportion to the physical findings, severe high anion gap metabolic acidosis, and acute-on-chronic kidney injury (creatinine clearance 18.7 mL/min). Computed tomography angiograp...",
+        "pmid": "43115531",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43115531/",
+        "doiUrl": "https://doi.org/10.7759/cureus.118875",
+        "url": "https://doi.org/10.7759/cureus.118875"
+      }
+    ],
     "portal_hypertension": []
   },
   "news": {
     "world": [
       {
-        "titleZh": "该英文报道关注最新动态：Spain's far right eyeing role in power for first time in 51 years...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Spain's far right eyeing role in power for first time in 51 years...”。核心要点：该英文报道关注最新动态：Spain's People's Party and the far-right Vox party are on track to h...",
+        "titleZh": "该英文报道关注最新动态：Jensen Huang tells US Congress he doesn't believe he gave sensitive information ...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Jensen Huang tells US Congress he doesn't believe he gave sensitive information ...”。核心要点：该英文报道关注最新动态：The Nvidia CEO is facing questions from members of two congressional...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 30 Nov 2026 06:03:19 GMT",
-        "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 01 Dec 2026 17:00:47 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Kim Jong Un to visit China, says state media...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Kim Jong Un to visit China, says state media...”。核心要点：该英文报道关注最新动态：This trip would mark Kim's second meeting with Xi this year, followi...",
+        "titleZh": "该英文报道关注最新动态：Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusti...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusti...”。核心要点：该英文报道关注最新动态：Two churches are damaged, one heavily, with attackers leaving graffi...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 30 Nov 2026 06:37:43 GMT",
+        "publishedAt": "Tue, 01 Dec 2026 13:46:27 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "该英文报道关注最新动态：China's Xi vows 'firm support' to Kim on first day of North Korean leader's stat...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：China's Xi vows 'firm support' to Kim on first day of North Korean leader's stat...”。核心要点：该英文报道关注最新动态：This marks Kim's second meeting with Xi Jinping this year, after Xi'...",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Tue, 01 Dec 2026 12:57:05 GMT",
         "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Chile arrests 14 French athletes for allegedly desecrating archaeological site...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Chile arrests 14 French athletes for allegedly desecrating archaeological site...”。核心要点：该英文报道关注最新动态：The Atacama Giant, which lies in a protected area of the Atacama Des...",
+        "titleZh": "该英文报道关注最新动态：Modi government's bills to expand parliament clear first hurdle...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Modi government's bills to expand parliament clear first hurdle...”。核心要点：该英文报道关注最新动态：The bills have been passed in the parliament's lower House and will ...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 30 Nov 2026 06:29:34 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 01 Dec 2026 13:35:54 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Musetti leads Italy to fourth straight Davis Cup...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Musetti leads Italy to fourth straight Davis Cup...”。核心要点：该英文报道关注最新动态：Italy extend their extraordinary recent Davis Cup dominance by beati...",
+        "titleZh": "该英文报道关注最新动态：Spain's vote-winner vows to govern but not cling to power at all costs...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Spain's vote-winner vows to govern but not cling to power at all costs...”。核心要点：该英文报道关注最新动态：The conservatives won Sunday's elections but cannot form a majority ...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sun, 29 Nov 2026 23:53:23 GMT",
-        "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "该英文报道关注最新动态：About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say...”。核心要点：该英文报道关注最新动态：The large influx of migrants over the weekend has been the most diff...",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Sun, 29 Nov 2026 17:36:28 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 01 Dec 2026 15:36:57 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
       {
-        "titleZh": "该英文报道关注最新动态：Chancellor to advise households to consider fixing energy prices ahead of Januar...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Chancellor to advise households to consider fixing energy prices ahead of Januar...”。核心要点：该英文报道关注最新动态：John Healey's rare intervention comes ahead of a substantial increas...",
+        "titleZh": "该英文报道关注最新动态：Jensen Huang tells US Congress he doesn't believe he gave sensitive information ...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Jensen Huang tells US Congress he doesn't believe he gave sensitive information ...”。核心要点：该英文报道关注最新动态：The Nvidia CEO is facing questions from members of two congressional...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 30 Nov 2026 09:13:09 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 01 Dec 2026 17:00:47 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Did Jensen Huang threaten national security? Questions Nvidia's boss must answer...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Did Jensen Huang threaten national security? Questions Nvidia's boss must answer...”。核心要点：该英文报道关注最新动态：The reinstated boss of the AI chipmaking company will be grilled by ...",
+        "titleZh": "该英文报道关注最新动态：Ford to end car production in Germany after more than 100 years...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Ford to end car production in Germany after more than 100 years...”。核心要点：该英文报道关注最新动态：The carmaker plans to stop making cars at its factory in Cologne, be...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 30 Nov 2026 09:38:19 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 01 Dec 2026 13:54:09 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Graduates from poor backgrounds earn £6,000 a year less over their careers, thin...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Graduates from poor backgrounds earn £6,000 a year less over their careers, thin...”。核心要点：该英文报道关注最新动态：Less privileged graduates face a 13% pay penalty ten years after lea...",
+        "titleZh": "该英文报道关注最新动态：Discount retailer Poundstretcher up for sale, boss tells staff...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Discount retailer Poundstretcher up for sale, boss tells staff...”。核心要点：该英文报道关注最新动态：The discount chain has been put on the market just days after the co...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 30 Nov 2026 00:02:13 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 01 Dec 2026 17:05:06 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Are you paying too much tax? Here's how to check...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Are you paying too much tax? Here's how to check...”。核心要点：该英文报道关注最新动态：Millions of people will receive their tax code digitally rather than...",
+        "titleZh": "该英文报道关注最新动态：How Nvidia became a money-making machine worth trillions...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：How Nvidia became a money-making machine worth trillions...”。核心要点：该英文报道关注最新动态：In just a few years, the chipmaker has grown to become one of the wo...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 30 Nov 2026 09:33:20 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 01 Dec 2026 10:22:28 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：'My blood was boiling' - AI photos of broken items used in refund claims against...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：'My blood was boiling' - AI photos of broken items used in refund claims against...”。核心要点：该英文报道关注最新动态：It can be difficult for businesses to call out suspected use of AI i...",
+        "titleZh": "该英文报道关注最新动态：Thames Water's lenders submit last ditch rescue plan...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Thames Water's lenders submit last ditch rescue plan...”。核心要点：该英文报道关注最新动态：The lenders offer to write off 40% of Thames Water's £17bn debt, inj...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 30 Nov 2026 06:07:45 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 01 Dec 2026 10:46:08 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
