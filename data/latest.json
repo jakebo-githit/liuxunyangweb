@@ -1,106 +1,132 @@
 {
-  "updatedAt": "2026-12-07T09:50:05.115Z",
+  "updatedAt": "2026-12-08T11:51:43.342Z",
   "topics": {
     "htn_kidney": [],
     "portal_hypertension": [
       {
-        "title": "Two-stage partial attenuation of a side-to-side portocaval extrahepatic portosystemic shunt in a dog using cerebral aneurysm clips.",
-        "journal": "Australian veterinary journal",
-        "pubDate": "2026 Dec 6",
-        "studyType": "Case Reports / Journal Article",
-        "authors": "Osaka F, Yamashiro N, Asano K",
-        "zhSummary": "该文聚焦门静脉高压症，属于病例研究。核心观点：该英文报道关注最新动态：In this case report, staged partial attenuation of a side-to-side portocaval ext... 临床提示：该英文报道关注最新动态：A 6-month-old entire female Golden Retriever was referred for evaluation of a su...",
-        "abstract": "In this case report, staged partial attenuation of a side-to-side portocaval extrahepatic portosystemic shunt was achieved using cerebral aneurysm clips (CACs). A 6-month-old entire female Golden Retriever was referred for evaluation of a suspected portosystemic shunt. At presentation, blood tests revealed mild microcytic, nonregenerative anaemia, increased liver enzyme activity, hyperammonaemia (311 μg/dL) and hypoalbuminaemia (1.7 g/dL). Computed tomography angiography (CTA) identified an approximately 20 mm-wide side-to-side communication between the portal vein and prehepatic caudal vena cava. The portal vein cranial to the communication was poorly defined. During the initial surgery, co...",
-        "pmid": "43144813",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43144813/",
-        "doiUrl": "https://doi.org/10.1111/avj.70177",
-        "url": "https://doi.org/10.1111/avj.70177"
+        "title": "Multimodal Ultrasound and Photoacoustic Imaging for Longitudinal Assessment of Liver Fibrosis, Vascular Remodeling, and Tissue Oxygenation.",
+        "journal": "Ultrasound in medicine & biology",
+        "pubDate": "2026 Dec 7",
+        "studyType": "Journal Article",
+        "authors": "Karmacharya MB, Sultan LR, Sehgal CM",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：Liver fibrosis and its late-stage cirrhosis are pathologic outcomes of chronic l... 临床提示：该英文报道关注最新动态：These arise from sustained hepatic injury, leading to hepatic stellate cell acti...",
+        "abstract": "Liver fibrosis and its late-stage cirrhosis are pathologic outcomes of chronic liver diseases. These arise from sustained hepatic injury, leading to hepatic stellate cell activation, extracellular matrix deposition, sinusoidal capillarization, vascular remodeling, and altered tissue oxygenation. This study aimed to develop a noninvasive multimodal ultrasound platform for the longitudinal assessment of the structural, hemodynamic, perfusional, and oxygenation changes that occur during fibrosis progression. Liver fibrosis was induced in rats by administering diethylnitrosamine in drinking water (0.01% v/v). The animals underwent 13 weeks of longitudinal imaging using B-mode, M-mode, contrast-e...",
+        "pmid": "43149394",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43149394/",
+        "doiUrl": "https://doi.org/10.1016/j.ultrasmedbio.2026.11.005",
+        "url": "https://doi.org/10.1016/j.ultrasmedbio.2026.11.005"
+      },
+      {
+        "title": "Chronic extrahepatic portal vein obstruction with recurrent esophagogastric variceal bleeding associated with a JAK2-positive myeloproliferative process: A case report.",
+        "journal": "Medicine",
+        "pubDate": "2026 Dec 4",
+        "studyType": "Journal Article",
+        "authors": "Alosh N, Nasra AB, Hammad A",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：Myeloproliferative neoplasms are recognized causes of splanchnic venous thrombos... 临床提示：该英文报道关注最新动态：Myeloproliferative neoplasms are recognized causes of splanchnic venous thrombos...",
+        "abstract": "Chronic extrahepatic portal vein obstruction is an important cause of non-cirrhotic portal hypertension. Myeloproliferative neoplasms are recognized causes of splanchnic venous thrombosis, but portal hypertension, hypersplenism, bleeding, and nutritional deficiencies may obscure the peripheral blood abnormalities that usually suggest an underlying myeloproliferative disorder. A 41-year-old man with portal hypertension diagnosed during gastrointestinal bleeding in 2016 and previous esophageal variceal band ligation in 2020 presented with recurrent hematemesis, melena, epigastric pain, somnolence, and confusion. Endoscopy showed large esophageal varices with high-risk stigmata and an isolated ...",
+        "pmid": "43150525",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43150525/",
+        "doiUrl": "https://doi.org/10.1097/MD.0000000000051848",
+        "url": "https://doi.org/10.1097/MD.0000000000051848"
+      },
+      {
+        "title": "Diagnostic value of the Baveno VII criteria for predicting esophageal varices in patients with compensated advanced chronic liver disease: A hospital-based cross-sectional study.",
+        "journal": "Journal of postgraduate medicine",
+        "pubDate": "2026 Dec 2",
+        "studyType": "Journal Article",
+        "authors": "Ansil M, Singhai A, Gayathri PK",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：Upper gastrointestinal endoscopy (UGIE) remains the gold standard for detecting ... 临床提示：该英文报道关注最新动态：This study evaluated the diagnostic accuracy of the Baveno VII criteria for pred...",
+        "abstract": "Portal hypertension is the principal determinant of adverse outcomes in patients with compensated advanced chronic liver disease (cACLD). Upper gastrointestinal endoscopy (UGIE) remains the gold standard for detecting esophageal varices but is invasive and often unnecessary in low-risk patients. The Baveno VII consensus recommends a noninvasive strategy combining liver stiffness measurement (LSM) and platelet count to identify patients who can safely defer screening endoscopy. However, validation in Indian patients with heterogeneous etiologies remains limited. This study evaluated the diagnostic accuracy of the Baveno VII criteria for predicting high-risk esophageal varices in patients with...",
+        "pmid": "43146667",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43146667/",
+        "doiUrl": "https://doi.org/10.4103/jpgm.jpgm_693_26",
+        "url": "https://doi.org/10.4103/jpgm.jpgm_693_26"
       }
     ]
   },
   "news": {
     "world": [
       {
-        "titleZh": "该英文报道关注最新动态：Eisenkot says he has formed a government to replace Netanyahu as Israeli PM...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Eisenkot says he has formed a government to replace Netanyahu as Israeli PM...”。核心要点：该英文报道关注最新动态：The former military chief said he had no choice but to form an \"emer...",
+        "titleZh": "极右翼自第二次世界大战以来首次在德国掌权",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“极右翼自第二次世界大战以来首次在德国掌权”。核心要点：反对者曾试图阻止德国选择党在萨克森-安哈特州组建第一个地区政府。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 07 Dec 2026 09:34:52 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 08 Dec 2026 11:42:25 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Zelensky warns UK that Russia 'hates you'...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Zelensky warns UK that Russia 'hates you'...”。核心要点：该英文报道关注最新动态：During a visit to the UK Ukraine's president says Russia will increa...",
+        "titleZh": "阿萨德执政两年后，叙利亚的乐观主义让位于现实主义",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“阿萨德执政两年后，叙利亚的乐观主义让位于现实主义”。核心要点：它可能更加稳定和安全，但许多叙利亚人表示，现在的生活比阿萨德统治时期更加困难。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 07 Dec 2026 07:41:57 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 08 Dec 2026 05:53:15 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Fighter jet downed near Hormuz was 'friendly fire' incident, US military says...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Fighter jet downed near Hormuz was 'friendly fire' incident, US military says...”。核心要点：该英文报道关注最新动态：The pilot ejected and was rescued by a drone boat after the F-16 fig...",
+        "titleZh": "如果美国政府关门，五角大楼准备从欧洲撤军并停止对乌克兰的援助",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“如果美国政府关门，五角大楼准备从欧洲撤军并停止对乌克兰的援助”。核心要点：此举旨在向民主党和共和党施压，要求其在 12 月 11 日最后期限之前就预算达成协议。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 07 Dec 2026 00:45:21 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 08 Dec 2026 10:21:37 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：New 23-hour-a-day Wall Street trading kicks off in Asia...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：New 23-hour-a-day Wall Street trading kicks off in Asia...”。核心要点：该英文报道关注最新动态：Investors in key Asian financial hubs can now more easily trade US s...",
+        "titleZh": "高级律师告诉国会，英伟达与中国达成“非公开”协议",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“高级律师告诉国会，英伟达与中国达成“非公开”协议”。核心要点：英伟达总法律顾问蒂姆·泰特被问及该公司在收购一家以色列公司时同意的条款。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 07 Dec 2026 04:25:00 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 08 Dec 2026 10:17:17 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：New Yorkers march to honour immigrant chef killed in subway attack...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：New Yorkers march to honour immigrant chef killed in subway attack...”。核心要点：该英文报道关注最新动态：Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding ...",
+        "titleZh": "朝鲜人被告知使用应用程序为军舰捐款",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“朝鲜人被告知使用应用程序为军舰捐款”。核心要点：报道称，朝鲜于 1974 年正式结束了税收制度，但政府征收筹款捐款。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 07 Dec 2026 09:27:38 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 08 Dec 2026 04:19:33 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
       {
-        "titleZh": "华尔街新的一天 23 小时交易在亚洲启动",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“华尔街新的一天 23 小时交易在亚洲启动”。核心要点：亚洲主要金融中心的投资者现在可以在工作日更轻松地交易美国股票。",
+        "titleZh": "高级律师告诉国会，英伟达与中国达成“非公开”协议",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“高级律师告诉国会，英伟达与中国达成“非公开”协议”。核心要点：英伟达总法律顾问蒂姆·泰特被问及该公司在收购一家以色列公司时同意的条款。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 07 Dec 2026 04:25:00 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 08 Dec 2026 10:17:17 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "警告：如果更多廉价航空公司倒闭，机票价格将会上涨",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“警告：如果更多廉价航空公司倒闭，机票价格将会上涨”。核心要点：中东冲突引发的燃油成本持续大幅上涨，航空公司正面临困境。",
+        "titleZh": "“敲得大声一点！” - 包裹递送公司面临更严格的规定",
+        "summaryZh": "这是一条金融市场新闻，重点围绕““敲得大声一点！” - 包裹递送公司面临更严格的规定”。核心要点：监管机构 Ofcom 表示，太多客户在包裹递送方面遇到困难。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 07 Dec 2026 09:09:20 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 08 Dec 2026 11:34:47 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "今年十二月减少开支的三种方法",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“今年十二月减少开支的三种方法”。核心要点：坚持预算并不意味着错过机会，三位专家分享了如何控制支出的技巧。",
+        "titleZh": "印度将释放因贸易关税争端而被扣留的散装威士忌",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“印度将释放因贸易关税争端而被扣留的散装威士忌”。核心要点：争论的焦点是散装威士忌进口税率是否应高于瓶装威士忌税率。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 07 Dec 2026 09:11:39 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 08 Dec 2026 11:13:22 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "印度希望成为芯片强国。是什么阻碍了它？",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“印度希望成为芯片强国。是什么阻碍了它？”。核心要点：专家表示，尽管有政府的推动，但赶上台湾或韩国仍需要时间。",
+        "titleZh": "5月起禁止16岁以下青少年使用社交媒体",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“5月起禁止16岁以下青少年使用社交媒体”。核心要点：政府估计大约 200 种服务可能符合禁令标准，包括 YouTube、Facebook、Instagram、Snapchat 和 TikTok。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 07 Dec 2026 00:28:13 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Mon, 07 Dec 2026 22:30:03 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "商务大臣警告不要制定减缓人工智能发展的法律",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“商务大臣警告不要制定减缓人工智能发展的法律”。核心要点：乔纳森·雷诺兹表示，阻碍该行业的进展将导致英国失去获得新车型的机会。",
+        "titleZh": "零售巨头 Woolworths 和澳大利亚邮政遭遇疑似网络攻击",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“零售巨头 Woolworths 和澳大利亚邮政遭遇疑似网络攻击”。核心要点：澳大利亚邮政服务表示，超过 500 万人的数据也在另一次网络攻击中受到损害。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sun, 06 Dec 2026 14:43:37 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 08 Dec 2026 11:35:44 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
