@@ -1,132 +1,119 @@
 {
-  "updatedAt": "2026-12-08T11:51:43.342Z",
+  "updatedAt": "2026-12-09T12:44:19.087Z",
   "topics": {
     "htn_kidney": [],
     "portal_hypertension": [
       {
-        "title": "Multimodal Ultrasound and Photoacoustic Imaging for Longitudinal Assessment of Liver Fibrosis, Vascular Remodeling, and Tissue Oxygenation.",
-        "journal": "Ultrasound in medicine & biology",
-        "pubDate": "2026 Dec 7",
+        "title": "Predictors and outcomes of post-TIPS overt hepatic encephalopathy: prospective randomized controlled trial data.",
+        "journal": "JHEP reports : innovation in hepatology",
+        "pubDate": "2026 Dec 8",
         "studyType": "Journal Article",
-        "authors": "Karmacharya MB, Sultan LR, Sehgal CM",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：Liver fibrosis and its late-stage cirrhosis are pathologic outcomes of chronic l... 临床提示：该英文报道关注最新动态：These arise from sustained hepatic injury, leading to hepatic stellate cell acti...",
-        "abstract": "Liver fibrosis and its late-stage cirrhosis are pathologic outcomes of chronic liver diseases. These arise from sustained hepatic injury, leading to hepatic stellate cell activation, extracellular matrix deposition, sinusoidal capillarization, vascular remodeling, and altered tissue oxygenation. This study aimed to develop a noninvasive multimodal ultrasound platform for the longitudinal assessment of the structural, hemodynamic, perfusional, and oxygenation changes that occur during fibrosis progression. Liver fibrosis was induced in rats by administering diethylnitrosamine in drinking water (0.01% v/v). The animals underwent 13 weeks of longitudinal imaging using B-mode, M-mode, contrast-e...",
-        "pmid": "43149394",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43149394/",
-        "doiUrl": "https://doi.org/10.1016/j.ultrasmedbio.2026.11.005",
-        "url": "https://doi.org/10.1016/j.ultrasmedbio.2026.11.005"
+        "authors": "Leproux A, Haudebourg L, Larrue H",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：由于异质性回顾性研究，TIPS 后明显肝性脑病 (OHE) 的预测因素很难确定，而且其对死亡率的影响也存在争议。 临床提示：本研究旨在确定 TIPS 后 OHE 和严重 OHE (SOHE)（≥ 3 级）的预测因素，并评估其预后价值。",
+        "abstract": "Elective transjugular intrahepatic portosystemic shunt (TIPS) placement increases liver-transplant free survival and reduces further decompensation in cirrhotic patients. Predictive factors of post-TIPS overt hepatic encephalopathy (OHE) are difficult to establish due to heterogeneous retrospective studies, and its impact on mortality is debated. This study aimed to identify predictors of OHE and severe OHE (SOHE) (grade ≥ 3) after TIPS and to assess their prognostic value. This ancillary study used data from a multicenter, double-blind, placebo-controlled trial of rifaximin for preventing OHE (grade ≥2) after elective TIPS. OHE and SOHE were assessed within 1 month, 3 months, and one year. ...",
+        "pmid": "43154395",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43154395/",
+        "doiUrl": "https://doi.org/10.1016/j.jhepr.2026.102124",
+        "url": "https://doi.org/10.1016/j.jhepr.2026.102124"
       },
       {
-        "title": "Chronic extrahepatic portal vein obstruction with recurrent esophagogastric variceal bleeding associated with a JAK2-positive myeloproliferative process: A case report.",
-        "journal": "Medicine",
-        "pubDate": "2026 Dec 4",
-        "studyType": "Journal Article",
-        "authors": "Alosh N, Nasra AB, Hammad A",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：Myeloproliferative neoplasms are recognized causes of splanchnic venous thrombos... 临床提示：该英文报道关注最新动态：Myeloproliferative neoplasms are recognized causes of splanchnic venous thrombos...",
-        "abstract": "Chronic extrahepatic portal vein obstruction is an important cause of non-cirrhotic portal hypertension. Myeloproliferative neoplasms are recognized causes of splanchnic venous thrombosis, but portal hypertension, hypersplenism, bleeding, and nutritional deficiencies may obscure the peripheral blood abnormalities that usually suggest an underlying myeloproliferative disorder. A 41-year-old man with portal hypertension diagnosed during gastrointestinal bleeding in 2016 and previous esophageal variceal band ligation in 2020 presented with recurrent hematemesis, melena, epigastric pain, somnolence, and confusion. Endoscopy showed large esophageal varices with high-risk stigmata and an isolated ...",
-        "pmid": "43150525",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43150525/",
-        "doiUrl": "https://doi.org/10.1097/MD.0000000000051848",
-        "url": "https://doi.org/10.1097/MD.0000000000051848"
-      },
-      {
-        "title": "Diagnostic value of the Baveno VII criteria for predicting esophageal varices in patients with compensated advanced chronic liver disease: A hospital-based cross-sectional study.",
-        "journal": "Journal of postgraduate medicine",
-        "pubDate": "2026 Dec 2",
-        "studyType": "Journal Article",
-        "authors": "Ansil M, Singhai A, Gayathri PK",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：Upper gastrointestinal endoscopy (UGIE) remains the gold standard for detecting ... 临床提示：该英文报道关注最新动态：This study evaluated the diagnostic accuracy of the Baveno VII criteria for pred...",
-        "abstract": "Portal hypertension is the principal determinant of adverse outcomes in patients with compensated advanced chronic liver disease (cACLD). Upper gastrointestinal endoscopy (UGIE) remains the gold standard for detecting esophageal varices but is invasive and often unnecessary in low-risk patients. The Baveno VII consensus recommends a noninvasive strategy combining liver stiffness measurement (LSM) and platelet count to identify patients who can safely defer screening endoscopy. However, validation in Indian patients with heterogeneous etiologies remains limited. This study evaluated the diagnostic accuracy of the Baveno VII criteria for predicting high-risk esophageal varices in patients with...",
-        "pmid": "43146667",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43146667/",
-        "doiUrl": "https://doi.org/10.4103/jpgm.jpgm_693_26",
-        "url": "https://doi.org/10.4103/jpgm.jpgm_693_26"
+        "title": "Congenital Portosystemic Shunts, Congenital Heart Disease, and Heterotaxy Syndrome: A Review of Pathophysiology, Diagnosis, and Management.",
+        "journal": "Pediatric cardiology",
+        "pubDate": "2026 Dec 8",
+        "studyType": "Journal Article / Review",
+        "authors": "Batlivala S",
+        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：这些分流可能对整体健康产生重大影响，与分流程度相关，与肝脏首过代谢受损有关。 临床提示：先天性门体分流是连接全身和门静脉系统的罕见血管异常。",
+        "abstract": "Congenital portosystemic shunts are rare vascular anomalies connecting the systemic and portal venous systems. These shunts can have significant effects on overall health, correlating with the degree of shunting, related to impaired hepatic first pass metabolism. And in patients with congenital heart disease, these venous anomalies have potential to create right-to-left shunting. This manuscript reviews the physiology of portosystemic shunts and the complex interplay when present in patients with various forms of congenital heart disease. The basic pathophysiology of these shunts, specific cardiopulmonary physiology and complications, as well as treatment options, including historical and ne...",
+        "pmid": "43152900",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43152900/",
+        "doiUrl": "https://doi.org/10.1007/s00246-026-04570-z",
+        "url": "https://doi.org/10.1007/s00246-026-04570-z"
       }
     ]
   },
   "news": {
     "world": [
       {
-        "titleZh": "极右翼自第二次世界大战以来首次在德国掌权",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“极右翼自第二次世界大战以来首次在德国掌权”。核心要点：反对者曾试图阻止德国选择党在萨克森-安哈特州组建第一个地区政府。",
+        "titleZh": "伊朗因流感爆发和天然气短缺而关闭",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“伊朗因流感爆发和天然气短缺而关闭”。核心要点：伊朗领导人警告人们，由于美国对其天然气基础设施的袭击，今年冬天将变得更糟。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 08 Dec 2026 11:42:25 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 09 Dec 2026 12:34:33 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "阿萨德执政两年后，叙利亚的乐观主义让位于现实主义",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“阿萨德执政两年后，叙利亚的乐观主义让位于现实主义”。核心要点：它可能更加稳定和安全，但许多叙利亚人表示，现在的生活比阿萨德统治时期更加困难。",
+        "titleZh": "沙特官员称胡塞武装射弹击中利雅得摩天大楼，造成至少13人受伤",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“沙特官员称胡塞武装射弹击中利雅得摩天大楼，造成至少13人受伤”。核心要点：也门伊朗支持的胡塞叛军警告称，他们正准备在周二晚上袭击之前袭击王国塔。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 08 Dec 2026 05:53:15 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 09 Dec 2026 10:33:42 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "如果美国政府关门，五角大楼准备从欧洲撤军并停止对乌克兰的援助",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“如果美国政府关门，五角大楼准备从欧洲撤军并停止对乌克兰的援助”。核心要点：此举旨在向民主党和共和党施压，要求其在 12 月 11 日最后期限之前就预算达成协议。",
+        "titleZh": "旅游软件公司艾玛迪斯停电后日本全国航班取消",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“旅游软件公司艾玛迪斯停电后日本全国航班取消”。核心要点：日本机场约 14,000 名旅客受到与该航空服务提供商相关的停电影响。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 08 Dec 2026 10:21:37 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 09 Dec 2026 10:23:58 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "高级律师告诉国会，英伟达与中国达成“非公开”协议",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“高级律师告诉国会，英伟达与中国达成“非公开”协议”。核心要点：英伟达总法律顾问蒂姆·泰特被问及该公司在收购一家以色列公司时同意的条款。",
+        "titleZh": "Anthropic 试图阻止 Claude AI 被用来破解安全系统",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“Anthropic 试图阻止 Claude AI 被用来破解安全系统”。核心要点：由于担心人工智能攻击，科技巨头敦促组织加强网络安全措施。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 08 Dec 2026 10:17:17 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 09 Dec 2026 09:49:37 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "朝鲜人被告知使用应用程序为军舰捐款",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“朝鲜人被告知使用应用程序为军舰捐款”。核心要点：报道称，朝鲜于 1974 年正式结束了税收制度，但政府征收筹款捐款。",
+        "titleZh": "护士、救援人员和图书管理员：追踪俄罗斯在乌克兰袭击中丧生的数十人",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“护士、救援人员和图书管理员：追踪俄罗斯在乌克兰袭击中丧生的数十人”。核心要点：科梅舒瓦卡 (Komyshuvakha) 罢工发生一个月后，英国广播公司 (BBC) 与死者的朋友和亲属进行了交谈。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 08 Dec 2026 04:19:33 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 09 Dec 2026 05:54:58 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
       {
-        "titleZh": "高级律师告诉国会，英伟达与中国达成“非公开”协议",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“高级律师告诉国会，英伟达与中国达成“非公开”协议”。核心要点：英伟达总法律顾问蒂姆·泰特被问及该公司在收购一家以色列公司时同意的条款。",
+        "titleZh": "JCB 老板就其挖掘机被出售给俄罗斯的说法向国会议员打电话",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“JCB 老板就其挖掘机被出售给俄罗斯的说法向国会议员打电话”。核心要点：该公司表示反对俄罗斯在乌克兰发动战争，并按照“法律的文字和精神”行事。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 08 Dec 2026 10:17:17 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 09 Dec 2026 07:34:38 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "“敲得大声一点！” - 包裹递送公司面临更严格的规定",
-        "summaryZh": "这是一条金融市场新闻，重点围绕““敲得大声一点！” - 包裹递送公司面临更严格的规定”。核心要点：监管机构 Ofcom 表示，太多客户在包裹递送方面遇到困难。",
+        "titleZh": "Anthropic 试图阻止 Claude AI 被用来破解安全系统",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“Anthropic 试图阻止 Claude AI 被用来破解安全系统”。核心要点：由于担心人工智能攻击，科技巨头敦促组织加强网络安全措施。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 08 Dec 2026 11:34:47 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 09 Dec 2026 09:49:37 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "印度将释放因贸易关税争端而被扣留的散装威士忌",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“印度将释放因贸易关税争端而被扣留的散装威士忌”。核心要点：争论的焦点是散装威士忌进口税率是否应高于瓶装威士忌税率。",
+        "titleZh": "您是数百万人中获得 10 英镑圣诞奖金的人之一吗？",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“您是数百万人中获得 10 英镑圣诞奖金的人之一吗？”。核心要点：圣诞节前夕，近 1900 万人将从政府获得少量免费资金。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 08 Dec 2026 11:13:22 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 09 Dec 2026 00:00:11 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "5月起禁止16岁以下青少年使用社交媒体",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“5月起禁止16岁以下青少年使用社交媒体”。核心要点：政府估计大约 200 种服务可能符合禁令标准，包括 YouTube、Facebook、Instagram、Snapchat 和 TikTok。",
+        "titleZh": "与 Megaspeed 有关的高管被指控将价值数十亿美元的 Nvidia 芯片转移到中国",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“与 Megaspeed 有关的高管被指控将价值数十亿美元的 Nvidia 芯片转移到中国”。核心要点：Megaspeed 是一家新加坡公司，处于围绕 Nvidia 的持续丑闻的核心。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 07 Dec 2026 22:30:03 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 08 Dec 2026 18:58:15 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "零售巨头 Woolworths 和澳大利亚邮政遭遇疑似网络攻击",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“零售巨头 Woolworths 和澳大利亚邮政遭遇疑似网络攻击”。核心要点：澳大利亚邮政服务表示，超过 500 万人的数据也在另一次网络攻击中受到损害。",
+        "titleZh": "树上肥皂的复兴",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“树上肥皂的复兴”。核心要点：作为清洁产品使用了几个世纪之后，初创企业希望将无患子用于商业规模。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 08 Dec 2026 11:35:44 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 09 Dec 2026 00:00:08 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
