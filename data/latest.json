@@ -1,119 +1,185 @@
 {
-  "updatedAt": "2026-12-09T12:44:19.087Z",
+  "updatedAt": "2026-12-10T15:21:32.124Z",
   "topics": {
-    "htn_kidney": [],
-    "portal_hypertension": [
+    "htn_kidney": [
       {
-        "title": "Predictors and outcomes of post-TIPS overt hepatic encephalopathy: prospective randomized controlled trial data.",
-        "journal": "JHEP reports : innovation in hepatology",
-        "pubDate": "2026 Dec 8",
-        "studyType": "Journal Article",
-        "authors": "Leproux A, Haudebourg L, Larrue H",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：由于异质性回顾性研究，TIPS 后明显肝性脑病 (OHE) 的预测因素很难确定，而且其对死亡率的影响也存在争议。 临床提示：本研究旨在确定 TIPS 后 OHE 和严重 OHE (SOHE)（≥ 3 级）的预测因素，并评估其预后价值。",
-        "abstract": "Elective transjugular intrahepatic portosystemic shunt (TIPS) placement increases liver-transplant free survival and reduces further decompensation in cirrhotic patients. Predictive factors of post-TIPS overt hepatic encephalopathy (OHE) are difficult to establish due to heterogeneous retrospective studies, and its impact on mortality is debated. This study aimed to identify predictors of OHE and severe OHE (SOHE) (grade ≥ 3) after TIPS and to assess their prognostic value. This ancillary study used data from a multicenter, double-blind, placebo-controlled trial of rifaximin for preventing OHE (grade ≥2) after elective TIPS. OHE and SOHE were assessed within 1 month, 3 months, and one year. ...",
-        "pmid": "43154395",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43154395/",
-        "doiUrl": "https://doi.org/10.1016/j.jhepr.2026.102124",
-        "url": "https://doi.org/10.1016/j.jhepr.2026.102124"
+        "title": "Beyond Inflammation: Neutrophil Extracellular Traps as Multimodal Hubs in the Immune-Fibrosis Axis of Chronic Kidney Disease.",
+        "journal": "Expert reviews in molecular medicine",
+        "pubDate": "2026 Dec 9",
+        "studyType": "Journal Article / Review",
+        "authors": "Zhao Y, Li C, Liu M",
+        "zhSummary": "该文聚焦高血压肾病，属于综述研究。核心观点：尽管肾纤维化是慢性肾脏病（CKD）进展的核心驱动因素，但现有研究主要集中在炎症信号传导上，而忽视了先天免疫和纤维化串扰的动态整合。 临床提示：特别是，中性粒细胞胞外陷阱（NET）作为多模式调节剂发挥作用的机制在多病因学背景下仍然没有系统地阐明。",
+        "abstract": "Although renal fibrosis serves as the core driver of chronic kidney disease (CKD) progression, existing studies have predominantly focused on inflammatory signalling while overlooking the dynamic integration of innate immunity and fibrosis crosstalk. Particularly, the mechanisms by which neutrophil extracellular traps (NETs) function as multimodal regulators remain systematically unelucidated in multi-aetiological contexts. To address these gaps, this review integrates experimental models and clinical evidence to dissect NETs-mediated macrophage polarisation and T cell recruitment in obstructive nephropathy, NLRP3 inflammasome interactions in diabetic nephropathy, oxidised DNA exposure and c...",
+        "pmid": "43158353",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43158353/",
+        "doiUrl": "https://doi.org/10.1017/erm.2026.10074",
+        "url": "https://doi.org/10.1017/erm.2026.10074"
       },
       {
-        "title": "Congenital Portosystemic Shunts, Congenital Heart Disease, and Heterotaxy Syndrome: A Review of Pathophysiology, Diagnosis, and Management.",
-        "journal": "Pediatric cardiology",
-        "pubDate": "2026 Dec 8",
+        "title": "Comparative efficacy of traditional Chinese medicine injections combined with conventional antihypertensive therapy for hypertensive nephropathy: a systematic review and Bayesian network meta-analysis of RCTs.",
+        "journal": "Frontiers in pharmacology",
+        "pubDate": "2026",
+        "studyType": "Journal Article / Systematic Review",
+        "authors": "Ma ZZ, Li CC, Li FZ",
+        "zhSummary": "该文聚焦高血压肾病，属于综述研究。核心观点：高血压肾病（HN）是由长期高血压引起的肾损害，并可能进展为终末期肾病。 临床提示：中药注射剂（TCMI）已显示出作为辅助治疗的潜在益处，但其相对疗效仍不清楚，限制了基于证据的治疗方案选择。",
+        "abstract": "Hypertensive nephropathy (HN) is renal damage attributable to long-standing hypertension and may progress to end-stage renal disease. Traditional Chinese medicine injections (TCMIs) have shown potential benefits as adjunctive treatments, but their relative efficacy remains unclear, limiting evidence-based selection among regimens. A systematic search was conducted across seven electronic databases, including four Chinese databases and three English databases. The Chinese databases comprised the China National Knowledge Infrastructure, VIP Database, Wanfang Data, and Chinese Biomedical Literature Database, while the English databases included PubMed, Web of Science, and the Cochrane Library. ...",
+        "pmid": "43157069",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43157069/",
+        "doiUrl": "https://doi.org/10.3389/fphar.2026.1957608",
+        "url": "https://doi.org/10.3389/fphar.2026.1957608"
+      }
+    ],
+    "portal_hypertension": [
+      {
+        "title": "Post-TIPS prediction via multimodal interaction: A multi-center dataset and framework for survival, complication, and portal pressure assessment.",
+        "journal": "Medical image analysis",
+        "pubDate": "2027 Feb",
+        "studyType": "Journal Article / Multicenter Study",
+        "authors": "Dong J, Liu D, Ding R",
+        "zhSummary": "该文聚焦门静脉高压症，属于多中心临床研究。核心观点：目前的研究通常根据术前计算机断层扫描 (CT) 图像或临床特征构建机器学习模型，但面临三个关键挑战：(1) 劳动密集型感兴趣区域 (ROI) 注释，(2) 可靠性和通用性较差 临床提示：目前的研究通常根据术前计算机断层扫描（CT）图像或临床特征构建机器学习模型，但面临三个关键挑战：（1）劳动密集型感兴趣区域（ROI）注释",
+        "abstract": "Transjugular intrahepatic portosystemic shunt (TIPS) is an established procedure for portal hypertension, which provides variable survival outcomes and leads to frequent overt hepatic encephalopathy (OHE), indicating the necessity of accurate preoperative prognostic modeling. Current studies typically build machine learning models from preoperative computed tomography (CT) images or clinical characteristics, but face three key challenges: (1) labor-intensive region-of-interest (ROI) annotation, (2) poor reliability and generalizability of unimodal methods, and (3) incomplete assessment from single-endpoint prediction. Moreover, the lack of publicly accessible datasets constrains its research...",
+        "pmid": "43097999",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43097999/",
+        "doiUrl": "https://doi.org/10.1016/j.media.2026.104396",
+        "url": "https://doi.org/10.1016/j.media.2026.104396"
+      },
+      {
+        "title": "Psychological vulnerability is associated with advanced liver disease in metabolic dysfunction-associated steatotic liver disease: results from a cross-sectional study.",
+        "journal": "European journal of internal medicine",
+        "pubDate": "2026 Dec 10",
+        "studyType": "Journal Article",
+        "authors": "Liguori A, Maggio E, Dionisi T",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：代谢功能障碍相关的脂肪肝病（MASLD）需要持续改变生活方式，但影响依从性和疾病严重程度的心理因素仍未完全确定。 临床提示：本研究旨在评估 MASLD 患者心理脆弱性与晚期肝病之间的关联，重点关注抑郁、焦虑、情绪失调、担忧和应对。",
+        "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) requires sustained lifestyle modification, yet the psychological factors that influence adherence and disease severity remain incompletely characterised. This study aimed to evaluate the association between psychological vulnerability and advanced liver disease in MASLD, focusing on depression, anxiety, emotional dysregulation, worry, and coping. Consecutive adults with MASLD completed validated instruments assessing depression, anxiety, emotion regulation, coping, and worry. Disease severity was defined by Baveno VII criteria for compensated advanced chronic liver disease (cACLD) and clinically significant portal hypertension ...",
+        "pmid": "43161124",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43161124/",
+        "doiUrl": "https://doi.org/10.1016/j.ejim.2026.107306",
+        "url": "https://doi.org/10.1016/j.ejim.2026.107306"
+      },
+      {
+        "title": "Portal vein recanalization in patients with portal vein occlusion without cirrhosis: a multicenter retrospective study.",
+        "journal": "JHEP reports : innovation in hepatology",
+        "pubDate": "2026 Dec 9",
+        "studyType": "Journal Article",
+        "authors": "Deltenre P, Troch K, Baiges A",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究（样本量约为 60）。核心观点：对于非肝硬化门静脉闭塞（NCPVO）患者，可以进行门静脉再通（PVR）来治疗门静脉高压相关并发症。 临床提示：评估 PVR 的技术成功及其决定因素，以及技术成功的 PVR 后的长期门静脉通畅。",
+        "abstract": "In patients with non-cirrhotic portal vein occlusion (NCPVO), portal vein recanalization (PVR) can be performed to treat portal hypertension-related complications. To assess the technical success of PVR and its determinants, and long-term portal vein patency after technically successful PVR. Retrospective study that included consecutive patients with NCPVO who underwent PVR. A transjugular intrahepatic portosystemic shunt (TIPS) was inserted when post-PVR flow was insufficient. One hundred patients were included. Indications for PVR were refractory gastrointestinal bleeding (n=60), symptomatic portal cholangiopathy (n=11), preoperative portal decompression (n=9), abdominal pain (n=11), and o...",
+        "pmid": "43160641",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43160641/",
+        "doiUrl": "https://doi.org/10.1016/j.jhepr.2026.102119",
+        "url": "https://doi.org/10.1016/j.jhepr.2026.102119"
+      },
+      {
+        "title": "Identifying clinically relevant co-morbidities of polycythemia vera.",
+        "journal": "Expert review of hematology",
+        "pubDate": "2026 Dec 9",
         "studyType": "Journal Article / Review",
-        "authors": "Batlivala S",
-        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：这些分流可能对整体健康产生重大影响，与分流程度相关，与肝脏首过代谢受损有关。 临床提示：先天性门体分流是连接全身和门静脉系统的罕见血管异常。",
-        "abstract": "Congenital portosystemic shunts are rare vascular anomalies connecting the systemic and portal venous systems. These shunts can have significant effects on overall health, correlating with the degree of shunting, related to impaired hepatic first pass metabolism. And in patients with congenital heart disease, these venous anomalies have potential to create right-to-left shunting. This manuscript reviews the physiology of portosystemic shunts and the complex interplay when present in patients with various forms of congenital heart disease. The basic pathophysiology of these shunts, specific cardiopulmonary physiology and complications, as well as treatment options, including historical and ne...",
-        "pmid": "43152900",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43152900/",
-        "doiUrl": "https://doi.org/10.1007/s00246-026-04570-z",
-        "url": "https://doi.org/10.1007/s00246-026-04570-z"
+        "authors": "Lucijanić M, Budimir J, Sorić E",
+        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：基于 PubMed/MEDLINE 搜索（从开始到 2026 年 11 月），并辅以最近的会议摘要，本综述总结了与 PV 最相关的合并症：经典心血管危险因素、非血栓性心血管疾病、心理疾病 临床提示：真性红细胞增多症 (PV) 是一种慢性骨髓增生性肿瘤，其中 JAK2 突变克隆会导致红细胞增多、血栓形成和持续的全身炎症。",
+        "abstract": "Polycythemia vera (PV) is a chronic myeloproliferative neoplasm in which a JAK2-mutated clone drives erythrocytosis, thrombosis and sustained systemic inflammation. Because PV mostly affects older adults, comorbidities are the rule rather than the exception, and they interact with the malignant clone rather than simply coexisting with it. Based on a PubMed/MEDLINE search (from inception to November 2026), supplemented by recent congress abstracts, this review summarizes the comorbidities most relevant to PV: classical cardiovascular risk factors, non-thrombotic cardiovascular disease, psychological and cognitive comorbidity, bone and joint disease, respiratory and autoimmune disorders, secon...",
+        "pmid": "43159117",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43159117/",
+        "doiUrl": "https://doi.org/10.1080/17474086.2026.2777050",
+        "url": "https://doi.org/10.1080/17474086.2026.2777050"
+      },
+      {
+        "title": "Beyond Steatosis: A Narrative Review of Preoperative Assessment for Hepatic Resection in MASLD-Related Hepatocellular Carcinoma.",
+        "journal": "Journal of hepatocellular carcinoma",
+        "pubDate": "2026",
+        "studyType": "Journal Article / Review",
+        "authors": "Wang J, Jiang J",
+        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：代谢功能障碍相关的脂肪性肝病 (MASLD) 相关的肝细胞癌 (HCC) 通常在没有确定肝硬化的情况下出现，从而导致背景肝损伤和切除储备的不确定性。 临床提示：在烧毁的 MASLD 中，尽管几乎没有残留脂肪变性，但晚期纤维化可能持续存在，因此低肝脏脂肪测量可能会在手术前低估疾病的严重程度。",
+        "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD)-related hepatocellular carcinoma (HCC) often arises without established cirrhosis, leaving uncertainty about background-liver injury and resection reserve. In burnt-out MASLD, advanced fibrosis may persist despite little residual steatosis, so a low liver fat measurement can underestimate disease severity before surgery. This narrative review synthesizes PubMed and Europe PMC searches through 22 October 2026, prioritizing resection cohorts, guidelines, and original validation studies. Surgical evidence links outcomes to steatohepatitis, fibrosis, portal hypertension, resection extent, and metabolic comorbidity, with heterogeneo...",
+        "pmid": "43157441",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43157441/",
+        "doiUrl": "https://doi.org/10.2147/JHC.S668475",
+        "url": "https://doi.org/10.2147/JHC.S668475"
       }
     ]
   },
   "news": {
     "world": [
       {
-        "titleZh": "伊朗因流感爆发和天然气短缺而关闭",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“伊朗因流感爆发和天然气短缺而关闭”。核心要点：伊朗领导人警告人们，由于美国对其天然气基础设施的袭击，今年冬天将变得更糟。",
+        "titleZh": "美国证实联邦调查局局长卡什·帕特尔未经宣布访问俄罗斯",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“美国证实联邦调查局局长卡什·帕特尔未经宣布访问俄罗斯”。核心要点：在莫斯科看到一架美国飞机引发谣言后，司法部长托德·布兰奇证实了此次访问。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 09 Dec 2026 12:34:33 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 10 Dec 2026 11:20:41 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "沙特官员称胡塞武装射弹击中利雅得摩天大楼，造成至少13人受伤",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“沙特官员称胡塞武装射弹击中利雅得摩天大楼，造成至少13人受伤”。核心要点：也门伊朗支持的胡塞叛军警告称，他们正准备在周二晚上袭击之前袭击王国塔。",
+        "titleZh": "“现实生活中的杜鲁门秀”的主题说电视恶作剧让他感到愤怒和尴尬",
+        "summaryZh": "这是一条世界时事新闻，重点围绕““现实生活中的杜鲁门秀”的主题说电视恶作剧让他感到愤怒和尴尬”。核心要点：丹麦喜剧演员拉斯穆斯·沃尔布里奇被告知他是一部纪录片的主题，但这是一个精心设计的恶作剧。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 09 Dec 2026 10:33:42 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 10 Dec 2026 10:55:51 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "旅游软件公司艾玛迪斯停电后日本全国航班取消",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“旅游软件公司艾玛迪斯停电后日本全国航班取消”。核心要点：日本机场约 14,000 名旅客受到与该航空服务提供商相关的停电影响。",
+        "titleZh": "社区领袖称，纽约市市长马姆达尼为地铁袭击事件道歉",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“社区领袖称，纽约市市长马姆达尼为地铁袭击事件道歉”。核心要点：据与纽约市长会面的人士透露，他对一名中国厨师被殴打致死事件反应迟缓。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 09 Dec 2026 10:23:58 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 10 Dec 2026 14:49:33 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "Anthropic 试图阻止 Claude AI 被用来破解安全系统",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“Anthropic 试图阻止 Claude AI 被用来破解安全系统”。核心要点：由于担心人工智能攻击，科技巨头敦促组织加强网络安全措施。",
+        "titleZh": "新加坡樟宜机场遭黑客攻击 170 万名乘客数据被盗",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“新加坡樟宜机场遭黑客攻击 170 万名乘客数据被盗”。核心要点：机场现警告乘客警惕诈骗电话或电子邮件。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 09 Dec 2026 09:49:37 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 10 Dec 2026 11:25:53 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "护士、救援人员和图书管理员：追踪俄罗斯在乌克兰袭击中丧生的数十人",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“护士、救援人员和图书管理员：追踪俄罗斯在乌克兰袭击中丧生的数十人”。核心要点：科梅舒瓦卡 (Komyshuvakha) 罢工发生一个月后，英国广播公司 (BBC) 与死者的朋友和亲属进行了交谈。",
+        "titleZh": "中国毕业生花钱找办公室工作，却发现自己被骗了",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“中国毕业生花钱找办公室工作，却发现自己被骗了”。核心要点：英国广播公司 (BBC) 的一项调查发现，中国毕业生因招聘诈骗而损失了数千万美元。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 09 Dec 2026 05:54:58 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 09 Dec 2026 23:05:22 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
       {
-        "titleZh": "JCB 老板就其挖掘机被出售给俄罗斯的说法向国会议员打电话",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“JCB 老板就其挖掘机被出售给俄罗斯的说法向国会议员打电话”。核心要点：该公司表示反对俄罗斯在乌克兰发动战争，并按照“法律的文字和精神”行事。",
+        "titleZh": "冰岛超市在老板成为英国生活成本冠军之前购买了飞机",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“冰岛超市在老板成为英国生活成本冠军之前购买了飞机”。核心要点：冰岛在其老板被任命为政府的生活成本沙皇前不久购买了一架私人公务机。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 09 Dec 2026 07:34:38 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 10 Dec 2026 14:17:21 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "Anthropic 试图阻止 Claude AI 被用来破解安全系统",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“Anthropic 试图阻止 Claude AI 被用来破解安全系统”。核心要点：由于担心人工智能攻击，科技巨头敦促组织加强网络安全措施。",
+        "titleZh": "因涉嫌中国间谍丑闻，英伟达将黄仁勋的薪酬削减至 1 美元，并警告可能面临罚款",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“因涉嫌中国间谍丑闻，英伟达将黄仁勋的薪酬削减至 1 美元，并警告可能面临罚款”。核心要点：黄的行为导致英伟达的运营受到了多项调查。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 09 Dec 2026 09:49:37 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 10 Dec 2026 10:10:25 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "您是数百万人中获得 10 英镑圣诞奖金的人之一吗？",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“您是数百万人中获得 10 英镑圣诞奖金的人之一吗？”。核心要点：圣诞节前夕，近 1900 万人将从政府获得少量免费资金。",
+        "titleZh": "监管机构表示，皇家邮政的六天投递义务可能需要改变",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“监管机构表示，皇家邮政的六天投递义务可能需要改变”。核心要点：根据其普遍服务义务，皇家邮政目前必须每周六天向英国地址投递信件。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 09 Dec 2026 00:00:11 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 10 Dec 2026 12:48:14 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "与 Megaspeed 有关的高管被指控将价值数十亿美元的 Nvidia 芯片转移到中国",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“与 Megaspeed 有关的高管被指控将价值数十亿美元的 Nvidia 芯片转移到中国”。核心要点：Megaspeed 是一家新加坡公司，处于围绕 Nvidia 的持续丑闻的核心。",
+        "titleZh": "Hargreaves Lansdown 客户在网络攻击后难以访问检查服务",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“Hargreaves Lansdown 客户在网络攻击后难以访问检查服务”。核心要点：客户告诉英国广播公司，他们正在努力获得该公司为他们提供的信用和身份监控服务。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 08 Dec 2026 18:58:15 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 10 Dec 2026 13:26:22 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "树上肥皂的复兴",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“树上肥皂的复兴”。核心要点：作为清洁产品使用了几个世纪之后，初创企业希望将无患子用于商业规模。",
+        "titleZh": "价值 21 英镑的假粉底在涂抹几分钟后留下了烧灼感的皮疹。下面教你如何避免假货",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“价值 21 英镑的假粉底在涂抹几分钟后留下了烧灼感的皮疹。下面教你如何避免假货”。核心要点：乔治亚·阿洛伊 (Giorgia Aloi) 详细介绍了她母亲因使用假冒粉底后出现的皮肤反应，专家则分享了如何识别假货的技巧。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 09 Dec 2026 00:00:08 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 10 Dec 2026 12:03:26 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
