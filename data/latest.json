@@ -1,185 +1,158 @@
 {
-  "updatedAt": "2026-12-10T15:21:32.124Z",
+  "updatedAt": "2026-12-11T16:21:57.852Z",
   "topics": {
-    "htn_kidney": [
-      {
-        "title": "Beyond Inflammation: Neutrophil Extracellular Traps as Multimodal Hubs in the Immune-Fibrosis Axis of Chronic Kidney Disease.",
-        "journal": "Expert reviews in molecular medicine",
-        "pubDate": "2026 Dec 9",
-        "studyType": "Journal Article / Review",
-        "authors": "Zhao Y, Li C, Liu M",
-        "zhSummary": "该文聚焦高血压肾病，属于综述研究。核心观点：尽管肾纤维化是慢性肾脏病（CKD）进展的核心驱动因素，但现有研究主要集中在炎症信号传导上，而忽视了先天免疫和纤维化串扰的动态整合。 临床提示：特别是，中性粒细胞胞外陷阱（NET）作为多模式调节剂发挥作用的机制在多病因学背景下仍然没有系统地阐明。",
-        "abstract": "Although renal fibrosis serves as the core driver of chronic kidney disease (CKD) progression, existing studies have predominantly focused on inflammatory signalling while overlooking the dynamic integration of innate immunity and fibrosis crosstalk. Particularly, the mechanisms by which neutrophil extracellular traps (NETs) function as multimodal regulators remain systematically unelucidated in multi-aetiological contexts. To address these gaps, this review integrates experimental models and clinical evidence to dissect NETs-mediated macrophage polarisation and T cell recruitment in obstructive nephropathy, NLRP3 inflammasome interactions in diabetic nephropathy, oxidised DNA exposure and c...",
-        "pmid": "43158353",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43158353/",
-        "doiUrl": "https://doi.org/10.1017/erm.2026.10074",
-        "url": "https://doi.org/10.1017/erm.2026.10074"
-      },
-      {
-        "title": "Comparative efficacy of traditional Chinese medicine injections combined with conventional antihypertensive therapy for hypertensive nephropathy: a systematic review and Bayesian network meta-analysis of RCTs.",
-        "journal": "Frontiers in pharmacology",
-        "pubDate": "2026",
-        "studyType": "Journal Article / Systematic Review",
-        "authors": "Ma ZZ, Li CC, Li FZ",
-        "zhSummary": "该文聚焦高血压肾病，属于综述研究。核心观点：高血压肾病（HN）是由长期高血压引起的肾损害，并可能进展为终末期肾病。 临床提示：中药注射剂（TCMI）已显示出作为辅助治疗的潜在益处，但其相对疗效仍不清楚，限制了基于证据的治疗方案选择。",
-        "abstract": "Hypertensive nephropathy (HN) is renal damage attributable to long-standing hypertension and may progress to end-stage renal disease. Traditional Chinese medicine injections (TCMIs) have shown potential benefits as adjunctive treatments, but their relative efficacy remains unclear, limiting evidence-based selection among regimens. A systematic search was conducted across seven electronic databases, including four Chinese databases and three English databases. The Chinese databases comprised the China National Knowledge Infrastructure, VIP Database, Wanfang Data, and Chinese Biomedical Literature Database, while the English databases included PubMed, Web of Science, and the Cochrane Library. ...",
-        "pmid": "43157069",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43157069/",
-        "doiUrl": "https://doi.org/10.3389/fphar.2026.1957608",
-        "url": "https://doi.org/10.3389/fphar.2026.1957608"
-      }
-    ],
+    "htn_kidney": [],
     "portal_hypertension": [
       {
-        "title": "Post-TIPS prediction via multimodal interaction: A multi-center dataset and framework for survival, complication, and portal pressure assessment.",
-        "journal": "Medical image analysis",
-        "pubDate": "2027 Feb",
-        "studyType": "Journal Article / Multicenter Study",
-        "authors": "Dong J, Liu D, Ding R",
-        "zhSummary": "该文聚焦门静脉高压症，属于多中心临床研究。核心观点：目前的研究通常根据术前计算机断层扫描 (CT) 图像或临床特征构建机器学习模型，但面临三个关键挑战：(1) 劳动密集型感兴趣区域 (ROI) 注释，(2) 可靠性和通用性较差 临床提示：目前的研究通常根据术前计算机断层扫描（CT）图像或临床特征构建机器学习模型，但面临三个关键挑战：（1）劳动密集型感兴趣区域（ROI）注释",
-        "abstract": "Transjugular intrahepatic portosystemic shunt (TIPS) is an established procedure for portal hypertension, which provides variable survival outcomes and leads to frequent overt hepatic encephalopathy (OHE), indicating the necessity of accurate preoperative prognostic modeling. Current studies typically build machine learning models from preoperative computed tomography (CT) images or clinical characteristics, but face three key challenges: (1) labor-intensive region-of-interest (ROI) annotation, (2) poor reliability and generalizability of unimodal methods, and (3) incomplete assessment from single-endpoint prediction. Moreover, the lack of publicly accessible datasets constrains its research...",
-        "pmid": "43097999",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43097999/",
-        "doiUrl": "https://doi.org/10.1016/j.media.2026.104396",
-        "url": "https://doi.org/10.1016/j.media.2026.104396"
-      },
-      {
-        "title": "Psychological vulnerability is associated with advanced liver disease in metabolic dysfunction-associated steatotic liver disease: results from a cross-sectional study.",
-        "journal": "European journal of internal medicine",
-        "pubDate": "2026 Dec 10",
-        "studyType": "Journal Article",
-        "authors": "Liguori A, Maggio E, Dionisi T",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：代谢功能障碍相关的脂肪肝病（MASLD）需要持续改变生活方式，但影响依从性和疾病严重程度的心理因素仍未完全确定。 临床提示：本研究旨在评估 MASLD 患者心理脆弱性与晚期肝病之间的关联，重点关注抑郁、焦虑、情绪失调、担忧和应对。",
-        "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) requires sustained lifestyle modification, yet the psychological factors that influence adherence and disease severity remain incompletely characterised. This study aimed to evaluate the association between psychological vulnerability and advanced liver disease in MASLD, focusing on depression, anxiety, emotional dysregulation, worry, and coping. Consecutive adults with MASLD completed validated instruments assessing depression, anxiety, emotion regulation, coping, and worry. Disease severity was defined by Baveno VII criteria for compensated advanced chronic liver disease (cACLD) and clinically significant portal hypertension ...",
-        "pmid": "43161124",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43161124/",
-        "doiUrl": "https://doi.org/10.1016/j.ejim.2026.107306",
-        "url": "https://doi.org/10.1016/j.ejim.2026.107306"
-      },
-      {
-        "title": "Portal vein recanalization in patients with portal vein occlusion without cirrhosis: a multicenter retrospective study.",
-        "journal": "JHEP reports : innovation in hepatology",
-        "pubDate": "2026 Dec 9",
-        "studyType": "Journal Article",
-        "authors": "Deltenre P, Troch K, Baiges A",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究（样本量约为 60）。核心观点：对于非肝硬化门静脉闭塞（NCPVO）患者，可以进行门静脉再通（PVR）来治疗门静脉高压相关并发症。 临床提示：评估 PVR 的技术成功及其决定因素，以及技术成功的 PVR 后的长期门静脉通畅。",
-        "abstract": "In patients with non-cirrhotic portal vein occlusion (NCPVO), portal vein recanalization (PVR) can be performed to treat portal hypertension-related complications. To assess the technical success of PVR and its determinants, and long-term portal vein patency after technically successful PVR. Retrospective study that included consecutive patients with NCPVO who underwent PVR. A transjugular intrahepatic portosystemic shunt (TIPS) was inserted when post-PVR flow was insufficient. One hundred patients were included. Indications for PVR were refractory gastrointestinal bleeding (n=60), symptomatic portal cholangiopathy (n=11), preoperative portal decompression (n=9), abdominal pain (n=11), and o...",
-        "pmid": "43160641",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43160641/",
-        "doiUrl": "https://doi.org/10.1016/j.jhepr.2026.102119",
-        "url": "https://doi.org/10.1016/j.jhepr.2026.102119"
-      },
-      {
-        "title": "Identifying clinically relevant co-morbidities of polycythemia vera.",
-        "journal": "Expert review of hematology",
-        "pubDate": "2026 Dec 9",
+        "title": "Imaging Insights into Hepatobiliary and Pancreatic Adverse Effects of Systemic Anticancer Treatments.",
+        "journal": "Radiographics : a review publication of the Radiological Society of North America, Inc",
+        "pubDate": "2027 Jan",
         "studyType": "Journal Article / Review",
-        "authors": "Lucijanić M, Budimir J, Sorić E",
-        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：基于 PubMed/MEDLINE 搜索（从开始到 2026 年 11 月），并辅以最近的会议摘要，本综述总结了与 PV 最相关的合并症：经典心血管危险因素、非血栓性心血管疾病、心理疾病 临床提示：真性红细胞增多症 (PV) 是一种慢性骨髓增生性肿瘤，其中 JAK2 突变克隆会导致红细胞增多、血栓形成和持续的全身炎症。",
-        "abstract": "Polycythemia vera (PV) is a chronic myeloproliferative neoplasm in which a JAK2-mutated clone drives erythrocytosis, thrombosis and sustained systemic inflammation. Because PV mostly affects older adults, comorbidities are the rule rather than the exception, and they interact with the malignant clone rather than simply coexisting with it. Based on a PubMed/MEDLINE search (from inception to November 2026), supplemented by recent congress abstracts, this review summarizes the comorbidities most relevant to PV: classical cardiovascular risk factors, non-thrombotic cardiovascular disease, psychological and cognitive comorbidity, bone and joint disease, respiratory and autoimmune disorders, secon...",
-        "pmid": "43159117",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43159117/",
-        "doiUrl": "https://doi.org/10.1080/17474086.2026.2777050",
-        "url": "https://doi.org/10.1080/17474086.2026.2777050"
+        "authors": "Venkatesh SK, Welle CL, Idilman IS",
+        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：主要肝脏表现包括脂肪变性和化疗相关的脂肪性肝炎、肝窦阻塞综合征、结节性再生性增生导致门脉高压但无典型肝硬化，以及化疗相关的肝脏形态学 临床提示：主要肝脏表现包括脂肪变性和化疗相关的脂肪性肝炎、肝窦阻塞综合征、结节性再生性增生导致门脉高压但无典型肝硬化，以及",
+        "abstract": "Expanding use of systemic anticancer treatments (SACTs)-including cytotoxic chemotherapy, immunotherapy, hormone therapy, and targeted agents-has increased the frequency with which radiologists encounter treatment-related adverse effects in the liver, biliary tract, and pancreas. Major hepatic manifestations include steatosis and chemotherapy-associated steatohepatitis, sinusoidal obstruction syndrome, nodular regenerative hyperplasia leading to portal hypertension without classic cirrhosis, and chemotherapy-associated liver morphologic changes in hepatic metastases (pseudocirrhosis). Infectious and inflammatory complications are common in immunosuppressed patients. Immune checkpoint inhibit...",
+        "pmid": "43165451",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43165451/",
+        "doiUrl": "https://doi.org/10.1148/rg.260032",
+        "url": "https://doi.org/10.1148/rg.260032"
       },
       {
-        "title": "Beyond Steatosis: A Narrative Review of Preoperative Assessment for Hepatic Resection in MASLD-Related Hepatocellular Carcinoma.",
-        "journal": "Journal of hepatocellular carcinoma",
-        "pubDate": "2026",
-        "studyType": "Journal Article / Review",
-        "authors": "Wang J, Jiang J",
-        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：代谢功能障碍相关的脂肪性肝病 (MASLD) 相关的肝细胞癌 (HCC) 通常在没有确定肝硬化的情况下出现，从而导致背景肝损伤和切除储备的不确定性。 临床提示：在烧毁的 MASLD 中，尽管几乎没有残留脂肪变性，但晚期纤维化可能持续存在，因此低肝脏脂肪测量可能会在手术前低估疾病的严重程度。",
-        "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD)-related hepatocellular carcinoma (HCC) often arises without established cirrhosis, leaving uncertainty about background-liver injury and resection reserve. In burnt-out MASLD, advanced fibrosis may persist despite little residual steatosis, so a low liver fat measurement can underestimate disease severity before surgery. This narrative review synthesizes PubMed and Europe PMC searches through 22 October 2026, prioritizing resection cohorts, guidelines, and original validation studies. Surgical evidence links outcomes to steatohepatitis, fibrosis, portal hypertension, resection extent, and metabolic comorbidity, with heterogeneo...",
-        "pmid": "43157441",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43157441/",
-        "doiUrl": "https://doi.org/10.2147/JHC.S668475",
-        "url": "https://doi.org/10.2147/JHC.S668475"
+        "title": "Beta Blockers.",
+        "journal": "未知期刊",
+        "pubDate": "2026 Jan",
+        "studyType": "Study Guide",
+        "authors": "Farzam K, Jan A",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：PubMed 没有可用的摘要。 临床提示：β受体阻滞剂。",
+        "abstract": "No abstract available from PubMed.",
+        "pmid": "30422501",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/30422501/",
+        "doiUrl": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30422501/"
+      },
+      {
+        "title": "Effects of Propranolol Dose and Heart Rate Reduction on the Development of Portal Hypertension-Related Complications in Compensated Cirrhosis.",
+        "journal": "Hospital pharmacy",
+        "pubDate": "2026 Dec 7",
+        "studyType": "Journal Article",
+        "authors": "Mingpun W, Saiyarat W, Dilokthornsakul P",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：用普萘洛尔降低门静脉压力可以减少门静脉高压相关并发症并提高代偿性肝硬化患者的生存率。 临床提示：本研究旨在评估普萘洛尔剂量≥80 mg/天或心率降低至≤60 bpm是否对门脉高压相关并发症具有额外的预防作用。",
+        "abstract": "Reducing portal pressure with propranolol may reduce portal hypertension-related complications and improve survival in patients with compensated cirrhosis. This study aimed to assess whether a propranolol dose of ≥80 mg/day or heart rate reduction to ≤60 bpm provides additional prophylactic effects against the portal hypertension-related complications. This retrospective cohort study included patients with compensated cirrhosis without prior portal hypertension-related complications. Patients were classified by propranolol dose (≥80 mg/day vs <80 mg/day) and heart rate (≤60 bpm vs >60 bpm). The primary outcome was a composite outcome of incidence of variceal hemorrhage, ascites, and hepatic ...",
+        "pmid": "43162716",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43162716/",
+        "doiUrl": "https://doi.org/10.1177/00185787261509595",
+        "url": "https://doi.org/10.1177/00185787261509595"
+      },
+      {
+        "title": "Splenic Infarcts.",
+        "journal": "未知期刊",
+        "pubDate": "2026 Jan",
+        "studyType": "Study Guide",
+        "authors": "Killeen RB, Kahwaji CI",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：PubMed 没有可用的摘要。 临床提示：脾梗塞。",
+        "abstract": "No abstract available from PubMed.",
+        "pmid": "28613652",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/28613652/",
+        "doiUrl": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28613652/"
+      },
+      {
+        "title": "Minimally invasive esophagectomy for esophageal cancer: a first case report from a provincial hospital in Thailand.",
+        "journal": "International journal of surgery case reports",
+        "pubDate": "2026 Dec",
+        "studyType": "Case Reports / Journal Article",
+        "authors": "Trimitwittayakull T",
+        "zhSummary": "该文聚焦门静脉高压症，属于病例研究。核心观点：食管癌死亡率很高，食管切除术仍然是可切除疾病的主要治疗方法。 临床提示：微创食管切除术 (MIE) 已被证明可以降低术后发病率并促进康复，且不会影响肿瘤结果。",
+        "abstract": "Esophageal cancer is associated with a high mortality rate, and esophagectomy remains the main curative treatment for resectable disease. Minimally invasive esophagectomy (MIE) has been shown to reduce postoperative morbidity and enhance recovery without compromising oncologic outcomes. However, reports on the implementation of MIE in provincial hospitals with limited resources remain scarce. We report a 55-year-old man with mid-thoracic esophageal squamous cell carcinoma and compensated liver cirrhosis (Child-Pugh class A) and portal hypertension, who successfully underwent McKeown MIE at a provincial hospital in Thailand. The procedure was completed as planned by a multidisciplinary team w...",
+        "pmid": "43157678",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43157678/",
+        "doiUrl": "https://doi.org/10.1097/RC9.0000000000001293",
+        "url": "https://doi.org/10.1097/RC9.0000000000001293"
       }
     ]
   },
   "news": {
     "world": [
       {
-        "titleZh": "美国证实联邦调查局局长卡什·帕特尔未经宣布访问俄罗斯",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“美国证实联邦调查局局长卡什·帕特尔未经宣布访问俄罗斯”。核心要点：在莫斯科看到一架美国飞机引发谣言后，司法部长托德·布兰奇证实了此次访问。",
+        "titleZh": "汽车炸弹在基辅市中心炸死三名乌克兰高级军事官员",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“汽车炸弹在基辅市中心炸死三名乌克兰高级军事官员”。核心要点：谢尔希·西尔琴科准将是 12 年来在一系列针对乌克兰的致命袭击中丧生的乌克兰最高级别军人。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 10 Dec 2026 11:20:41 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 11 Dec 2026 14:22:47 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "“现实生活中的杜鲁门秀”的主题说电视恶作剧让他感到愤怒和尴尬",
-        "summaryZh": "这是一条世界时事新闻，重点围绕““现实生活中的杜鲁门秀”的主题说电视恶作剧让他感到愤怒和尴尬”。核心要点：丹麦喜剧演员拉斯穆斯·沃尔布里奇被告知他是一部纪录片的主题，但这是一个精心设计的恶作剧。",
+        "titleZh": "特朗普祝贺以色列新任总理艾森科特，内塔尼亚胡誓言继续战斗",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“特朗普祝贺以色列新任总理艾森科特，内塔尼亚胡誓言继续战斗”。核心要点：以色列新政府在驱逐本杰明·内塔尼亚胡后就职，美国总统邀请加迪·艾森科特访问白宫。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 10 Dec 2026 10:55:51 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 11 Dec 2026 11:40:39 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "社区领袖称，纽约市市长马姆达尼为地铁袭击事件道歉",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“社区领袖称，纽约市市长马姆达尼为地铁袭击事件道歉”。核心要点：据与纽约市长会面的人士透露，他对一名中国厨师被殴打致死事件反应迟缓。",
+        "titleZh": "随着军事征召的加剧，厄立特里亚人逃往山区",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“随着军事征召的加剧，厄立特里亚人逃往山区”。核心要点：当局正在加倍加大征兵力度——目标对象是辍学者和70多岁的人。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 10 Dec 2026 14:49:33 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 11 Dec 2026 08:02:42 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "新加坡樟宜机场遭黑客攻击 170 万名乘客数据被盗",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“新加坡樟宜机场遭黑客攻击 170 万名乘客数据被盗”。核心要点：机场现警告乘客警惕诈骗电话或电子邮件。",
+        "titleZh": "热带气旋袭击马尔代夫并引发斯里兰卡洪水",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“热带气旋袭击马尔代夫并引发斯里兰卡洪水”。核心要点：马尔代夫在飓风“卡尼”到来之前宣布进入国家灾难状态。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 10 Dec 2026 11:25:53 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 11 Dec 2026 04:17:38 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "中国毕业生花钱找办公室工作，却发现自己被骗了",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“中国毕业生花钱找办公室工作，却发现自己被骗了”。核心要点：英国广播公司 (BBC) 的一项调查发现，中国毕业生因招聘诈骗而损失了数千万美元。",
+        "titleZh": "儿童获准保留在德国森林中发现的价值 28,000 欧元的金首饰",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“儿童获准保留在德国森林中发现的价值 28,000 欧元的金首饰”。核心要点：五月份，孩子们发现这些珠宝藏在一个用两个塑料袋包裹的玻璃罐里。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 09 Dec 2026 23:05:22 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 11 Dec 2026 15:11:21 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
       {
-        "titleZh": "冰岛超市在老板成为英国生活成本冠军之前购买了飞机",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“冰岛超市在老板成为英国生活成本冠军之前购买了飞机”。核心要点：冰岛在其老板被任命为政府的生活成本沙皇前不久购买了一架私人公务机。",
+        "titleZh": "英国经济十月停滞但总体增长强劲",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“英国经济十月停滞但总体增长强劲”。核心要点：十月份经济未能增长，弱于分析师预期。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 10 Dec 2026 14:17:21 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 11 Dec 2026 10:07:51 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "因涉嫌中国间谍丑闻，英伟达将黄仁勋的薪酬削减至 1 美元，并警告可能面临罚款",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“因涉嫌中国间谍丑闻，英伟达将黄仁勋的薪酬削减至 1 美元，并警告可能面临罚款”。核心要点：黄的行为导致英伟达的运营受到了多项调查。",
+        "titleZh": "司机在“黑点”每升汽油多收12便士",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“司机在“黑点”每升汽油多收12便士”。核心要点：竞争监管机构表示，在零售商竞争较少的地区，车库收费更高。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 10 Dec 2026 10:10:25 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 11 Dec 2026 13:47:05 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "监管机构表示，皇家邮政的六天投递义务可能需要改变",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“监管机构表示，皇家邮政的六天投递义务可能需要改变”。核心要点：根据其普遍服务义务，皇家邮政目前必须每周六天向英国地址投递信件。",
+        "titleZh": "因美伊战争和平希望油价跌至8月以来最低",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“因美伊战争和平希望油价跌至8月以来最低”。核心要点：美国和以色列发生的事件引发了中东敌对行动缓和的希望，基准油价下跌。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 10 Dec 2026 12:48:14 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 11 Dec 2026 13:53:36 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "Hargreaves Lansdown 客户在网络攻击后难以访问检查服务",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“Hargreaves Lansdown 客户在网络攻击后难以访问检查服务”。核心要点：客户告诉英国广播公司，他们正在努力获得该公司为他们提供的信用和身份监控服务。",
+        "titleZh": "尽管黄仁勋誓言要彻底改革英伟达的芯片销售，但他的证词激怒了美国立法者",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“尽管黄仁勋誓言要彻底改革英伟达的芯片销售，但他的证词激怒了美国立法者”。核心要点：就在黄仁勋向美国议员发表上述言论的几天前，他承认该公司的人工智能芯片被走私到中国，引发了人们对国家安全的担忧。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 10 Dec 2026 13:26:22 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 11 Dec 2026 11:15:53 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "价值 21 英镑的假粉底在涂抹几分钟后留下了烧灼感的皮疹。下面教你如何避免假货",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“价值 21 英镑的假粉底在涂抹几分钟后留下了烧灼感的皮疹。下面教你如何避免假货”。核心要点：乔治亚·阿洛伊 (Giorgia Aloi) 详细介绍了她母亲因使用假冒粉底后出现的皮肤反应，专家则分享了如何识别假货的技巧。",
+        "titleZh": "从圣诞派对到离职：你应该总是去参加工作社交活动吗？",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“从圣诞派对到离职：你应该总是去参加工作社交活动吗？”。核心要点：无论是非正式的饮料或膳食，还是有组织的工作社交或圣诞聚会，在工作之外与同事共度时光可能会产生意见分歧。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 10 Dec 2026 12:03:26 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 11 Dec 2026 00:01:36 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
