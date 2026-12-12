@@ -1,154 +1,141 @@
 {
-  "updatedAt": "2026-12-11T16:21:57.852Z",
+  "updatedAt": "2026-12-12T15:37:10.994Z",
   "topics": {
     "htn_kidney": [],
     "portal_hypertension": [
       {
-        "title": "Imaging Insights into Hepatobiliary and Pancreatic Adverse Effects of Systemic Anticancer Treatments.",
-        "journal": "Radiographics : a review publication of the Radiological Society of North America, Inc",
-        "pubDate": "2027 Jan",
+        "title": "Basics in Bleeding and Thrombosis in Chronic Liver Disease.",
+        "journal": "Journal of thrombosis and haemostasis : JTH",
+        "pubDate": "2026 Dec 11",
         "studyType": "Journal Article / Review",
-        "authors": "Venkatesh SK, Welle CL, Idilman IS",
-        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：主要肝脏表现包括脂肪变性和化疗相关的脂肪性肝炎、肝窦阻塞综合征、结节性再生性增生导致门脉高压但无典型肝硬化，以及化疗相关的肝脏形态学 临床提示：主要肝脏表现包括脂肪变性和化疗相关的脂肪性肝炎、肝窦阻塞综合征、结节性再生性增生导致门脉高压但无典型肝硬化，以及",
-        "abstract": "Expanding use of systemic anticancer treatments (SACTs)-including cytotoxic chemotherapy, immunotherapy, hormone therapy, and targeted agents-has increased the frequency with which radiologists encounter treatment-related adverse effects in the liver, biliary tract, and pancreas. Major hepatic manifestations include steatosis and chemotherapy-associated steatohepatitis, sinusoidal obstruction syndrome, nodular regenerative hyperplasia leading to portal hypertension without classic cirrhosis, and chemotherapy-associated liver morphologic changes in hepatic metastases (pseudocirrhosis). Infectious and inflammatory complications are common in immunosuppressed patients. Immune checkpoint inhibit...",
-        "pmid": "43165451",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43165451/",
-        "doiUrl": "https://doi.org/10.1148/rg.260032",
-        "url": "https://doi.org/10.1148/rg.260032"
+        "authors": "Marrinan E, Lisman T, Roberts LN",
+        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：该英文报道关注最新动态：The global burden of chronic liver disease is significant, with bleeding and thr... 临床提示：该英文报道关注最新动态：Whilst routine laboratory assays suggest hypocoagulability, modern tests of haem...",
+        "abstract": "The global burden of chronic liver disease is significant, with bleeding and thrombosis frequent causes of morbidity and mortality in this population. Our understanding of haemostasis in chronic liver disease has dramatically shifted in recent decades. Historically regarded as an acquired bleeding disorder, we now understand that changes in haemostasis are complex. Whilst routine laboratory assays suggest hypocoagulability, modern tests of haemostasis as well as clinical observation have demonstrated that chronic liver disease may in fact be a hypercoagulable disorder. Furthermore, although bleeding episodes are common, they are frequently unrelated to changes in haemostasis. The presentatio...",
+        "pmid": "43172602",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43172602/",
+        "doiUrl": "https://doi.org/10.1016/j.jtha.2026.11.026",
+        "url": "https://doi.org/10.1016/j.jtha.2026.11.026"
       },
       {
-        "title": "Beta Blockers.",
-        "journal": "未知期刊",
-        "pubDate": "2026 Jan",
-        "studyType": "Study Guide",
-        "authors": "Farzam K, Jan A",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：PubMed 没有可用的摘要。 临床提示：β受体阻滞剂。",
-        "abstract": "No abstract available from PubMed.",
-        "pmid": "30422501",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/30422501/",
-        "doiUrl": "",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/30422501/"
-      },
-      {
-        "title": "Effects of Propranolol Dose and Heart Rate Reduction on the Development of Portal Hypertension-Related Complications in Compensated Cirrhosis.",
-        "journal": "Hospital pharmacy",
-        "pubDate": "2026 Dec 7",
+        "title": "Non-invasive portal hypertension risk stratification identifies a low-risk group for clinically significant varices before atezolizumab-bevacizumab in unresectable hepatocellular carcinoma.",
+        "journal": "Internal medicine journal",
+        "pubDate": "2026 Dec 11",
         "studyType": "Journal Article",
-        "authors": "Mingpun W, Saiyarat W, Dilokthornsakul P",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：用普萘洛尔降低门静脉压力可以减少门静脉高压相关并发症并提高代偿性肝硬化患者的生存率。 临床提示：本研究旨在评估普萘洛尔剂量≥80 mg/天或心率降低至≤60 bpm是否对门脉高压相关并发症具有额外的预防作用。",
-        "abstract": "Reducing portal pressure with propranolol may reduce portal hypertension-related complications and improve survival in patients with compensated cirrhosis. This study aimed to assess whether a propranolol dose of ≥80 mg/day or heart rate reduction to ≤60 bpm provides additional prophylactic effects against the portal hypertension-related complications. This retrospective cohort study included patients with compensated cirrhosis without prior portal hypertension-related complications. Patients were classified by propranolol dose (≥80 mg/day vs <80 mg/day) and heart rate (≤60 bpm vs >60 bpm). The primary outcome was a composite outcome of incidence of variceal hemorrhage, ascites, and hepatic ...",
-        "pmid": "43162716",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43162716/",
-        "doiUrl": "https://doi.org/10.1177/00185787261509595",
-        "url": "https://doi.org/10.1177/00185787261509595"
+        "authors": "Ismail AGM, Borce A, Duncan O",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究（样本量约为 68）。核心观点：该英文报道关注最新动态：Bevacizumab-containing therapy for unresectable hepatocellular carcinoma (HCC) c... 临床提示：该英文报道关注最新动态：We retrospectively evaluated a pragmatic non-invasive, Baveno-inspired risk stra...",
+        "abstract": "Bevacizumab-containing therapy for unresectable hepatocellular carcinoma (HCC) carries gastrointestinal bleeding risk, and pre-treatment gastroscopy is commonly performed prior to atezolizumab-bevacizumab (A + B) to assess for varices. We retrospectively evaluated a pragmatic non-invasive, Baveno-inspired risk stratification model for varices using platelet count, portal vein involvement and imaging features of portal hypertension in 68 patients commencing A + B across two tertiary centres. No low-risk patients (0/20) had varices or clinically significant varices on pre-treatment gastroscopy, compared with clinically significant varices in 9/48 (18.8%) higher-risk patients. These findings su...",
+        "pmid": "43170328",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43170328/",
+        "doiUrl": "https://doi.org/10.1111/imj.70740",
+        "url": "https://doi.org/10.1111/imj.70740"
       },
       {
-        "title": "Splenic Infarcts.",
-        "journal": "未知期刊",
-        "pubDate": "2026 Jan",
-        "studyType": "Study Guide",
-        "authors": "Killeen RB, Kahwaji CI",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：PubMed 没有可用的摘要。 临床提示：脾梗塞。",
-        "abstract": "No abstract available from PubMed.",
-        "pmid": "28613652",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/28613652/",
-        "doiUrl": "",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/28613652/"
+        "title": "Portal Hypertension in Primary Biliary Cholangitis: A Distinct Clinical Entity Requiring Tailored Diagnosis and Management.",
+        "journal": "Journal of clinical medicine",
+        "pubDate": "2026 Dec 4",
+        "studyType": "Journal Article / Review",
+        "authors": "Radu CI, Buzias M, Avram L",
+        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：该英文报道关注最新动态：Primary biliary cholangitis (PBC) can cause clinically significant portal hypert... 临床提示：该英文报道关注最新动态：Because the hepatic venous pressure gradient (HVPG) measures the sinusoidal grad...",
+        "abstract": "Primary biliary cholangitis (PBC) can cause clinically significant portal hypertension (CSPH) before cirrhosis develops. In early disease, resistance to portal flow is mainly presinusoidal, arising in the portal tract from inflammation, ductular reaction that obliterates portal venules, and portal fibrosis; sinusoidal lesions and, eventually, biliary cirrhosis are added as the disease progresses. Several of these lesions overlap with those of porto-sinusoidal vascular disorder. Because the hepatic venous pressure gradient (HVPG) measures the sinusoidal gradient, it may underestimate portal pressure, although it remains prognostic. Baveno criteria for ruling out CSPH appear safe in PBC, but l...",
+        "pmid": "43175509",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43175509/",
+        "doiUrl": "https://doi.org/10.3390/jcm15239559",
+        "url": "https://doi.org/10.3390/jcm15239559"
       },
       {
-        "title": "Minimally invasive esophagectomy for esophageal cancer: a first case report from a provincial hospital in Thailand.",
-        "journal": "International journal of surgery case reports",
-        "pubDate": "2026 Dec",
-        "studyType": "Case Reports / Journal Article",
-        "authors": "Trimitwittayakull T",
-        "zhSummary": "该文聚焦门静脉高压症，属于病例研究。核心观点：食管癌死亡率很高，食管切除术仍然是可切除疾病的主要治疗方法。 临床提示：微创食管切除术 (MIE) 已被证明可以降低术后发病率并促进康复，且不会影响肿瘤结果。",
-        "abstract": "Esophageal cancer is associated with a high mortality rate, and esophagectomy remains the main curative treatment for resectable disease. Minimally invasive esophagectomy (MIE) has been shown to reduce postoperative morbidity and enhance recovery without compromising oncologic outcomes. However, reports on the implementation of MIE in provincial hospitals with limited resources remain scarce. We report a 55-year-old man with mid-thoracic esophageal squamous cell carcinoma and compensated liver cirrhosis (Child-Pugh class A) and portal hypertension, who successfully underwent McKeown MIE at a provincial hospital in Thailand. The procedure was completed as planned by a multidisciplinary team w...",
-        "pmid": "43157678",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43157678/",
-        "doiUrl": "https://doi.org/10.1097/RC9.0000000000001293",
-        "url": "https://doi.org/10.1097/RC9.0000000000001293"
+        "title": "Multimodal Imaging Assessment of Schistosoma japonicum-Associated Liver Fibrosis: From Disease-Specific Phenotype Identification to Portal Hypertension Risk Stratification.",
+        "journal": "Diagnostics (Basel, Switzerland)",
+        "pubDate": "2026 Dec 2",
+        "studyType": "Journal Article / Review",
+        "authors": "Tao YL, Xia JC, Li YJ",
+        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：该英文报道关注最新动态：Portal branch thickening appears more closely associated with reduced portal flo... 临床提示：该英文报道关注最新动态：We examined which imaging findings indicate the current burden of portal hyperte...",
+        "abstract": "Hepatic fibrosis can persist after treatment for Schistosoma japonicum infection. We examined which imaging findings indicate the current burden of portal hypertension and how they can guide further assessment. For this narrative review, we searched PubMed and the China National Knowledge Infrastructure, checked reference lists, and synthesized findings by clinical question, taking account of species and reference standards. Grayscale ultrasound displays tissue echoes as shades of gray. It can show coexisting interseptal and portal fibrosis. Portal branch thickening appears more closely associated with reduced portal flow velocity or portosystemic collaterals than does the reticular parenchy...",
+        "pmid": "43174461",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43174461/",
+        "doiUrl": "https://doi.org/10.3390/diagnostics16234066",
+        "url": "https://doi.org/10.3390/diagnostics16234066"
       }
     ]
   },
   "news": {
     "world": [
       {
-        "titleZh": "汽车炸弹在基辅市中心炸死三名乌克兰高级军事官员",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“汽车炸弹在基辅市中心炸死三名乌克兰高级军事官员”。核心要点：谢尔希·西尔琴科准将是 12 年来在一系列针对乌克兰的致命袭击中丧生的乌克兰最高级别军人。",
+        "titleZh": "该英文报道关注最新动态：'It's a catastrophe': Moment blast rips through Serbia explosives factory...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：'It's a catastrophe': Moment blast rips through Serbia explosives factory...”。核心要点：该英文报道关注最新动态：A number of people are dead and hundreds injured, local officials sa...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Fri, 11 Dec 2026 14:22:47 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sat, 12 Dec 2026 11:33:13 GMT",
+        "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "特朗普祝贺以色列新任总理艾森科特，内塔尼亚胡誓言继续战斗",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“特朗普祝贺以色列新任总理艾森科特，内塔尼亚胡誓言继续战斗”。核心要点：以色列新政府在驱逐本杰明·内塔尼亚胡后就职，美国总统邀请加迪·艾森科特访问白宫。",
+        "titleZh": "该英文报道关注最新动态：One person killed in 'targeted attack on Muslim community' at Milwaukee mosque...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：One person killed in 'targeted attack on Muslim community' at Milwaukee mosque...”。核心要点：该英文报道关注最新动态：The 19-year-old suspect, who was fatally shot by an armed individual...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Fri, 11 Dec 2026 11:40:39 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sat, 12 Dec 2026 14:21:38 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "随着军事征召的加剧，厄立特里亚人逃往山区",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“随着军事征召的加剧，厄立特里亚人逃往山区”。核心要点：当局正在加倍加大征兵力度——目标对象是辍学者和70多岁的人。",
+        "titleZh": "该英文报道关注最新动态：Gaza doctors save baby delivered from mother killed in Israeli air strike...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Gaza doctors save baby delivered from mother killed in Israeli air strike...”。核心要点：该英文报道关注最新动态：The latest attacks have shattered a sense of cautious optimism at th...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Fri, 11 Dec 2026 08:02:42 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sat, 12 Dec 2026 12:44:39 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "热带气旋袭击马尔代夫并引发斯里兰卡洪水",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“热带气旋袭击马尔代夫并引发斯里兰卡洪水”。核心要点：马尔代夫在飓风“卡尼”到来之前宣布进入国家灾难状态。",
+        "titleZh": "该英文报道关注最新动态：Ryanair and Jet2 hit by data breach on 575,000 passengers...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Ryanair and Jet2 hit by data breach on 575,000 passengers...”。核心要点：该英文报道关注最新动态：Ryanair said the data breach was on about 500,000 passengers while J...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Fri, 11 Dec 2026 04:17:38 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sat, 12 Dec 2026 11:14:55 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "儿童获准保留在德国森林中发现的价值 28,000 欧元的金首饰",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“儿童获准保留在德国森林中发现的价值 28,000 欧元的金首饰”。核心要点：五月份，孩子们发现这些珠宝藏在一个用两个塑料袋包裹的玻璃罐里。",
+        "titleZh": "该英文报道关注最新动态：Ex-Catalan president renews independence call after returning to Spain from exil...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Ex-Catalan president renews independence call after returning to Spain from exil...”。核心要点：该英文报道关注最新动态：Carles Puigdemont fled to Belgium to avoid arrest after his regional...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Fri, 11 Dec 2026 15:11:21 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sat, 12 Dec 2026 13:56:31 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
       {
-        "titleZh": "英国经济十月停滞但总体增长强劲",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“英国经济十月停滞但总体增长强劲”。核心要点：十月份经济未能增长，弱于分析师预期。",
+        "titleZh": "该英文报道关注最新动态：Ryanair and Jet2 hit by data breach on 575,000 passengers...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Ryanair and Jet2 hit by data breach on 575,000 passengers...”。核心要点：该英文报道关注最新动态：Ryanair said the data breach was on about 500,000 passengers while J...",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Sat, 12 Dec 2026 11:14:55 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "该英文报道关注最新动态：Jensen Huang was unsure if he had security clearance. How is that possible?...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Jensen Huang was unsure if he had security clearance. How is that possible?...”。核心要点：该英文报道关注最新动态：The Nvidia boss's testimony to US lawmakers has raised more question...",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Fri, 11 Dec 2026 21:49:15 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "该英文报道关注最新动态：UK economy stalls in October but overall growth robust...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：UK economy stalls in October but overall growth robust...”。核心要点：该英文报道关注最新动态：The economy failed to grow in October, which was weaker than analyst...",
         "source": "BBC",
         "sourceLang": "English",
         "publishedAt": "Fri, 11 Dec 2026 10:07:51 GMT",
         "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "司机在“黑点”每升汽油多收12便士",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“司机在“黑点”每升汽油多收12便士”。核心要点：竞争监管机构表示，在零售商竞争较少的地区，车库收费更高。",
+        "titleZh": "该英文报道关注最新动态：Drivers charged up to 12p more per litre for petrol in 'blackspots'...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Drivers charged up to 12p more per litre for petrol in 'blackspots'...”。核心要点：该英文报道关注最新动态：The competition regulator said garages charged more in areas where t...",
         "source": "BBC",
         "sourceLang": "English",
         "publishedAt": "Fri, 11 Dec 2026 13:47:05 GMT",
         "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "因美伊战争和平希望油价跌至8月以来最低",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“因美伊战争和平希望油价跌至8月以来最低”。核心要点：美国和以色列发生的事件引发了中东敌对行动缓和的希望，基准油价下跌。",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Fri, 11 Dec 2026 13:53:36 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "尽管黄仁勋誓言要彻底改革英伟达的芯片销售，但他的证词激怒了美国立法者",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“尽管黄仁勋誓言要彻底改革英伟达的芯片销售，但他的证词激怒了美国立法者”。核心要点：就在黄仁勋向美国议员发表上述言论的几天前，他承认该公司的人工智能芯片被走私到中国，引发了人们对国家安全的担忧。",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Fri, 11 Dec 2026 11:15:53 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "从圣诞派对到离职：你应该总是去参加工作社交活动吗？",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“从圣诞派对到离职：你应该总是去参加工作社交活动吗？”。核心要点：无论是非正式的饮料或膳食，还是有组织的工作社交或圣诞聚会，在工作之外与同事共度时光可能会产生意见分歧。",
+        "titleZh": "该英文报道关注最新动态：From Christmas parties to leaving dos: Should you always go to work socials?...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：From Christmas parties to leaving dos: Should you always go to work socials?...”。核心要点：该英文报道关注最新动态：Whether it's an informal drink or meal, or an organised work social ...",
         "source": "BBC",
         "sourceLang": "English",
         "publishedAt": "Fri, 11 Dec 2026 00:01:36 GMT",
