@@ -1,145 +1,92 @@
 {
-  "updatedAt": "2026-12-12T15:37:10.994Z",
+  "updatedAt": "2026-12-13T14:25:21.283Z",
   "topics": {
     "htn_kidney": [],
-    "portal_hypertension": [
-      {
-        "title": "Basics in Bleeding and Thrombosis in Chronic Liver Disease.",
-        "journal": "Journal of thrombosis and haemostasis : JTH",
-        "pubDate": "2026 Dec 11",
-        "studyType": "Journal Article / Review",
-        "authors": "Marrinan E, Lisman T, Roberts LN",
-        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：该英文报道关注最新动态：The global burden of chronic liver disease is significant, with bleeding and thr... 临床提示：该英文报道关注最新动态：Whilst routine laboratory assays suggest hypocoagulability, modern tests of haem...",
-        "abstract": "The global burden of chronic liver disease is significant, with bleeding and thrombosis frequent causes of morbidity and mortality in this population. Our understanding of haemostasis in chronic liver disease has dramatically shifted in recent decades. Historically regarded as an acquired bleeding disorder, we now understand that changes in haemostasis are complex. Whilst routine laboratory assays suggest hypocoagulability, modern tests of haemostasis as well as clinical observation have demonstrated that chronic liver disease may in fact be a hypercoagulable disorder. Furthermore, although bleeding episodes are common, they are frequently unrelated to changes in haemostasis. The presentatio...",
-        "pmid": "43172602",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43172602/",
-        "doiUrl": "https://doi.org/10.1016/j.jtha.2026.11.026",
-        "url": "https://doi.org/10.1016/j.jtha.2026.11.026"
-      },
-      {
-        "title": "Non-invasive portal hypertension risk stratification identifies a low-risk group for clinically significant varices before atezolizumab-bevacizumab in unresectable hepatocellular carcinoma.",
-        "journal": "Internal medicine journal",
-        "pubDate": "2026 Dec 11",
-        "studyType": "Journal Article",
-        "authors": "Ismail AGM, Borce A, Duncan O",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究（样本量约为 68）。核心观点：该英文报道关注最新动态：Bevacizumab-containing therapy for unresectable hepatocellular carcinoma (HCC) c... 临床提示：该英文报道关注最新动态：We retrospectively evaluated a pragmatic non-invasive, Baveno-inspired risk stra...",
-        "abstract": "Bevacizumab-containing therapy for unresectable hepatocellular carcinoma (HCC) carries gastrointestinal bleeding risk, and pre-treatment gastroscopy is commonly performed prior to atezolizumab-bevacizumab (A + B) to assess for varices. We retrospectively evaluated a pragmatic non-invasive, Baveno-inspired risk stratification model for varices using platelet count, portal vein involvement and imaging features of portal hypertension in 68 patients commencing A + B across two tertiary centres. No low-risk patients (0/20) had varices or clinically significant varices on pre-treatment gastroscopy, compared with clinically significant varices in 9/48 (18.8%) higher-risk patients. These findings su...",
-        "pmid": "43170328",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43170328/",
-        "doiUrl": "https://doi.org/10.1111/imj.70740",
-        "url": "https://doi.org/10.1111/imj.70740"
-      },
-      {
-        "title": "Portal Hypertension in Primary Biliary Cholangitis: A Distinct Clinical Entity Requiring Tailored Diagnosis and Management.",
-        "journal": "Journal of clinical medicine",
-        "pubDate": "2026 Dec 4",
-        "studyType": "Journal Article / Review",
-        "authors": "Radu CI, Buzias M, Avram L",
-        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：该英文报道关注最新动态：Primary biliary cholangitis (PBC) can cause clinically significant portal hypert... 临床提示：该英文报道关注最新动态：Because the hepatic venous pressure gradient (HVPG) measures the sinusoidal grad...",
-        "abstract": "Primary biliary cholangitis (PBC) can cause clinically significant portal hypertension (CSPH) before cirrhosis develops. In early disease, resistance to portal flow is mainly presinusoidal, arising in the portal tract from inflammation, ductular reaction that obliterates portal venules, and portal fibrosis; sinusoidal lesions and, eventually, biliary cirrhosis are added as the disease progresses. Several of these lesions overlap with those of porto-sinusoidal vascular disorder. Because the hepatic venous pressure gradient (HVPG) measures the sinusoidal gradient, it may underestimate portal pressure, although it remains prognostic. Baveno criteria for ruling out CSPH appear safe in PBC, but l...",
-        "pmid": "43175509",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43175509/",
-        "doiUrl": "https://doi.org/10.3390/jcm15239559",
-        "url": "https://doi.org/10.3390/jcm15239559"
-      },
-      {
-        "title": "Multimodal Imaging Assessment of Schistosoma japonicum-Associated Liver Fibrosis: From Disease-Specific Phenotype Identification to Portal Hypertension Risk Stratification.",
-        "journal": "Diagnostics (Basel, Switzerland)",
-        "pubDate": "2026 Dec 2",
-        "studyType": "Journal Article / Review",
-        "authors": "Tao YL, Xia JC, Li YJ",
-        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：该英文报道关注最新动态：Portal branch thickening appears more closely associated with reduced portal flo... 临床提示：该英文报道关注最新动态：We examined which imaging findings indicate the current burden of portal hyperte...",
-        "abstract": "Hepatic fibrosis can persist after treatment for Schistosoma japonicum infection. We examined which imaging findings indicate the current burden of portal hypertension and how they can guide further assessment. For this narrative review, we searched PubMed and the China National Knowledge Infrastructure, checked reference lists, and synthesized findings by clinical question, taking account of species and reference standards. Grayscale ultrasound displays tissue echoes as shades of gray. It can show coexisting interseptal and portal fibrosis. Portal branch thickening appears more closely associated with reduced portal flow velocity or portosystemic collaterals than does the reticular parenchy...",
-        "pmid": "43174461",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43174461/",
-        "doiUrl": "https://doi.org/10.3390/diagnostics16234066",
-        "url": "https://doi.org/10.3390/diagnostics16234066"
-      }
-    ]
+    "portal_hypertension": []
   },
   "news": {
     "world": [
       {
-        "titleZh": "该英文报道关注最新动态：'It's a catastrophe': Moment blast rips through Serbia explosives factory...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：'It's a catastrophe': Moment blast rips through Serbia explosives factory...”。核心要点：该英文报道关注最新动态：A number of people are dead and hundreds injured, local officials sa...",
+        "titleZh": "塞尔维亚爆炸现场冒出浓烟，原因尚不清楚",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“塞尔维亚爆炸现场冒出浓烟，原因尚不清楚”。核心要点：爆炸造成 13 人死亡、近 1,800 人受伤，居民仍不被允许返回家园。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sat, 12 Dec 2026 11:33:13 GMT",
-        "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sun, 13 Dec 2026 10:38:08 GMT",
+        "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：One person killed in 'targeted attack on Muslim community' at Milwaukee mosque...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：One person killed in 'targeted attack on Muslim community' at Milwaukee mosque...”。核心要点：该英文报道关注最新动态：The 19-year-old suspect, who was fatally shot by an armed individual...",
+        "titleZh": "我们对塞尔维亚工厂致命爆炸的了解",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“我们对塞尔维亚工厂致命爆炸的了解”。核心要点：当局并未排除蓄意破坏引发多起爆炸、造成 13 人死亡、数百人受伤的可能性。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sat, 12 Dec 2026 14:21:38 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sun, 13 Dec 2026 06:34:05 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Gaza doctors save baby delivered from mother killed in Israeli air strike...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Gaza doctors save baby delivered from mother killed in Israeli air strike...”。核心要点：该英文报道关注最新动态：The latest attacks have shattered a sense of cautious optimism at th...",
+        "titleZh": "被害厨师梁杰才的家人呼吁团结，在美国各地举行集会纪念他",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“被害厨师梁杰才的家人呼吁团结，在美国各地举行集会纪念他”。核心要点：周六，至少 84 个城市举行了 100 多场集会，抗议者要求追究“Jacky”被杀的责任并改善公共安全。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sat, 12 Dec 2026 12:44:39 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sun, 13 Dec 2026 00:13:23 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Ryanair and Jet2 hit by data breach on 575,000 passengers...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Ryanair and Jet2 hit by data breach on 575,000 passengers...”。核心要点：该英文报道关注最新动态：Ryanair said the data breach was on about 500,000 passengers while J...",
+        "titleZh": "卡尼表示，加拿大和印度将削减或取消大部分双边关税",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“卡尼表示，加拿大和印度将削减或取消大部分双边关税”。核心要点：两国领导人表示，他们已成功完成贸易协议谈判。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sat, 12 Dec 2026 11:14:55 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sun, 13 Dec 2026 03:36:30 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Ex-Catalan president renews independence call after returning to Spain from exil...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Ex-Catalan president renews independence call after returning to Spain from exil...”。核心要点：该英文报道关注最新动态：Carles Puigdemont fled to Belgium to avoid arrest after his regional...",
+        "titleZh": "路易斯安那州决选后，共和党赢得中期选举最后两个众议院席位",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“路易斯安那州决选后，共和党赢得中期选举最后两个众议院席位”。核心要点：周六的投票是在没有候选人在 11 月中期选举中赢得多数席位后触发的。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sat, 12 Dec 2026 13:56:31 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sun, 13 Dec 2026 11:33:40 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
       {
-        "titleZh": "该英文报道关注最新动态：Ryanair and Jet2 hit by data breach on 575,000 passengers...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Ryanair and Jet2 hit by data breach on 575,000 passengers...”。核心要点：该英文报道关注最新动态：Ryanair said the data breach was on about 500,000 passengers while J...",
+        "titleZh": "宫殿对安德鲁银行家与朝鲜的联系发出警告",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“宫殿对安德鲁银行家与朝鲜的联系发出警告”。核心要点：白金汉宫向外国政府转发了有关前安德鲁王子商业伙伴的信息。",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Sun, 13 Dec 2026 06:01:25 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "寻找失踪航班 MH370 的工作重新开始——但找到它能解开谜团吗？",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“寻找失踪航班 MH370 的工作重新开始——但找到它能解开谜团吗？”。核心要点：2014年马航客机失踪，即使今天找到残骸，它能告诉我们发生了什么吗？",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Sun, 13 Dec 2026 00:27:57 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "圣诞节前如何保护您的包裹免遭小偷的侵害",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“圣诞节前如何保护您的包裹免遭小偷的侵害”。核心要点：专家分享了如何防止上门包裹被盗以及包裹被盗后该怎么办的提示。",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Sun, 13 Dec 2026 01:30:35 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "Ryanair 和 Jet2 遭遇 575,000 名乘客数据泄露",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“Ryanair 和 Jet2 遭遇 575,000 名乘客数据泄露”。核心要点：Ryanair 表示约 500,000 名乘客的数据泄露，而 Jet2 表示 75,000 名乘客的“有限个人数据”受到影响",
         "source": "BBC",
         "sourceLang": "English",
         "publishedAt": "Sat, 12 Dec 2026 11:14:55 GMT",
         "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Jensen Huang was unsure if he had security clearance. How is that possible?...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Jensen Huang was unsure if he had security clearance. How is that possible?...”。核心要点：该英文报道关注最新动态：The Nvidia boss's testimony to US lawmakers has raised more question...",
+        "titleZh": "黄仁勋不确定自己是否有安全许可。这怎么可能？",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“黄仁勋不确定自己是否有安全许可。这怎么可能？”。核心要点：这位英伟达老板向美国立法者提供的证词引发了人们对其处理国家安全问题的方式的更多质疑。",
         "source": "BBC",
         "sourceLang": "English",
         "publishedAt": "Fri, 11 Dec 2026 21:49:15 GMT",
         "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "该英文报道关注最新动态：UK economy stalls in October but overall growth robust...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：UK economy stalls in October but overall growth robust...”。核心要点：该英文报道关注最新动态：The economy failed to grow in October, which was weaker than analyst...",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Fri, 11 Dec 2026 10:07:51 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "该英文报道关注最新动态：Drivers charged up to 12p more per litre for petrol in 'blackspots'...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Drivers charged up to 12p more per litre for petrol in 'blackspots'...”。核心要点：该英文报道关注最新动态：The competition regulator said garages charged more in areas where t...",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Fri, 11 Dec 2026 13:47:05 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "该英文报道关注最新动态：From Christmas parties to leaving dos: Should you always go to work socials?...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：From Christmas parties to leaving dos: Should you always go to work socials?...”。核心要点：该英文报道关注最新动态：Whether it's an informal drink or meal, or an organised work social ...",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Fri, 11 Dec 2026 00:01:36 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
