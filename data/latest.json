@@ -1,158 +1,120 @@
 {
-  "updatedAt": "2026-12-15T20:20:58.340Z",
+  "updatedAt": "2026-12-16T12:21:30.071Z",
   "topics": {
-    "htn_kidney": [],
+    "htn_kidney": [
+      {
+        "title": "Circulating ANGPTL4 predicts CKD and ESKD risk: insights from large-scale proteomics and senescence mechanisms.",
+        "journal": "Cell & bioscience",
+        "pubDate": "2026 Sep 26",
+        "studyType": "Journal Article",
+        "authors": "Chang H, Lin R, Gu X",
+        "zhSummary": "该文聚焦高血压肾病，属于临床研究。核心观点：该英文报道关注最新动态：The global burden of chronic kidney disease (CKD) is increasing significantly, w... 临床提示：该英文报道关注最新动态：Growing evidence links angiopoietin-like protein 4 (ANGPTL4) to both aging and C...",
+        "abstract": "The global burden of chronic kidney disease (CKD) is increasing significantly, with aging recognized as a major risk factor associated with accelerated biological aging and poor renal outcomes. Growing evidence links angiopoietin-like protein 4 (ANGPTL4) to both aging and CKD pathogenesis, suggesting its potential as a therapeutic target and warranting further exploration. We analyzed 53,014 UK Biobank participants with complete data in a human cohort study, employing multivariate Cox regression, Pearson correlation, and mediation analysis, and validated the findings in an external cohort. To investigate the role of ANGPTL4 in CKD, we established two mouse models: 5/6 nephrectomy-induced CKD...",
+        "pmid": "43194191",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43194191/",
+        "doiUrl": "https://doi.org/10.1186/s13578-026-01654-4",
+        "url": "https://doi.org/10.1186/s13578-026-01654-4"
+      }
+    ],
     "portal_hypertension": [
       {
-        "title": "Endohepatology: emerging concepts and advances in the management of portal hypertension and gastric varices.",
-        "journal": "Current opinion in gastroenterology",
-        "pubDate": "2027 Jan 1",
-        "studyType": "Journal Article",
-        "authors": "Edelson JC, Mertz AT, Pak K",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：There have been significant recent advances in the measurement of portal pressur... 临床提示：该英文报道关注最新动态：However, in one study, it was shown to predict decompensation better than HVPG (...",
-        "abstract": "Endoscopic ultrasound (EUS) can now be used to enhance the care of patients with cirrhosis and portal hypertension. There have been significant recent advances in the measurement of portal pressure and especially in the treatment of gastric varices. Here we review EUS-guided portal pressure gradient (EUS-PPG) measurement, the current state of EUS guided treatment for gastric varices. EUS-PPG correlates with the hepatic venous pressure gradient (HVPG) across populations (pooled r 0.81-0.82) but agrees poorly in individual patients, worst in presinusoidal disease. However, in one study, it was shown to predict decompensation better than HVPG (C-index 0.78 vs. 0.56). A European Society for Gast...",
-        "pmid": "43185432",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43185432/",
-        "doiUrl": "https://doi.org/10.1097/MOG.0000000000001205",
-        "url": "https://doi.org/10.1097/MOG.0000000000001205"
-      },
-      {
-        "title": "Prospective evaluation of thoracoscopic placement of ameroid ring constrictors for the attenuation of portoazygos shunts in dogs.",
-        "journal": "Veterinary surgery : VS",
+        "title": "Disease progression and all-cause mortality among adults with chronic liver disease in Wales: a population-based cohort study.",
+        "journal": "BMJ open",
         "pubDate": "2026 Dec 15",
         "studyType": "Journal Article",
-        "authors": "Carroll KA, McNamara KL, Fox-Alvarez WA",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：To evaluate the safety and feasibility of thoracoscopic ameroid ring constrictor... 临床提示：该英文报道关注最新动态：Eight client-owned dogs were prospectively enrolled at two university teaching h...",
-        "abstract": "To evaluate the safety and feasibility of thoracoscopic ameroid ring constrictor (ARC) attenuation of portazygos (PA) shunts in dogs. Prospective clinical trial. Eight client-owned dogs were prospectively enrolled at two university teaching hospitals. Preoperative computed tomography angiography (CTA) and bloodwork were performed. Thoracoscopic PA shunt attenuation was performed in all dogs. Postoperative rechecks were performed at 3-month intervals until no persistent flow was seen on CTA and serum bile acids were within normal limits. Thoracoscopic ARC placement was successfully performed in all eight dogs without conversion or major intraoperative adverse events. Shunt attenuation was ach...",
-        "pmid": "43189032",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43189032/",
-        "doiUrl": "https://doi.org/10.1111/vsu.70192",
-        "url": "https://doi.org/10.1111/vsu.70192"
-      },
-      {
-        "title": "First decompensation as a dynamic predictor of survival in compensated advanced chronic liver disease: individual participant data meta-analysis.",
-        "journal": "Gut",
-        "pubDate": "2026 Dec 14",
-        "studyType": "Journal Article",
-        "authors": "Rodrigues SG, D'Amico G, Tripathi D",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：Cumulative incidence functions of ascites, variceal bleeding, hepatic encephalop... 临床提示：该英文报道关注最新动态：We evaluated the incidence of decompensation and hepatocellular carcinoma (HCC),...",
-        "abstract": "We evaluated the incidence of decompensation and hepatocellular carcinoma (HCC), and their impact on mortality in compensated advanced chronic liver disease. Systematic review and individual participant data meta-analysis registered with PROSPERO: CRD42022368996. We searched MEDLINE/PubMed and EMBASE for prospective studies on cirrhosis decompensation published from 1 January 2006 to 12 March 2026. Cumulative incidence functions of ascites, variceal bleeding, hepatic encephalopathy (HE), jaundice and HCC were estimated with death and transplantation as competing risks. Adjusted prognostic effects of each event were evaluated, specifically, as time-varying covariates in cause-specific Cox mod...",
-        "pmid": "43187395",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43187395/",
-        "doiUrl": "https://doi.org/10.1136/gutjnl-2026-338272",
-        "url": "https://doi.org/10.1136/gutjnl-2026-338272"
-      },
-      {
-        "title": "Consensus Guidelines: Best Practices for Detection, Assessment and Management of Suspected Acute Drug-Induced Liver Injury Occurring During Clinical Trials in Biliary Atresia.",
-        "journal": "Drug safety",
-        "pubDate": "2026 Dec 14",
-        "studyType": "Journal Article / Review",
-        "authors": "Shneider BL, Hawthorne K, Treem W",
-        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：该英文报道关注最新动态：Yet, there are no published monitoring recommendations for clinical trials focus... 临床提示：该英文报道关注最新动态：Monitoring for potential drug-induced liver injury is complicated in the setting...",
-        "abstract": "Monitoring for potential drug-induced liver injury is complicated in the setting of pre-existing liver injury. Yet, there are no published monitoring recommendations for clinical trials focused on biliary atresia, a disease characterized by significant cholestatic liver injury and the leading indication for liver transplantation in children. A novel collaboration between the NIH-funded Childhood Liver Disease Network and the IQ Consortium Drug-Induced Liver Injury Initiative was established to develop monitoring recommendations. Acknowledging that the natural history of biliary atresia is characterized by distinct phases of disease with subgrouping of patients within the phases based upon di...",
-        "pmid": "43184911",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43184911/",
-        "doiUrl": "https://doi.org/10.1007/s40264-026-01758-3",
-        "url": "https://doi.org/10.1007/s40264-026-01758-3"
-      },
-      {
-        "title": "Rapid computational assessment of portal pressure after transjugular intrahepatic portosystemic shunt (TIPS).",
-        "journal": "Journal of biomechanics",
-        "pubDate": "2026 Dec 7",
-        "studyType": "Journal Article",
-        "authors": "Wang T, Shen Y, Xia Y",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究（样本量约为 18）。核心观点：该英文报道关注最新动态：Transjugular intrahepatic portosystemic shunt (TIPS) effectively relieves portal... 临床提示：该英文报道关注最新动态：Although existing computational models may provide non-invasive assessment of po...",
-        "abstract": "Transjugular intrahepatic portosystemic shunt (TIPS) effectively relieves portal hypertension; however, its clinical outcome strongly depends on post-TIPS portal pressure. Although existing computational models may provide non-invasive assessment of post-TIPS portal pressure in addition to the invasive measurement, the time-consuming three-dimensional simulations hinder their clinical application. Therefore, this study aimed to develop a novel computational hemodynamic model for rapid assessment of post-TIPS portal pressure. For this purpose, geometrically parameterized models of the portal veins and the shunt were first constructed based on the clinical data of 18 patients. Subsequently, in...",
-        "pmid": "43186463",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43186463/",
-        "doiUrl": "https://doi.org/10.1016/j.jbiomech.2026.113729",
-        "url": "https://doi.org/10.1016/j.jbiomech.2026.113729"
+        "authors": "Gao J, Ahmed H, Akbari A",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：To examine the association between baseline chronic liver disease (CLD) stage an... 临床提示：该英文报道关注最新动态：To examine the association between baseline chronic liver disease (CLD) stage an...",
+        "abstract": "To examine the association between baseline chronic liver disease (CLD) stage and subsequent hepatic decompensation or hepatocellular carcinoma (HCC) and the association between disease progression and all-cause mortality using linked routinely collected health records in Wales. We conducted a population-based cohort study using linked primary and secondary care data in Wales. Adults with a first recorded diagnosis of CLD, including cirrhosis, between 2004 and 2024. The primary outcome was the first occurrence of hepatic decompensation or HCC, analysed using cumulative incidence functions and Fine-Gray models with death as a competing event. The secondary outcome was all-cause mortality, ana...",
+        "pmid": "43193150",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43193150/",
+        "doiUrl": "https://doi.org/10.1136/bmjopen-2026-123907",
+        "url": "https://doi.org/10.1136/bmjopen-2026-123907"
       }
     ]
   },
   "news": {
     "world": [
       {
-        "titleZh": "该英文报道关注最新动态：Russia and Ukraine begin largest prisoner exchange of the war...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Russia and Ukraine begin largest prisoner exchange of the war...”。核心要点：该英文报道关注最新动态：The first part of the exchange has taken place in Belarus on Tuesday...",
+        "titleZh": "特朗普在 G20 峰会闭幕时称普京希望达成协议，但泽连斯基不同意",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“特朗普在 G20 峰会闭幕时称普京希望达成协议，但泽连斯基不同意”。核心要点：为期两天的活动即将结束，乌克兰主导了讨论，但人工智能监管方面进展甚微。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 15 Dec 2026 17:38:11 GMT",
+        "publishedAt": "Wed, 16 Dec 2026 10:02:36 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "G20暴露特朗普与盟友在俄罗斯问题上的分歧",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“G20暴露特朗普与盟友在俄罗斯问题上的分歧”。核心要点：英国广播公司 (BBC) 的莎拉·史密斯 (Sarah Smith) 重点介绍了峰会的关键时刻，以及美国与其最亲密伙伴之间出现的分歧。",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Wed, 16 Dec 2026 01:44:27 GMT",
+        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "美国特使库什纳和维特科夫出席俄罗斯-乌克兰囚犯交换",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“美国特使库什纳和维特科夫出席俄罗斯-乌克兰囚犯交换”。核心要点：周三是这场持续战争中迄今为止规模最大的战俘交换的第二天。",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Wed, 16 Dec 2026 11:36:02 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "俄罗斯和乌克兰开始战争中最大规模的战俘交换",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“俄罗斯和乌克兰开始战争中最大规模的战俘交换”。核心要点：上个月在阿布扎比举行的会谈期间就交换达成一致后，交换的第一部分于周二在白俄罗斯进行。",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Tue, 15 Dec 2026 21:32:38 GMT",
         "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Trump agrees to answer questions under oath in BBC defamation lawsuit...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Trump agrees to answer questions under oath in BBC defamation lawsuit...”。核心要点：该英文报道关注最新动态：The US president is expected to sit for his deposition from 19 Janua...",
+        "titleZh": "Anthropic 表示，人类已经无法跟上人工智能的步伐了",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“Anthropic 表示，人类已经无法跟上人工智能的步伐了”。核心要点：联合创始人杰克·克拉克 (Jack Clark) 表示，所谓的“奇点”——人工智能领域的领军人物长期以来所预言的——正在发生。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 15 Dec 2026 18:22:58 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "该英文报道关注最新动态：Oklahoma town reels after police force quits following violent traffic stop...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Oklahoma town reels after police force quits following violent traffic stop...”。核心要点：该英文报道关注最新动态：A police officer used a stun gun on a 70-year-old woman, causing a f...",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Tue, 15 Dec 2026 11:00:17 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "该英文报道关注最新动态：AfD premier plans office to organise 'remigration' from eastern German state...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：AfD premier plans office to organise 'remigration' from eastern German state...”。核心要点：该英文报道关注最新动态：Ulrich Siegmund announces a string of policies including the highly ...",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Tue, 15 Dec 2026 17:02:38 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "该英文报道关注最新动态：Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive...”。核心要点：该英文报道关注最新动态：The museum that houses the Italian Renaissance masterpiece will incr...",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Tue, 15 Dec 2026 19:32:53 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 15 Dec 2026 18:02:43 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
       {
-        "titleZh": "该英文报道关注最新动态：Sainsbury's hit by data breach as spate of cyber incidents continues...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Sainsbury's hit by data breach as spate of cyber incidents continues...”。核心要点：该英文报道关注最新动态：Names, phone numbers, email and home addresses are thought to have b...",
+        "titleZh": "英国通胀率保持稳定，因为更便宜的燃料抵消了更高的食品成本",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“英国通胀率保持稳定，因为更便宜的燃料抵消了更高的食品成本”。核心要点：英国国家统计局表示，柴油和汽油价格下降有助于抵消食品和服装通胀上升的影响。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 15 Dec 2026 13:07:23 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 16 Dec 2026 09:11:30 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Millions of drivers face possible payment delays after car finance compensation ...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Millions of drivers face possible payment delays after car finance compensation ...”。核心要点：该英文报道关注最新动态：An estimated 19 million complaints are affected with the average pay...",
+        "titleZh": "The Range、Wilko 和 Homebase 警告客户数据在最新网络泄露中被访问",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“The Range、Wilko 和 Homebase 警告客户数据在最新网络泄露中被访问”。核心要点：高街零售商的母公司表示，未经授权的第三方访问了其系统。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 15 Dec 2026 16:46:39 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 16 Dec 2026 12:01:59 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Pay growth fails to outstrip price rises for first time in more than three years...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Pay growth fails to outstrip price rises for first time in more than three years...”。核心要点：该英文报道关注最新动态：Growth in regular earnings slowed to 3.4% in the three months to Oct...",
+        "titleZh": "政府提议向所有家庭收取 150 英镑的费用，以资助 ​​BBC",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“政府提议向所有家庭收取 150 英镑的费用，以资助 ​​BBC”。核心要点：首相表示，在新模式下，“每个人都将被要求做出贡献”，执照费将从 180 英镑下调。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 15 Dec 2026 08:44:20 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 16 Dec 2026 09:09:25 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Tesla's self-driving system approved for whole of EU...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Tesla's self-driving system approved for whole of EU...”。核心要点：该英文报道关注最新动态：Tesla says the approval is a \"positive step towards UK release\" of t...",
+        "titleZh": "美国商务部长卢特尼克可能因英伟达丑闻而面临的关键问题",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“美国商务部长卢特尼克可能因英伟达丑闻而面临的关键问题”。核心要点：霍华德·卢特尼克 (Howard Lutnick) 将在参议院银行委员会作证，预计他将在英伟达芯片和中国问题上受到压力。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 15 Dec 2026 14:06:38 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 16 Dec 2026 05:55:59 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Meet the supermarket bargain hunters doing Christmas dinner for under £20...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Meet the supermarket bargain hunters doing Christmas dinner for under £20...”。核心要点：该英文报道关注最新动态：As shoppers try to drive down the cost of a Christmas dinner, some a...",
+        "titleZh": "特易购计划通过无人机运送杂货",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“特易购计划通过无人机运送杂货”。核心要点：如果试验获得批准，这可能是朝着更广泛使用无人机送货的方向迈出的重要一步。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 15 Dec 2026 15:14:24 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 16 Dec 2026 07:44:32 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
