@@ -1,120 +1,106 @@
 {
-  "updatedAt": "2026-12-16T12:21:30.071Z",
+  "updatedAt": "2026-12-17T07:17:35.386Z",
   "topics": {
-    "htn_kidney": [
-      {
-        "title": "Circulating ANGPTL4 predicts CKD and ESKD risk: insights from large-scale proteomics and senescence mechanisms.",
-        "journal": "Cell & bioscience",
-        "pubDate": "2026 Sep 26",
-        "studyType": "Journal Article",
-        "authors": "Chang H, Lin R, Gu X",
-        "zhSummary": "该文聚焦高血压肾病，属于临床研究。核心观点：该英文报道关注最新动态：The global burden of chronic kidney disease (CKD) is increasing significantly, w... 临床提示：该英文报道关注最新动态：Growing evidence links angiopoietin-like protein 4 (ANGPTL4) to both aging and C...",
-        "abstract": "The global burden of chronic kidney disease (CKD) is increasing significantly, with aging recognized as a major risk factor associated with accelerated biological aging and poor renal outcomes. Growing evidence links angiopoietin-like protein 4 (ANGPTL4) to both aging and CKD pathogenesis, suggesting its potential as a therapeutic target and warranting further exploration. We analyzed 53,014 UK Biobank participants with complete data in a human cohort study, employing multivariate Cox regression, Pearson correlation, and mediation analysis, and validated the findings in an external cohort. To investigate the role of ANGPTL4 in CKD, we established two mouse models: 5/6 nephrectomy-induced CKD...",
-        "pmid": "43194191",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43194191/",
-        "doiUrl": "https://doi.org/10.1186/s13578-026-01654-4",
-        "url": "https://doi.org/10.1186/s13578-026-01654-4"
-      }
-    ],
+    "htn_kidney": [],
     "portal_hypertension": [
       {
-        "title": "Disease progression and all-cause mortality among adults with chronic liver disease in Wales: a population-based cohort study.",
-        "journal": "BMJ open",
-        "pubDate": "2026 Dec 15",
-        "studyType": "Journal Article",
-        "authors": "Gao J, Ahmed H, Akbari A",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：To examine the association between baseline chronic liver disease (CLD) stage an... 临床提示：该英文报道关注最新动态：To examine the association between baseline chronic liver disease (CLD) stage an...",
-        "abstract": "To examine the association between baseline chronic liver disease (CLD) stage and subsequent hepatic decompensation or hepatocellular carcinoma (HCC) and the association between disease progression and all-cause mortality using linked routinely collected health records in Wales. We conducted a population-based cohort study using linked primary and secondary care data in Wales. Adults with a first recorded diagnosis of CLD, including cirrhosis, between 2004 and 2024. The primary outcome was the first occurrence of hepatic decompensation or HCC, analysed using cumulative incidence functions and Fine-Gray models with death as a competing event. The secondary outcome was all-cause mortality, ana...",
-        "pmid": "43193150",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43193150/",
-        "doiUrl": "https://doi.org/10.1136/bmjopen-2026-123907",
-        "url": "https://doi.org/10.1136/bmjopen-2026-123907"
+        "title": "Portopulmonary hypertension: updated insights into pathobiological mechanisms and therapies.",
+        "journal": "European respiratory review : an official journal of the European Respiratory Society",
+        "pubDate": "2026 Oct",
+        "studyType": "Journal Article / Review",
+        "authors": "Daniel VJ, Archer SL, Prisco SZ",
+        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：该英文报道关注最新动态：Portopulmonary hypertension (POPH) is a distinct subtype of pulmonary arterial h... 临床提示：该英文报道关注最新动态：POPH is usually secondary to chronic liver disease, occurring in ∼2% of patients...",
+        "abstract": "Portopulmonary hypertension (POPH) is a distinct subtype of pulmonary arterial hypertension that occurs in patients with coexisting portal hypertension. POPH is usually secondary to chronic liver disease, occurring in ∼2% of patients with cirrhosis, but it can also result from extrahepatic causes of portal hypertension. POPH is a complex disease with overlapping mechanisms that result in obstructive pulmonary vascular remodelling and increased pulmonary vascular resistance, ultimately leading to right heart failure. Although the precise pathogenesis of POPH remains incompletely understood, multiple interrelated factors have been implicated. We conducted a review of the literature examining p...",
+        "pmid": "43198977",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43198977/",
+        "doiUrl": "https://doi.org/10.1183/16000617.0129-2026",
+        "url": "https://doi.org/10.1183/16000617.0129-2026"
       }
     ]
   },
   "news": {
     "world": [
       {
-        "titleZh": "特朗普在 G20 峰会闭幕时称普京希望达成协议，但泽连斯基不同意",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“特朗普在 G20 峰会闭幕时称普京希望达成协议，但泽连斯基不同意”。核心要点：为期两天的活动即将结束，乌克兰主导了讨论，但人工智能监管方面进展甚微。",
+        "titleZh": "该英文报道关注最新动态：Trump vetoes Epstein files bill minutes before deadline...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Trump vetoes Epstein files bill minutes before deadline...”。核心要点：该英文报道关注最新动态：The bill would have become a law compelling his administration to re...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 16 Dec 2026 10:02:36 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 17 Dec 2026 06:10:50 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "G20暴露特朗普与盟友在俄罗斯问题上的分歧",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“G20暴露特朗普与盟友在俄罗斯问题上的分歧”。核心要点：英国广播公司 (BBC) 的莎拉·史密斯 (Sarah Smith) 重点介绍了峰会的关键时刻，以及美国与其最亲密伙伴之间出现的分歧。",
+        "titleZh": "该英文报道关注最新动态：Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says...”。核心要点：该英文报道关注最新动态：The Israeli military says the Nepalese peacekeepers were killed when...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 16 Dec 2026 01:44:27 GMT",
-        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 17 Dec 2026 04:43:02 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "美国特使库什纳和维特科夫出席俄罗斯-乌克兰囚犯交换",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“美国特使库什纳和维特科夫出席俄罗斯-乌克兰囚犯交换”。核心要点：周三是这场持续战争中迄今为止规模最大的战俘交换的第二天。",
+        "titleZh": "该英文报道关注最新动态：US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap...”。核心要点：该英文报道关注最新动态：Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesd...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 16 Dec 2026 11:36:02 GMT",
+        "publishedAt": "Wed, 16 Dec 2026 14:22:58 GMT",
         "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "俄罗斯和乌克兰开始战争中最大规模的战俘交换",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“俄罗斯和乌克兰开始战争中最大规模的战俘交换”。核心要点：上个月在阿布扎比举行的会谈期间就交换达成一致后，交换的第一部分于周二在白俄罗斯进行。",
+        "titleZh": "该英文报道关注最新动态：Blair was keen to build relationship with Putin, new files containing 1999 phone...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Blair was keen to build relationship with Putin, new files containing 1999 phone...”。核心要点：该英文报道关注最新动态：New documents released by the Cabinet Office shed light on Tony Blai...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 15 Dec 2026 21:32:38 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 17 Dec 2026 00:59:09 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "Anthropic 表示，人类已经无法跟上人工智能的步伐了",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“Anthropic 表示，人类已经无法跟上人工智能的步伐了”。核心要点：联合创始人杰克·克拉克 (Jack Clark) 表示，所谓的“奇点”——人工智能领域的领军人物长期以来所预言的——正在发生。",
+        "titleZh": "该英文报道关注最新动态：US Supreme Court to review E Jean Carroll judgement against Trump...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：US Supreme Court to review E Jean Carroll judgement against Trump...”。核心要点：该英文报道关注最新动态：The US president was ordered in 2024 to pay $83m (£66m) to writer E ...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 15 Dec 2026 18:02:43 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 16 Dec 2026 21:50:42 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
       {
-        "titleZh": "英国通胀率保持稳定，因为更便宜的燃料抵消了更高的食品成本",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“英国通胀率保持稳定，因为更便宜的燃料抵消了更高的食品成本”。核心要点：英国国家统计局表示，柴油和汽油价格下降有助于抵消食品和服装通胀上升的影响。",
+        "titleZh": "利率投票在决定前进行",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“利率投票在决定前进行”。核心要点：大多数分析师预计周四利率将从 4% 上调至 4.25%，但加息尚未确定。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 16 Dec 2026 09:11:30 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 17 Dec 2026 00:07:29 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "The Range、Wilko 和 Homebase 警告客户数据在最新网络泄露中被访问",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“The Range、Wilko 和 Homebase 警告客户数据在最新网络泄露中被访问”。核心要点：高街零售商的母公司表示，未经授权的第三方访问了其系统。",
+        "titleZh": "伯纳姆将公布十年计划“将权力重新交到人们手中”",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“伯纳姆将公布十年计划“将权力重新交到人们手中””。核心要点：首相表示，该蓝图将是“我们有生之年管理英国的最大改变”。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 16 Dec 2026 12:01:59 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 16 Dec 2026 22:31:12 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "政府提议向所有家庭收取 150 英镑的费用，以资助 ​​BBC",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“政府提议向所有家庭收取 150 英镑的费用，以资助 ​​BBC”。核心要点：首相表示，在新模式下，“每个人都将被要求做出贡献”，执照费将从 180 英镑下调。",
+        "titleZh": "我对每年 83 英镑的养老金预测感到震惊 - 开始储蓄永远不会太晚",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“我对每年 83 英镑的养老金预测感到震惊 - 开始储蓄永远不会太晚”。核心要点：英国广播公司 (BBC) 听说，女性正在“追缴养老金”，在晚年开始缴纳或增加缴款。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 16 Dec 2026 09:09:25 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 17 Dec 2026 00:10:30 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "美国商务部长卢特尼克可能因英伟达丑闻而面临的关键问题",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“美国商务部长卢特尼克可能因英伟达丑闻而面临的关键问题”。核心要点：霍华德·卢特尼克 (Howard Lutnick) 将在参议院银行委员会作证，预计他将在英伟达芯片和中国问题上受到压力。",
+        "titleZh": "特朗普重塑全球贸易，印度和欧盟签署“所有协议之母”",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“特朗普重塑全球贸易，印度和欧盟签署“所有协议之母””。核心要点：印度和欧盟签署了具有里程碑意义的贸易协议，在特朗普的全球关税战中开放市场并重塑关系。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 16 Dec 2026 05:55:59 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 17 Dec 2026 06:22:05 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "特易购计划通过无人机运送杂货",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“特易购计划通过无人机运送杂货”。核心要点：如果试验获得批准，这可能是朝着更广泛使用无人机送货的方向迈出的重要一步。",
+        "titleZh": "微软和亚马逊加入特朗普的人工智能协议，科技巨头警告网络攻击日益增多",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“微软和亚马逊加入特朗普的人工智能协议，科技巨头警告网络攻击日益增多”。核心要点：微软总裁布拉德史密斯告诉英国广播公司，科技行业正在“与网络攻击作斗争”。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 16 Dec 2026 07:44:32 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 17 Dec 2026 03:28:01 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
