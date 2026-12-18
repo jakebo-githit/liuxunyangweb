@@ -1,106 +1,158 @@
 {
-  "updatedAt": "2026-12-17T07:17:35.386Z",
+  "updatedAt": "2026-12-18T06:32:47.324Z",
   "topics": {
     "htn_kidney": [],
     "portal_hypertension": [
       {
-        "title": "Portopulmonary hypertension: updated insights into pathobiological mechanisms and therapies.",
-        "journal": "European respiratory review : an official journal of the European Respiratory Society",
-        "pubDate": "2026 Oct",
-        "studyType": "Journal Article / Review",
-        "authors": "Daniel VJ, Archer SL, Prisco SZ",
-        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：该英文报道关注最新动态：Portopulmonary hypertension (POPH) is a distinct subtype of pulmonary arterial h... 临床提示：该英文报道关注最新动态：POPH is usually secondary to chronic liver disease, occurring in ∼2% of patients...",
-        "abstract": "Portopulmonary hypertension (POPH) is a distinct subtype of pulmonary arterial hypertension that occurs in patients with coexisting portal hypertension. POPH is usually secondary to chronic liver disease, occurring in ∼2% of patients with cirrhosis, but it can also result from extrahepatic causes of portal hypertension. POPH is a complex disease with overlapping mechanisms that result in obstructive pulmonary vascular remodelling and increased pulmonary vascular resistance, ultimately leading to right heart failure. Although the precise pathogenesis of POPH remains incompletely understood, multiple interrelated factors have been implicated. We conducted a review of the literature examining p...",
-        "pmid": "43198977",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43198977/",
-        "doiUrl": "https://doi.org/10.1183/16000617.0129-2026",
-        "url": "https://doi.org/10.1183/16000617.0129-2026"
+        "title": "Predicting Risk of Portal Hypertension, Liver Transplant and Death in Children With Alpha-1-Antitrypsin Deficiency.",
+        "journal": "Liver international : official journal of the International Association for the Study of the Liver",
+        "pubDate": "2027 Jan",
+        "studyType": "Journal Article",
+        "authors": "Teckman JH, Huang S, Horvath G",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：患有 ZZ 和 SZ Alpha-1-抗胰蛋白酶缺乏症 (AATD) 的儿童表现出不同的肝病结局，从无症状到移植或死亡，但个体的病程无法预测。 临床提示：来自具有天然肝脏的预期参与者的 Cox 比例风险回归生成了风险预测列线图，以提供明确的临床证据......",
+        "abstract": "Children with ZZ and SZ Alpha-1-antitrypsin deficiency (AATD) exhibit diverse liver disease outcomes from asymptomatic to transplant or death, but the course of individuals cannot be predicted. The Childhood Liver Disease Research Network (ChiLDReN) is an NIH consortium for the study of paediatric liver diseases. ZZ and SZ subjects 0-25 years of age were enrolled at 17 tertiary care sites in the US and Canada. Baseline history, physical exam, and laboratory data were collected and updated prospectively at follow-up visits with outcomes recorded. Cox proportional hazard regression from prospective participants with native liver generated risk-predictive nomograms for definite clinically evide...",
+        "pmid": "43202854",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43202854/",
+        "doiUrl": "https://doi.org/10.1111/liv.71016",
+        "url": "https://doi.org/10.1111/liv.71016"
+      },
+      {
+        "title": "Liver Stiffness Measurement Rules Out Cirrhosis in Patients With Specific Signs of Portal Hypertension and Suggests PSVD.",
+        "journal": "Liver international : official journal of the International Association for the Study of the Liver",
+        "pubDate": "2027 Jan",
+        "studyType": "Journal Article",
+        "authors": "Ma AT, Balcar L, Moga L",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：然而，该研究包括门脉高压的非特异性和特异性体征，可能会引入混杂因素。 临床提示：门窦血管疾病 (PSVD) 的诊断需要排除肝硬化。",
+        "abstract": "Diagnosis of porto-sinusoidal vascular disorder (PSVD) requires the exclusion of cirrhosis. Previous studies showed that liver stiffness measurement using vibration-controlled transient elastography (VCTE-LSM) < 10 kPa should raise suspicion of PSVD in patients with signs of portal hypertension. However, that study included both non-specific and specific signs of portal hypertension, potentially introducing confounders. We aim to determine if the 10 kPa cut-off can reliably rule out cirrhosis in patients with specific signs of portal hypertension. Retrospective study including patients with specific signs of portal hypertension and a liver biopsy proving either PSVD or compensated cirrhosis....",
+        "pmid": "43202817",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43202817/",
+        "doiUrl": "https://doi.org/10.1111/liv.71038",
+        "url": "https://doi.org/10.1111/liv.71038"
+      },
+      {
+        "title": "Noninvasive Prediction of Decompensation in Compensated Advanced Chronic Liver Disease and a Liver Stiffness From 15 to 25 kPa.",
+        "journal": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
+        "pubDate": "2027 Jan",
+        "studyType": "Journal Article",
+        "authors": "Jeffrey AW, Majumdar A, Jeffrey GP",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：Baveno VII 提供了无创标准，以排除或排除临床上显着的门静脉高压以及代偿性晚期慢性肝病失代偿高风险的患者。 临床提示：大约 50% 的患者无法分类，称为“不确定区”。我们的目的是评估门脉高压失代偿评分的诊断准确性，以预测患者首次失代偿",
+        "abstract": "Baveno VII provides noninvasive criteria to rule in or out clinically significant portal hypertension and patients at high risk of decompensation in compensated advanced chronic liver disease. Around 50% of patients are unclassifiable, termed \"the indeterminate zone.\" We aimed to evaluate the diagnostic accuracy of the Portal Hypertension Decompensation Score for prediction of first decompensation in patients with a liver stiffness measurement between 15 and 25 kPa. This study was a multicenter Australian retrospective cohort of adults with compensated advanced chronic liver disease in the indeterminate zone. The Portal Hypertension Decompensation Score was assessed for discrimination, calib...",
+        "pmid": "42208783",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42208783/",
+        "doiUrl": "https://doi.org/10.1016/j.cgh.2026.05.012",
+        "url": "https://doi.org/10.1016/j.cgh.2026.05.012"
+      },
+      {
+        "title": "Predicting Decompensation in Unresectable Hepatocellular Carcinoma on Atezolizumab Plus Bevacizumab: The ARTE Score.",
+        "journal": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
+        "pubDate": "2027 Jan",
+        "studyType": "Journal Article",
+        "authors": "Canova L, Alimenti E, Argiento L",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究（样本量约为 453）。核心观点：早期识别高危患者至关重要。 临床提示：该研究的目的是开发一个简单的评分来预测接受阿特朱单抗加贝伐单抗治疗的患者的代偿失调。",
+        "abstract": "Hepatic decompensation is a major event in patients with unresectable hepatocellular carcinoma treated with systemic therapy. Early identification of high-risk patients is essential. The aim of the study was to develop a simple score to predict decompensation in patients treated with atezolizumab plus bevacizumab. This study enrolled 453 patients from the Atezolizumab-Bevacizumab Real-Life Experience for Treatment of Hepatocellular Carcinoma database (atezolizumab plus bevacizumab first-line, Child-Pugh A). External validation cohort included 292 patients from the atezolizumab plus bevacizumab-real database. Independent predictors derived from Cox regression were combined into a weighted sco...",
+        "pmid": "42190980",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42190980/",
+        "doiUrl": "https://doi.org/10.1016/j.cgh.2026.04.033",
+        "url": "https://doi.org/10.1016/j.cgh.2026.04.033"
+      },
+      {
+        "title": "Portal vein stenosis in low-stage steatotic liver disease: frequency, extent and diagnostic implications for porto-sinusoidal vascular disorder.",
+        "journal": "Journal of clinical pathology",
+        "pubDate": "2026 Dec 17",
+        "studyType": "Journal Article",
+        "authors": "Park E, El Jabbour T, Zhou J",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：PVS 在 36/77 (47%) 的活检中被识别出来，并且与采样相关，但没有显示出显着的影响... 临床提示：门静脉狭窄（PVS）是门窦血管疾病（PSVD）的主要组织学特征，但也可能发生在正常肝脏和慢性肝病中。",
+        "abstract": "Portal vein stenosis (PVS) is a major histological feature of porto-sinusoidal vascular disorder (PSVD), but may occur in normal livers and chronic liver diseases. We evaluated the frequency, extent and diagnostic implications of PVS in low-stage steatotic liver disease without portal hypertension. Seventy-seven low-stage steatotic liver biopsies were digitally reviewed for PVS and quantitative PV and portal tract (PT) metrics. Associations between PVS, sampling, histological disease severity and clinical features were analysed. Updated and previous PSVD diagnostic criteria were applied. PVS was identified in 36/77 (47%) biopsies and was associated with sampling but showed no significant ass...",
+        "pmid": "43206115",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43206115/",
+        "doiUrl": "https://doi.org/10.1136/jcp-2026-211083",
+        "url": "https://doi.org/10.1136/jcp-2026-211083"
       }
     ]
   },
   "news": {
     "world": [
       {
-        "titleZh": "该英文报道关注最新动态：Trump vetoes Epstein files bill minutes before deadline...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Trump vetoes Epstein files bill minutes before deadline...”。核心要点：该英文报道关注最新动态：The bill would have become a law compelling his administration to re...",
+        "titleZh": "国会推翻爱泼斯坦的否决后，特朗普表示他“没有什么可隐瞒的”",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“国会推翻爱泼斯坦的否决后，特朗普表示他“没有什么可隐瞒的””。核心要点：特朗普罕见地谴责该法案，数小时后他否决了该法案，称该法案将受害者的隐私置于危险之中，并使官员面临法律“攻击”。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 17 Dec 2026 06:10:50 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 18 Dec 2026 05:44:39 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says...”。核心要点：该英文报道关注最新动态：The Israeli military says the Nepalese peacekeepers were killed when...",
+        "titleZh": "和平委员会与开罗签署协议，在埃及培训新的加沙警察部队",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“和平委员会与开罗签署协议，在埃及培训新的加沙警察部队”。核心要点：新的文职部队将根据哈马斯移交统治的计划帮助管理加沙。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 17 Dec 2026 04:43:02 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 18 Dec 2026 02:02:10 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap...”。核心要点：该英文报道关注最新动态：Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesd...",
+        "titleZh": "美国商务部长在激烈的听证会上否认英伟达芯片运往中国的责任",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“美国商务部长在激烈的听证会上否认英伟达芯片运往中国的责任”。核心要点：美国商务部长表示，参议员们引用了“假新闻”，而一名共和党人则告诉他：“你正在伤害你的国家。”",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 16 Dec 2026 14:22:58 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 17 Dec 2026 23:22:33 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Blair was keen to build relationship with Putin, new files containing 1999 phone...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Blair was keen to build relationship with Putin, new files containing 1999 phone...”。核心要点：该英文报道关注最新动态：New documents released by the Cabinet Office shed light on Tony Blai...",
+        "titleZh": "“网络安全的混乱阶段已经到来”——一种人工智能工具如何增强黑客攻击",
+        "summaryZh": "这是一条世界时事新闻，重点围绕““网络安全的混乱阶段已经到来”——一种人工智能工具如何增强黑客攻击”。核心要点：过去两个月，黑客攻击激增，对服务和大品牌造成了同样的打击。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 17 Dec 2026 00:59:09 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 18 Dec 2026 00:32:48 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：US Supreme Court to review E Jean Carroll judgement against Trump...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：US Supreme Court to review E Jean Carroll judgement against Trump...”。核心要点：该英文报道关注最新动态：The US president was ordered in 2024 to pay $83m (£66m) to writer E ...",
+        "titleZh": "五个国家率先从联合国损失和损害气候基金中获得现金",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“五个国家率先从联合国损失和损害气候基金中获得现金”。核心要点：亚美尼亚、科特迪瓦、牙买加、索马里和瓦努阿图是由联合国基金从 119 个国家中选出的。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 16 Dec 2026 21:50:42 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 17 Dec 2026 16:38:34 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
       {
-        "titleZh": "利率投票在决定前进行",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“利率投票在决定前进行”。核心要点：大多数分析师预计周四利率将从 4% 上调至 4.25%，但加息尚未确定。",
+        "titleZh": "为什么有些骑自行车的人闯红灯 - 以及什么可以阻止他们",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“为什么有些骑自行车的人闯红灯 - 以及什么可以阻止他们”。核心要点：证据告诉我们如何最好地解决这个问题——包括行为科学的潜在作用。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 17 Dec 2026 00:07:29 GMT",
+        "publishedAt": "Fri, 18 Dec 2026 00:01:55 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "上议院将在伯纳姆的十年计划中被废除，因为宫殿寻求细节保证",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“上议院将在伯纳姆的十年计划中被废除，因为宫殿寻求细节保证”。核心要点：首相表示，他有信心能够解决白金汉宫对以间接选举产生的参议院取代上议院的计划提出的担忧。",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Thu, 17 Dec 2026 20:47:12 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "住房、健康和福利：BBC 记者讲述首相的计划对您意味着什么",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“住房、健康和福利：BBC 记者讲述首相的计划对您意味着什么”。核心要点：我们的记者详细分析了伯纳姆针对英国的广泛计划中发布的一些关键公告。",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Thu, 17 Dec 2026 17:26:57 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "研究人员称，加密货币盗窃案飙升至 90 亿美元，创下新高",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“研究人员称，加密货币盗窃案飙升至 90 亿美元，创下新高”。核心要点：很大一部分与币安交易所史无前例的 63 亿美元盗窃案有关。",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Fri, 18 Dec 2026 02:13:28 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "刀锋投票中利率维持在 4%，但 2 月份可能上升",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“刀锋投票中利率维持在 4%，但 2 月份可能上升”。核心要点：维持利率不变的决定令人意外，因为许多分析师此前预测加息是为了遏制物价上涨。",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Thu, 17 Dec 2026 15:34:08 GMT",
         "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "伯纳姆将公布十年计划“将权力重新交到人们手中”",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“伯纳姆将公布十年计划“将权力重新交到人们手中””。核心要点：首相表示，该蓝图将是“我们有生之年管理英国的最大改变”。",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Wed, 16 Dec 2026 22:31:12 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "我对每年 83 英镑的养老金预测感到震惊 - 开始储蓄永远不会太晚",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“我对每年 83 英镑的养老金预测感到震惊 - 开始储蓄永远不会太晚”。核心要点：英国广播公司 (BBC) 听说，女性正在“追缴养老金”，在晚年开始缴纳或增加缴款。",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Thu, 17 Dec 2026 00:10:30 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "特朗普重塑全球贸易，印度和欧盟签署“所有协议之母”",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“特朗普重塑全球贸易，印度和欧盟签署“所有协议之母””。核心要点：印度和欧盟签署了具有里程碑意义的贸易协议，在特朗普的全球关税战中开放市场并重塑关系。",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Thu, 17 Dec 2026 06:22:05 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "微软和亚马逊加入特朗普的人工智能协议，科技巨头警告网络攻击日益增多",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“微软和亚马逊加入特朗普的人工智能协议，科技巨头警告网络攻击日益增多”。核心要点：微软总裁布拉德史密斯告诉英国广播公司，科技行业正在“与网络攻击作斗争”。",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Thu, 17 Dec 2026 03:28:01 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
