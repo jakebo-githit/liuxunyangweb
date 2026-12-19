@@ -1,158 +1,158 @@
 {
-  "updatedAt": "2026-12-18T06:32:47.324Z",
+  "updatedAt": "2026-12-19T06:13:12.520Z",
   "topics": {
     "htn_kidney": [],
     "portal_hypertension": [
       {
-        "title": "Predicting Risk of Portal Hypertension, Liver Transplant and Death in Children With Alpha-1-Antitrypsin Deficiency.",
-        "journal": "Liver international : official journal of the International Association for the Study of the Liver",
-        "pubDate": "2027 Jan",
+        "title": "Endoscopic Injection Sclerotherapy for Hemorrhagic Varices of the Afferent Jejunal Loop After Pancreaticoduodenectomy.",
+        "journal": "DEN open",
+        "pubDate": "2027 Apr",
         "studyType": "Journal Article",
-        "authors": "Teckman JH, Huang S, Horvath G",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：患有 ZZ 和 SZ Alpha-1-抗胰蛋白酶缺乏症 (AATD) 的儿童表现出不同的肝病结局，从无症状到移植或死亡，但个体的病程无法预测。 临床提示：来自具有天然肝脏的预期参与者的 Cox 比例风险回归生成了风险预测列线图，以提供明确的临床证据......",
-        "abstract": "Children with ZZ and SZ Alpha-1-antitrypsin deficiency (AATD) exhibit diverse liver disease outcomes from asymptomatic to transplant or death, but the course of individuals cannot be predicted. The Childhood Liver Disease Research Network (ChiLDReN) is an NIH consortium for the study of paediatric liver diseases. ZZ and SZ subjects 0-25 years of age were enrolled at 17 tertiary care sites in the US and Canada. Baseline history, physical exam, and laboratory data were collected and updated prospectively at follow-up visits with outcomes recorded. Cox proportional hazard regression from prospective participants with native liver generated risk-predictive nomograms for definite clinically evide...",
-        "pmid": "43202854",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43202854/",
-        "doiUrl": "https://doi.org/10.1111/liv.71016",
-        "url": "https://doi.org/10.1111/liv.71016"
+        "authors": "Miyaguchi K, Matsumoto H, Yamashita T",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：Type 2 diabetes mellitus suggested a metabolic contribution to pos...... 临床提示：该英文报道关注最新动态：Variceal bleeding from the reconstructed jejunum is a rare late complication of ...",
+        "abstract": "Variceal bleeding from the reconstructed jejunum is a rare late complication of pancreaticoduodenectomy (PD), usually discussed in the context of extrahepatic portal venous obstruction. A woman in her 70s presented with melena 12 years after PD. Preoperative computed tomography (CT) had shown no hepatic steatosis, whereas serial postoperative CT demonstrated steatosis followed by liver surface nodularity and splenomegaly, with a platelet count of approximately 100,000/µL. Viral hepatitis and alcohol-related liver disease had been excluded; the imaging findings supported clinically suspected cirrhosis with portal hypertension. Type 2 diabetes mellitus suggested a metabolic contribution to pos...",
+        "pmid": "43208370",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43208370/",
+        "doiUrl": "https://doi.org/10.1002/deo2.70488",
+        "url": "https://doi.org/10.1002/deo2.70488"
       },
       {
-        "title": "Liver Stiffness Measurement Rules Out Cirrhosis in Patients With Specific Signs of Portal Hypertension and Suggests PSVD.",
-        "journal": "Liver international : official journal of the International Association for the Study of the Liver",
+        "title": "Liver Fibrosis: Epidemiology, Risk Factors, Pathogenesis, and Therapy.",
+        "journal": "MedComm",
         "pubDate": "2027 Jan",
-        "studyType": "Journal Article",
-        "authors": "Ma AT, Balcar L, Moga L",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：然而，该研究包括门脉高压的非特异性和特异性体征，可能会引入混杂因素。 临床提示：门窦血管疾病 (PSVD) 的诊断需要排除肝硬化。",
-        "abstract": "Diagnosis of porto-sinusoidal vascular disorder (PSVD) requires the exclusion of cirrhosis. Previous studies showed that liver stiffness measurement using vibration-controlled transient elastography (VCTE-LSM) < 10 kPa should raise suspicion of PSVD in patients with signs of portal hypertension. However, that study included both non-specific and specific signs of portal hypertension, potentially introducing confounders. We aim to determine if the 10 kPa cut-off can reliably rule out cirrhosis in patients with specific signs of portal hypertension. Retrospective study including patients with specific signs of portal hypertension and a liver biopsy proving either PSVD or compensated cirrhosis....",
-        "pmid": "43202817",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43202817/",
-        "doiUrl": "https://doi.org/10.1111/liv.71038",
-        "url": "https://doi.org/10.1111/liv.71038"
+        "studyType": "Journal Article / Review",
+        "authors": "Xiong C, Li W, Wang Z",
+        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：该英文报道关注最新动态：Its global burden is reshaped by viral hepatitis, alcohol-associated liver disea... 临床提示：该英文报道关注最新动态：Liver fibrosis is a dynamic wound-healing response to chronic hepatic injury and...",
+        "abstract": "Liver fibrosis is a dynamic wound-healing response to chronic hepatic injury and the principal substrate of cirrhosis, portal hypertension, liver failure, and hepatocellular carcinoma. Its global burden is reshaped by viral hepatitis, alcohol-associated liver disease, cholestatic and autoimmune disorders, and metabolic dysfunction-associated steatotic liver disease. These etiologies differ in initiating lesions but converge on hepatocyte stress, immune activation, hepatic stellate cell (HSC) activation, extracellular matrix (ECM) remodeling, and vascular dysfunction. However, current reviews rarely integrate etiological diversity with the multicellular mechanisms governing fibrosis and its r...",
+        "pmid": "43207800",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43207800/",
+        "doiUrl": "https://doi.org/10.1002/mco2.71207",
+        "url": "https://doi.org/10.1002/mco2.71207"
       },
       {
-        "title": "Noninvasive Prediction of Decompensation in Compensated Advanced Chronic Liver Disease and a Liver Stiffness From 15 to 25 kPa.",
-        "journal": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
-        "pubDate": "2027 Jan",
-        "studyType": "Journal Article",
-        "authors": "Jeffrey AW, Majumdar A, Jeffrey GP",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：Baveno VII 提供了无创标准，以排除或排除临床上显着的门静脉高压以及代偿性晚期慢性肝病失代偿高风险的患者。 临床提示：大约 50% 的患者无法分类，称为“不确定区”。我们的目的是评估门脉高压失代偿评分的诊断准确性，以预测患者首次失代偿",
-        "abstract": "Baveno VII provides noninvasive criteria to rule in or out clinically significant portal hypertension and patients at high risk of decompensation in compensated advanced chronic liver disease. Around 50% of patients are unclassifiable, termed \"the indeterminate zone.\" We aimed to evaluate the diagnostic accuracy of the Portal Hypertension Decompensation Score for prediction of first decompensation in patients with a liver stiffness measurement between 15 and 25 kPa. This study was a multicenter Australian retrospective cohort of adults with compensated advanced chronic liver disease in the indeterminate zone. The Portal Hypertension Decompensation Score was assessed for discrimination, calib...",
-        "pmid": "42208783",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42208783/",
-        "doiUrl": "https://doi.org/10.1016/j.cgh.2026.05.012",
-        "url": "https://doi.org/10.1016/j.cgh.2026.05.012"
-      },
-      {
-        "title": "Predicting Decompensation in Unresectable Hepatocellular Carcinoma on Atezolizumab Plus Bevacizumab: The ARTE Score.",
-        "journal": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
-        "pubDate": "2027 Jan",
-        "studyType": "Journal Article",
-        "authors": "Canova L, Alimenti E, Argiento L",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究（样本量约为 453）。核心观点：早期识别高危患者至关重要。 临床提示：该研究的目的是开发一个简单的评分来预测接受阿特朱单抗加贝伐单抗治疗的患者的代偿失调。",
-        "abstract": "Hepatic decompensation is a major event in patients with unresectable hepatocellular carcinoma treated with systemic therapy. Early identification of high-risk patients is essential. The aim of the study was to develop a simple score to predict decompensation in patients treated with atezolizumab plus bevacizumab. This study enrolled 453 patients from the Atezolizumab-Bevacizumab Real-Life Experience for Treatment of Hepatocellular Carcinoma database (atezolizumab plus bevacizumab first-line, Child-Pugh A). External validation cohort included 292 patients from the atezolizumab plus bevacizumab-real database. Independent predictors derived from Cox regression were combined into a weighted sco...",
-        "pmid": "42190980",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42190980/",
-        "doiUrl": "https://doi.org/10.1016/j.cgh.2026.04.033",
-        "url": "https://doi.org/10.1016/j.cgh.2026.04.033"
-      },
-      {
-        "title": "Portal vein stenosis in low-stage steatotic liver disease: frequency, extent and diagnostic implications for porto-sinusoidal vascular disorder.",
-        "journal": "Journal of clinical pathology",
+        "title": "Radiomics in Hepatology.",
+        "journal": "Seminars in liver disease",
         "pubDate": "2026 Dec 17",
         "studyType": "Journal Article",
-        "authors": "Park E, El Jabbour T, Zhou J",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：PVS 在 36/77 (47%) 的活检中被识别出来，并且与采样相关，但没有显示出显着的影响... 临床提示：门静脉狭窄（PVS）是门窦血管疾病（PSVD）的主要组织学特征，但也可能发生在正常肝脏和慢性肝病中。",
-        "abstract": "Portal vein stenosis (PVS) is a major histological feature of porto-sinusoidal vascular disorder (PSVD), but may occur in normal livers and chronic liver diseases. We evaluated the frequency, extent and diagnostic implications of PVS in low-stage steatotic liver disease without portal hypertension. Seventy-seven low-stage steatotic liver biopsies were digitally reviewed for PVS and quantitative PV and portal tract (PT) metrics. Associations between PVS, sampling, histological disease severity and clinical features were analysed. Updated and previous PSVD diagnostic criteria were applied. PVS was identified in 36/77 (47%) biopsies and was associated with sampling but showed no significant ass...",
-        "pmid": "43206115",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43206115/",
-        "doiUrl": "https://doi.org/10.1136/jcp-2026-211083",
-        "url": "https://doi.org/10.1136/jcp-2026-211083"
+        "authors": "Shafieioun A, Borhani AA",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：Radiomics extracts quantitative features from medical images, transforming conve... 临床提示：该英文报道关注最新动态：This review summarizes applications of radiomics in the spectrum of liver diseas...",
+        "abstract": "Radiomics extracts quantitative features from medical images, transforming conventional imaging into data that can be used as noninvasive biomarkers of disease. This review summarizes applications of radiomics in the spectrum of liver disease, spanning diffuse hepatic pathology and focal liver lesions. In diffuse liver disease, radiomics and deep learning models derived from computed tomography, magnetic resonance imaging, and ultrasound demonstrate diagnostic performance for detection and grading of hepatic steatosis (area under the curve [AUC] up to 0.99) and staging of liver fibrosis (AUC: 0.89-0.97). These models also demonstrate that noninvasive assessment of cirrhosis etiology, portal ...",
+        "pmid": "43113166",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43113166/",
+        "doiUrl": "https://doi.org/10.1055/a-3012-9354",
+        "url": "https://doi.org/10.1055/a-3012-9354"
+      },
+      {
+        "title": "Late Fontan Failure and the Limits of Mechanical Repair: Staged Transcatheter Interventions and Hepatocellular Progression.",
+        "journal": "JACC. Case reports",
+        "pubDate": "2026 Dec 16",
+        "studyType": "Case Reports / Journal Article",
+        "authors": "Khan MI, Zahir RS, Romeo FJ",
+        "zhSummary": "该文聚焦门静脉高压症，属于病例研究。核心观点：该英文报道关注最新动态：Comprehensive evaluation revealed an occluded right innominate artery, a massive... 临床提示：该英文报道关注最新动态：Fontan failure is a progressive multisystem disease driven by systemic venous hy...",
+        "abstract": "Fontan failure is a progressive multisystem disease driven by systemic venous hypertension and chronic end-organ congestion. A 35-year-old man with hypoplastic left heart syndrome, after a lateral tunnel Fontan procedure in 1992, presented with progressive cyanosis, erythrocytosis (hemoglobin 20.0 g/dL), and volume overload. Comprehensive evaluation revealed an occluded right innominate artery, a massive azygos-to-pulmonary vein venovenous collateral, a 30-mm Hg aortic recoarctation gradient, and advanced Fontan-associated liver disease with nodular cirrhosis. Transcatheter intervention achieved successful venovenous collateral coil occlusion and covered arch stenting, completely resolving t...",
+        "pmid": "43202756",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43202756/",
+        "doiUrl": "https://doi.org/10.1016/j.jaccas.2026.111547",
+        "url": "https://doi.org/10.1016/j.jaccas.2026.111547"
+      },
+      {
+        "title": "Propranolol and Sequential Nephron Blockade in Refractory Fontan-Associated Protein-Losing Enteropathy.",
+        "journal": "JACC. Case reports",
+        "pubDate": "2026 Dec 16",
+        "studyType": "Case Reports / Journal Article",
+        "authors": "Lafuente MV, Oribe RJ, Mouratian DM",
+        "zhSummary": "该文聚焦门静脉高压症，属于病例研究。核心观点：该英文报道关注最新动态：At 5 months, albumin decreased to 2....... 临床提示：该英文报道关注最新动态：Protein-losing enteropathy (PLE) is a severe complication of Fontan circulation ...",
+        "abstract": "Protein-losing enteropathy (PLE) is a severe complication of Fontan circulation with limited therapeutic options. Fontan physiology shares features with portal hypertension, including systemic venous hypertension and splanchnic congestion. A 13-year-old patient with Fontan circulation developed refractory PLE and recurrent gastrointestinal bleeding despite hemodynamic, lymphatic, and pharmacological interventions. Propranolol was initiated to modulate splanchnic flow, followed 10 days later by hydrochlorothiazide as sequential nephron blockade. Albumin increased from 2.17 to 3.42 g/dL, with resolution of ascites and cessation of gastrointestinal bleeding. At 5 months, albumin decreased to 2....",
+        "pmid": "43202751",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43202751/",
+        "doiUrl": "https://doi.org/10.1016/j.jaccas.2026.111208",
+        "url": "https://doi.org/10.1016/j.jaccas.2026.111208"
       }
     ]
   },
   "news": {
     "world": [
       {
-        "titleZh": "国会推翻爱泼斯坦的否决后，特朗普表示他“没有什么可隐瞒的”",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“国会推翻爱泼斯坦的否决后，特朗普表示他“没有什么可隐瞒的””。核心要点：特朗普罕见地谴责该法案，数小时后他否决了该法案，称该法案将受害者的隐私置于危险之中，并使官员面临法律“攻击”。",
+        "titleZh": "该英文报道关注最新动态：Luigi Mangione sentenced to more than 35 years in prison for killing healthcare ...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Luigi Mangione sentenced to more than 35 years in prison for killing healthcare ...”。核心要点：该英文报道关注最新动态：Before the sentence, Brian Thompson's family offered tearful testimo...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Fri, 18 Dec 2026 05:44:39 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 18 Dec 2026 23:54:54 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "和平委员会与开罗签署协议，在埃及培训新的加沙警察部队",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“和平委员会与开罗签署协议，在埃及培训新的加沙警察部队”。核心要点：新的文职部队将根据哈马斯移交统治的计划帮助管理加沙。",
+        "titleZh": "该英文报道关注最新动态：US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster...”。核心要点：该英文报道关注最新动态：Gannon Ken Van Dyke was acquitted on four other charges, including u...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Fri, 18 Dec 2026 02:02:10 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sat, 19 Dec 2026 00:12:39 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "美国商务部长在激烈的听证会上否认英伟达芯片运往中国的责任",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“美国商务部长在激烈的听证会上否认英伟达芯片运往中国的责任”。核心要点：美国商务部长表示，参议员们引用了“假新闻”，而一名共和党人则告诉他：“你正在伤害你的国家。”",
+        "titleZh": "该英文报道关注最新动态：Ukraine strikes Russian bridge to Crimea, Russia says...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Ukraine strikes Russian bridge to Crimea, Russia says...”。核心要点：该英文报道关注最新动态：Train services were temporarily suspended, Russia's transport minist...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 17 Dec 2026 23:22:33 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sat, 19 Dec 2026 05:13:33 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "“网络安全的混乱阶段已经到来”——一种人工智能工具如何增强黑客攻击",
-        "summaryZh": "这是一条世界时事新闻，重点围绕““网络安全的混乱阶段已经到来”——一种人工智能工具如何增强黑客攻击”。核心要点：过去两个月，黑客攻击激增，对服务和大品牌造成了同样的打击。",
+        "titleZh": "该英文报道关注最新动态：Release of new Epstein files face uncertain path even with new law, legal expert...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Release of new Epstein files face uncertain path even with new law, legal expert...”。核心要点：该英文报道关注最新动态：The Trump administration has threatened a legal fight over the new E...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Fri, 18 Dec 2026 00:32:48 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sat, 19 Dec 2026 03:33:24 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "五个国家率先从联合国损失和损害气候基金中获得现金",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“五个国家率先从联合国损失和损害气候基金中获得现金”。核心要点：亚美尼亚、科特迪瓦、牙买加、索马里和瓦努阿图是由联合国基金从 119 个国家中选出的。",
+        "titleZh": "该英文报道关注最新动态：Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC m...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC m...”。核心要点：该英文报道关注最新动态：\"We are standing here, not because of hatred but because of love,\" h...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 17 Dec 2026 16:38:34 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 18 Dec 2026 19:55:02 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
       {
-        "titleZh": "为什么有些骑自行车的人闯红灯 - 以及什么可以阻止他们",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“为什么有些骑自行车的人闯红灯 - 以及什么可以阻止他们”。核心要点：证据告诉我们如何最好地解决这个问题——包括行为科学的潜在作用。",
+        "titleZh": "该英文报道关注最新动态：Cartel of building firms overcharged for schools and hospitals, regulator says...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Cartel of building firms overcharged for schools and hospitals, regulator says...”。核心要点：该英文报道关注最新动态：An illegal cartel in the construction industry rigged bids for publi...",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Fri, 18 Dec 2026 12:20:42 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "该英文报道关注最新动态：Huge demand for Grand Theft Auto VI drives up shop sales...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Huge demand for Grand Theft Auto VI drives up shop sales...”。核心要点：该英文报道关注最新动态：Black Friday discounts also helped to boost demand, and sales volume...",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Fri, 18 Dec 2026 10:28:56 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "该英文报道关注最新动态：Why some cyclists run red lights - and what could stop them...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Why some cyclists run red lights - and what could stop them...”。核心要点：该英文报道关注最新动态：What the evidence tell us about how best to tackle it - including a ...",
         "source": "BBC",
         "sourceLang": "English",
         "publishedAt": "Fri, 18 Dec 2026 00:01:55 GMT",
         "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "上议院将在伯纳姆的十年计划中被废除，因为宫殿寻求细节保证",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“上议院将在伯纳姆的十年计划中被废除，因为宫殿寻求细节保证”。核心要点：首相表示，他有信心能够解决白金汉宫对以间接选举产生的参议院取代上议院的计划提出的担忧。",
+        "titleZh": "该英文报道关注最新动态：We have never seen this many cyber-attacks. This is why they're happening...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：We have never seen this many cyber-attacks. This is why they're happening...”。核心要点：该英文报道关注最新动态：There has been an explosion in hacking in the last two months, hitti...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 17 Dec 2026 20:47:12 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 18 Dec 2026 16:25:48 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "住房、健康和福利：BBC 记者讲述首相的计划对您意味着什么",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“住房、健康和福利：BBC 记者讲述首相的计划对您意味着什么”。核心要点：我们的记者详细分析了伯纳姆针对英国的广泛计划中发布的一些关键公告。",
+        "titleZh": "该英文报道关注最新动态：Japan lifts interest rate again, ending the year with most hikes since 1989...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Japan lifts interest rate again, ending the year with most hikes since 1989...”。核心要点：该英文报道关注最新动态：The move is the third time the BoJ has lifted borrowing costs this y...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 17 Dec 2026 17:26:57 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "研究人员称，加密货币盗窃案飙升至 90 亿美元，创下新高",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“研究人员称，加密货币盗窃案飙升至 90 亿美元，创下新高”。核心要点：很大一部分与币安交易所史无前例的 63 亿美元盗窃案有关。",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Fri, 18 Dec 2026 02:13:28 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "刀锋投票中利率维持在 4%，但 2 月份可能上升",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“刀锋投票中利率维持在 4%，但 2 月份可能上升”。核心要点：维持利率不变的决定令人意外，因为许多分析师此前预测加息是为了遏制物价上涨。",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Thu, 17 Dec 2026 15:34:08 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 18 Dec 2026 08:12:12 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
