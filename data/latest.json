@@ -1,116 +1,64 @@
 {
-  "updatedAt": "2026-12-19T06:13:12.520Z",
+  "updatedAt": "2026-12-20T06:18:15.607Z",
   "topics": {
     "htn_kidney": [],
     "portal_hypertension": [
       {
-        "title": "Endoscopic Injection Sclerotherapy for Hemorrhagic Varices of the Afferent Jejunal Loop After Pancreaticoduodenectomy.",
-        "journal": "DEN open",
-        "pubDate": "2027 Apr",
-        "studyType": "Journal Article",
-        "authors": "Miyaguchi K, Matsumoto H, Yamashita T",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：Type 2 diabetes mellitus suggested a metabolic contribution to pos...... 临床提示：该英文报道关注最新动态：Variceal bleeding from the reconstructed jejunum is a rare late complication of ...",
-        "abstract": "Variceal bleeding from the reconstructed jejunum is a rare late complication of pancreaticoduodenectomy (PD), usually discussed in the context of extrahepatic portal venous obstruction. A woman in her 70s presented with melena 12 years after PD. Preoperative computed tomography (CT) had shown no hepatic steatosis, whereas serial postoperative CT demonstrated steatosis followed by liver surface nodularity and splenomegaly, with a platelet count of approximately 100,000/µL. Viral hepatitis and alcohol-related liver disease had been excluded; the imaging findings supported clinically suspected cirrhosis with portal hypertension. Type 2 diabetes mellitus suggested a metabolic contribution to pos...",
-        "pmid": "43208370",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43208370/",
-        "doiUrl": "https://doi.org/10.1002/deo2.70488",
-        "url": "https://doi.org/10.1002/deo2.70488"
-      },
-      {
-        "title": "Liver Fibrosis: Epidemiology, Risk Factors, Pathogenesis, and Therapy.",
-        "journal": "MedComm",
-        "pubDate": "2027 Jan",
-        "studyType": "Journal Article / Review",
-        "authors": "Xiong C, Li W, Wang Z",
-        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：该英文报道关注最新动态：Its global burden is reshaped by viral hepatitis, alcohol-associated liver disea... 临床提示：该英文报道关注最新动态：Liver fibrosis is a dynamic wound-healing response to chronic hepatic injury and...",
-        "abstract": "Liver fibrosis is a dynamic wound-healing response to chronic hepatic injury and the principal substrate of cirrhosis, portal hypertension, liver failure, and hepatocellular carcinoma. Its global burden is reshaped by viral hepatitis, alcohol-associated liver disease, cholestatic and autoimmune disorders, and metabolic dysfunction-associated steatotic liver disease. These etiologies differ in initiating lesions but converge on hepatocyte stress, immune activation, hepatic stellate cell (HSC) activation, extracellular matrix (ECM) remodeling, and vascular dysfunction. However, current reviews rarely integrate etiological diversity with the multicellular mechanisms governing fibrosis and its r...",
-        "pmid": "43207800",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43207800/",
-        "doiUrl": "https://doi.org/10.1002/mco2.71207",
-        "url": "https://doi.org/10.1002/mco2.71207"
-      },
-      {
-        "title": "Radiomics in Hepatology.",
-        "journal": "Seminars in liver disease",
-        "pubDate": "2026 Dec 17",
-        "studyType": "Journal Article",
-        "authors": "Shafieioun A, Borhani AA",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：Radiomics extracts quantitative features from medical images, transforming conve... 临床提示：该英文报道关注最新动态：This review summarizes applications of radiomics in the spectrum of liver diseas...",
-        "abstract": "Radiomics extracts quantitative features from medical images, transforming conventional imaging into data that can be used as noninvasive biomarkers of disease. This review summarizes applications of radiomics in the spectrum of liver disease, spanning diffuse hepatic pathology and focal liver lesions. In diffuse liver disease, radiomics and deep learning models derived from computed tomography, magnetic resonance imaging, and ultrasound demonstrate diagnostic performance for detection and grading of hepatic steatosis (area under the curve [AUC] up to 0.99) and staging of liver fibrosis (AUC: 0.89-0.97). These models also demonstrate that noninvasive assessment of cirrhosis etiology, portal ...",
-        "pmid": "43113166",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43113166/",
-        "doiUrl": "https://doi.org/10.1055/a-3012-9354",
-        "url": "https://doi.org/10.1055/a-3012-9354"
-      },
-      {
-        "title": "Late Fontan Failure and the Limits of Mechanical Repair: Staged Transcatheter Interventions and Hepatocellular Progression.",
+        "title": "Thermal Ablation and Irreversible Electroporation for Hepatocellular Carcynoma in Fontan-Associated Liver Disease.",
         "journal": "JACC. Case reports",
         "pubDate": "2026 Dec 16",
         "studyType": "Case Reports / Journal Article",
-        "authors": "Khan MI, Zahir RS, Romeo FJ",
-        "zhSummary": "该文聚焦门静脉高压症，属于病例研究。核心观点：该英文报道关注最新动态：Comprehensive evaluation revealed an occluded right innominate artery, a massive... 临床提示：该英文报道关注最新动态：Fontan failure is a progressive multisystem disease driven by systemic venous hy...",
-        "abstract": "Fontan failure is a progressive multisystem disease driven by systemic venous hypertension and chronic end-organ congestion. A 35-year-old man with hypoplastic left heart syndrome, after a lateral tunnel Fontan procedure in 1992, presented with progressive cyanosis, erythrocytosis (hemoglobin 20.0 g/dL), and volume overload. Comprehensive evaluation revealed an occluded right innominate artery, a massive azygos-to-pulmonary vein venovenous collateral, a 30-mm Hg aortic recoarctation gradient, and advanced Fontan-associated liver disease with nodular cirrhosis. Transcatheter intervention achieved successful venovenous collateral coil occlusion and covered arch stenting, completely resolving t...",
-        "pmid": "43202756",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43202756/",
-        "doiUrl": "https://doi.org/10.1016/j.jaccas.2026.111547",
-        "url": "https://doi.org/10.1016/j.jaccas.2026.111547"
-      },
-      {
-        "title": "Propranolol and Sequential Nephron Blockade in Refractory Fontan-Associated Protein-Losing Enteropathy.",
-        "journal": "JACC. Case reports",
-        "pubDate": "2026 Dec 16",
-        "studyType": "Case Reports / Journal Article",
-        "authors": "Lafuente MV, Oribe RJ, Mouratian DM",
-        "zhSummary": "该文聚焦门静脉高压症，属于病例研究。核心观点：该英文报道关注最新动态：At 5 months, albumin decreased to 2....... 临床提示：该英文报道关注最新动态：Protein-losing enteropathy (PLE) is a severe complication of Fontan circulation ...",
-        "abstract": "Protein-losing enteropathy (PLE) is a severe complication of Fontan circulation with limited therapeutic options. Fontan physiology shares features with portal hypertension, including systemic venous hypertension and splanchnic congestion. A 13-year-old patient with Fontan circulation developed refractory PLE and recurrent gastrointestinal bleeding despite hemodynamic, lymphatic, and pharmacological interventions. Propranolol was initiated to modulate splanchnic flow, followed 10 days later by hydrochlorothiazide as sequential nephron blockade. Albumin increased from 2.17 to 3.42 g/dL, with resolution of ascites and cessation of gastrointestinal bleeding. At 5 months, albumin decreased to 2....",
-        "pmid": "43202751",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43202751/",
-        "doiUrl": "https://doi.org/10.1016/j.jaccas.2026.111208",
-        "url": "https://doi.org/10.1016/j.jaccas.2026.111208"
+        "authors": "Barracano R, Ragone E, Casale V",
+        "zhSummary": "该文聚焦门静脉高压症，属于病例研究。核心观点：该英文报道关注最新动态：Fontan-associated liver disease, mainly related to chronically elevated central ... 临床提示：该英文报道关注最新动态：Fontan-associated liver disease, mainly related to chronically elevated central ...",
+        "abstract": "Fontan-associated liver disease, mainly related to chronically elevated central venous pressure and low cardiac output, represents one of the most common extracardiac complications encountered in patients with Fontan, ranging from liver fibrosis to hepatocellular carcinoma. The latter represents probably the most severe complication of Fontan-associated liver disease, with a dramatic impact on survival, and is also a strong indication for combined heart and liver transplantation. Nonetheless, management of hepatocellular carcinoma in these patients may be particularly challenging because of the complex hemodynamics, portal hypertension, respiratory instability, and the frequent unsuitability...",
+        "pmid": "43202736",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43202736/",
+        "doiUrl": "https://doi.org/10.1016/j.jaccas.2026.111631",
+        "url": "https://doi.org/10.1016/j.jaccas.2026.111631"
       }
     ]
   },
   "news": {
     "world": [
       {
-        "titleZh": "该英文报道关注最新动态：Luigi Mangione sentenced to more than 35 years in prison for killing healthcare ...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Luigi Mangione sentenced to more than 35 years in prison for killing healthcare ...”。核心要点：该英文报道关注最新动态：Before the sentence, Brian Thompson's family offered tearful testimo...",
+        "titleZh": "该英文报道关注最新动态：Dozens injured as Israel anti-government protests turn violent...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Dozens injured as Israel anti-government protests turn violent...”。核心要点：该英文报道关注最新动态：Thousands took to the streets in Tel Aviv following calls from the f...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Fri, 18 Dec 2026 23:54:54 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sun, 20 Dec 2026 05:48:41 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster...”。核心要点：该英文报道关注最新动态：Gannon Ken Van Dyke was acquitted on four other charges, including u...",
+        "titleZh": "该英文报道关注最新动态：Serbia seeks international help to investigate factory explosion...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Serbia seeks international help to investigate factory explosion...”。核心要点：该英文报道关注最新动态：Serbia says it is not ruling out any cause for the explosion that ki...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sat, 19 Dec 2026 00:12:39 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sun, 20 Dec 2026 02:00:53 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Ukraine strikes Russian bridge to Crimea, Russia says...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Ukraine strikes Russian bridge to Crimea, Russia says...”。核心要点：该英文报道关注最新动态：Train services were temporarily suspended, Russia's transport minist...",
+        "titleZh": "该英文报道关注最新动态：Australia's Home Affairs department hit in latest wave of cyber-attacks...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Australia's Home Affairs department hit in latest wave of cyber-attacks...”。核心要点：该英文报道关注最新动态：A number of organisations have been impacted by a string of cyber-at...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sat, 19 Dec 2026 05:13:33 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sun, 20 Dec 2026 05:26:43 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Release of new Epstein files face uncertain path even with new law, legal expert...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Release of new Epstein files face uncertain path even with new law, legal expert...”。核心要点：该英文报道关注最新动态：The Trump administration has threatened a legal fight over the new E...",
+        "titleZh": "该英文报道关注最新动态：Vance calls out hecklers as he's booed at conservative conference...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Vance calls out hecklers as he's booed at conservative conference...”。核心要点：该英文报道关注最新动态：The vice-president was speaking at AmericaFest, put on by Turning Po...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sat, 19 Dec 2026 03:33:24 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sun, 20 Dec 2026 04:15:07 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC m...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC m...”。核心要点：该英文报道关注最新动态：\"We are standing here, not because of hatred but because of love,\" h...",
+        "titleZh": "该英文报道关注最新动态：Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel...”。核心要点：该英文报道关注最新动态：The US Department of State says it will sell $7.8bn (£6.1bn) in weap...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Fri, 18 Dec 2026 19:55:02 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sat, 19 Dec 2026 19:12:38 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
