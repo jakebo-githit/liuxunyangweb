@@ -1,67 +1,125 @@
 {
-  "updatedAt": "2026-12-20T06:18:15.607Z",
+  "updatedAt": "2026-12-21T07:17:26.317Z",
   "topics": {
     "htn_kidney": [],
     "portal_hypertension": [
       {
-        "title": "Thermal Ablation and Irreversible Electroporation for Hepatocellular Carcynoma in Fontan-Associated Liver Disease.",
-        "journal": "JACC. Case reports",
-        "pubDate": "2026 Dec 16",
-        "studyType": "Case Reports / Journal Article",
-        "authors": "Barracano R, Ragone E, Casale V",
-        "zhSummary": "该文聚焦门静脉高压症，属于病例研究。核心观点：该英文报道关注最新动态：Fontan-associated liver disease, mainly related to chronically elevated central ... 临床提示：该英文报道关注最新动态：Fontan-associated liver disease, mainly related to chronically elevated central ...",
-        "abstract": "Fontan-associated liver disease, mainly related to chronically elevated central venous pressure and low cardiac output, represents one of the most common extracardiac complications encountered in patients with Fontan, ranging from liver fibrosis to hepatocellular carcinoma. The latter represents probably the most severe complication of Fontan-associated liver disease, with a dramatic impact on survival, and is also a strong indication for combined heart and liver transplantation. Nonetheless, management of hepatocellular carcinoma in these patients may be particularly challenging because of the complex hemodynamics, portal hypertension, respiratory instability, and the frequent unsuitability...",
-        "pmid": "43202736",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43202736/",
-        "doiUrl": "https://doi.org/10.1016/j.jaccas.2026.111631",
-        "url": "https://doi.org/10.1016/j.jaccas.2026.111631"
+        "title": "Flow-directed regional portal decompression: Inferior mesenteric vein-to-external iliac vein shunt for refractory anorectal variceal bleeding.",
+        "journal": "Journal of vascular surgery cases and innovative techniques",
+        "pubDate": "2027 Feb",
+        "studyType": "Journal Article",
+        "authors": "Paganoti GF, Mendes Gibelli NE, Tannuri U",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：Territory-specific portal decompression may provide an individualized solution f... 临床提示：该英文报道关注最新动态：Here, we describe an inferior mesenteric vein-to-right external iliac vein shunt...",
+        "abstract": "Territory-specific portal decompression may provide an individualized solution for refractory ectopic variceal bleeding when conventional portal decompressive strategies fail to address the pathological venous territory. Here, we describe an inferior mesenteric vein-to-right external iliac vein shunt developed for selective decompression for chronic extrahepatic portal vein obstruction with persistent anorectal variceal bleeding despite a functioning distal splenorenal shunt. Preoperative anatomical and hemodynamic assessment guided reconstruction, achieving complete bleeding control while preserving the existing shunt. Durable shunt patency and freedom from recurrent bleeding or hepatic enc...",
+        "pmid": "43214651",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43214651/",
+        "doiUrl": "https://doi.org/10.1016/j.jvscit.2026.102623",
+        "url": "https://doi.org/10.1016/j.jvscit.2026.102623"
+      },
+      {
+        "title": "Safety and efficacy of transjugular intrahepatic portosystemic shunt in patients over the age of 70: an Australian cohort study.",
+        "journal": "Internal medicine journal",
+        "pubDate": "2026 Dec 20",
+        "studyType": "Journal Article",
+        "authors": "Tang A, Pow R, Crane H",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：Transjugular intrahepatic portosystemic shunt (TIPS) is considered in patients w... 临床提示：该英文报道关注最新动态：Portal hypertension from advanced cirrhosis leads to the development of potentia...",
+        "abstract": "Portal hypertension from advanced cirrhosis leads to the development of potentially life-threatening complications, including splanchnic varix formation and haemorrhage, ascites and hepatic hydrothorax. Transjugular intrahepatic portosystemic shunt (TIPS) is considered in patients whose disease cannot be controlled despite initial medical therapies; however, there are significant risks involved. Previous studies observed that older patients had a higher risk of developing hepatic encephalopathy (HE) and TIPS-related complications. To compare outcomes after TIPS in patients aged <70 to those aged >70, including differences in treatment failure, development of complications and mortality. We c...",
+        "pmid": "43217663",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43217663/",
+        "doiUrl": "https://doi.org/10.1111/imj.70738",
+        "url": "https://doi.org/10.1111/imj.70738"
+      },
+      {
+        "title": "Evaluation of clinically significant portal hypertension by non-invasive tests in obese and non-obese patients with cirrhosis due to MASH.",
+        "journal": "Clinics (Sao Paulo, Brazil)",
+        "pubDate": "2026 Dec 19",
+        "studyType": "Journal Article",
+        "authors": "Reinoso-Pereira GL, Paranaguá-Vezozzo DC, Zitelli PMY",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究（样本量约为 43）。核心观点：该英文报道关注最新动态：Non-Invasive Tests (NITs) are increasingly used to assess Clinically Significant... 临床提示：该英文报道关注最新动态：Their performance in patients with Metabolic dysfunction-Associated Steatohepati...",
+        "abstract": "Non-Invasive Tests (NITs) are increasingly used to assess Clinically Significant Portal Hypertension (CSPH) in cirrhosis. Their performance in patients with Metabolic dysfunction-Associated Steatohepatitis (MASH), particularly in the presence of obesity, remains insufficiently validated. We evaluated the diagnostic accuracy of NITs for CSPH in patients with MASH-related cirrhosis and examined the impact of obesity on test performance. In this cross-sectional study, 43 patients with biopsy-proven MASH cirrhosis underwent transient elastography (Liver Stiffness [LSM], Spleen Stiffness [SSM]), laboratory evaluation, and upper gastrointestinal endoscopy. The presence of esophageal varices was us...",
+        "pmid": "43216333",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43216333/",
+        "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101254",
+        "url": "https://doi.org/10.1016/j.clinsp.2026.101254"
       }
     ]
   },
   "news": {
     "world": [
       {
-        "titleZh": "该英文报道关注最新动态：Dozens injured as Israel anti-government protests turn violent...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Dozens injured as Israel anti-government protests turn violent...”。核心要点：该英文报道关注最新动态：Thousands took to the streets in Tel Aviv following calls from the f...",
+        "titleZh": "该英文报道关注最新动态：Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says...”。核心要点：该英文报道关注最新动态：Services across the bridge have been suspended as officials inspect ...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sun, 20 Dec 2026 05:48:41 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Mon, 21 Dec 2026 06:32:34 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Serbia seeks international help to investigate factory explosion...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Serbia seeks international help to investigate factory explosion...”。核心要点：该英文报道关注最新动态：Serbia says it is not ruling out any cause for the explosion that ki...",
+        "titleZh": "该英文报道关注最新动态：Tens of thousands of Hezbollah supporters stage mass protest in central Beirut...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Tens of thousands of Hezbollah supporters stage mass protest in central Beirut...”。核心要点：该英文报道关注最新动态：The protest by the armed group's supporters comes amid the worst con...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sun, 20 Dec 2026 02:00:53 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Mon, 21 Dec 2026 03:20:39 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Australia's Home Affairs department hit in latest wave of cyber-attacks...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Australia's Home Affairs department hit in latest wave of cyber-attacks...”。核心要点：该英文报道关注最新动态：A number of organisations have been impacted by a string of cyber-at...",
+        "titleZh": "该英文报道关注最新动态：Stanford student charged with rape is back in class - many on campus want to kno...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Stanford student charged with rape is back in class - many on campus want to kno...”。核心要点：该英文报道关注最新动态：It comes after a case at another elite US university, Cornell, went ...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sun, 20 Dec 2026 05:26:43 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Mon, 21 Dec 2026 02:48:47 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Vance calls out hecklers as he's booed at conservative conference...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Vance calls out hecklers as he's booed at conservative conference...”。核心要点：该英文报道关注最新动态：The vice-president was speaking at AmericaFest, put on by Turning Po...",
+        "titleZh": "该英文报道关注最新动态：US braces for storm that could bring Christmas travel disruption...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：US braces for storm that could bring Christmas travel disruption...”。核心要点：该英文报道关注最新动态：Rain, snow, and powerful winds are on the horizon for the US this we...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sun, 20 Dec 2026 04:15:07 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Mon, 21 Dec 2026 02:09:25 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel...”。核心要点：该英文报道关注最新动态：The US Department of State says it will sell $7.8bn (£6.1bn) in weap...",
+        "titleZh": "该英文报道关注最新动态：UK warns Saudi Arabia that diplomats must obey law after report two fled country...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：UK warns Saudi Arabia that diplomats must obey law after report two fled country...”。核心要点：该英文报道关注最新动态：The Sun on Sunday reports the two diplomats fled the UK after allega...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sat, 19 Dec 2026 19:12:38 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Sun, 20 Dec 2026 21:06:14 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
+      {
+        "titleZh": "该英文报道关注最新动态：Keep the labels and sell it straight away - how to make money from unwanted Chri...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Keep the labels and sell it straight away - how to make money from unwanted Chri...”。核心要点：该英文报道关注最新动态：From keeping labels intact to avoiding online scammers, experts shar...",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Mon, 21 Dec 2026 00:43:14 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "该英文报道关注最新动态：'Dunesday' helps smash US box office record with $465m weekend...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：'Dunesday' helps smash US box office record with $465m weekend...”。核心要点：该英文报道关注最新动态：Avengers: Doomsday and Dune: Part Three joins forces to drive a mass...",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Sun, 20 Dec 2026 20:05:13 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "该英文报道关注最新动态：I asked an AI bot to make my phone calls. Here's what happened...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：I asked an AI bot to make my phone calls. Here's what happened...”。核心要点：该英文报道关注最新动态：AI bots are making phone calls on behalf of humans in their millions...",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Sun, 20 Dec 2026 00:40:33 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "该英文报道关注最新动态：Iran bans sale of GTA 6 over violence and nudity...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Iran bans sale of GTA 6 over violence and nudity...”。核心要点：该英文报道关注最新动态：The country's gaming regulator says it also features \"unconventional...",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Sun, 20 Dec 2026 09:37:08 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+      },
       {
         "titleZh": "该英文报道关注最新动态：Cartel of building firms overcharged for schools and hospitals, regulator says...",
         "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Cartel of building firms overcharged for schools and hospitals, regulator says...”。核心要点：该英文报道关注最新动态：An illegal cartel in the construction industry rigged bids for publi...",
@@ -69,38 +127,6 @@
         "sourceLang": "English",
         "publishedAt": "Fri, 18 Dec 2026 12:20:42 GMT",
         "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "该英文报道关注最新动态：Huge demand for Grand Theft Auto VI drives up shop sales...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Huge demand for Grand Theft Auto VI drives up shop sales...”。核心要点：该英文报道关注最新动态：Black Friday discounts also helped to boost demand, and sales volume...",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Fri, 18 Dec 2026 10:28:56 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "该英文报道关注最新动态：Why some cyclists run red lights - and what could stop them...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Why some cyclists run red lights - and what could stop them...”。核心要点：该英文报道关注最新动态：What the evidence tell us about how best to tackle it - including a ...",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Fri, 18 Dec 2026 00:01:55 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "该英文报道关注最新动态：We have never seen this many cyber-attacks. This is why they're happening...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：We have never seen this many cyber-attacks. This is why they're happening...”。核心要点：该英文报道关注最新动态：There has been an explosion in hacking in the last two months, hitti...",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Fri, 18 Dec 2026 16:25:48 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "该英文报道关注最新动态：Japan lifts interest rate again, ending the year with most hikes since 1989...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Japan lifts interest rate again, ending the year with most hikes since 1989...”。核心要点：该英文报道关注最新动态：The move is the third time the BoJ has lifted borrowing costs this y...",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Fri, 18 Dec 2026 08:12:12 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
