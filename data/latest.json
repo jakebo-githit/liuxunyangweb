@@ -1,132 +1,119 @@
 {
-  "updatedAt": "2026-12-21T07:17:26.317Z",
+  "updatedAt": "2026-12-22T07:32:09.625Z",
   "topics": {
     "htn_kidney": [],
     "portal_hypertension": [
       {
-        "title": "Flow-directed regional portal decompression: Inferior mesenteric vein-to-external iliac vein shunt for refractory anorectal variceal bleeding.",
-        "journal": "Journal of vascular surgery cases and innovative techniques",
-        "pubDate": "2027 Feb",
-        "studyType": "Journal Article",
-        "authors": "Paganoti GF, Mendes Gibelli NE, Tannuri U",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：Territory-specific portal decompression may provide an individualized solution f... 临床提示：该英文报道关注最新动态：Here, we describe an inferior mesenteric vein-to-right external iliac vein shunt...",
-        "abstract": "Territory-specific portal decompression may provide an individualized solution for refractory ectopic variceal bleeding when conventional portal decompressive strategies fail to address the pathological venous territory. Here, we describe an inferior mesenteric vein-to-right external iliac vein shunt developed for selective decompression for chronic extrahepatic portal vein obstruction with persistent anorectal variceal bleeding despite a functioning distal splenorenal shunt. Preoperative anatomical and hemodynamic assessment guided reconstruction, achieving complete bleeding control while preserving the existing shunt. Durable shunt patency and freedom from recurrent bleeding or hepatic enc...",
-        "pmid": "43214651",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43214651/",
-        "doiUrl": "https://doi.org/10.1016/j.jvscit.2026.102623",
-        "url": "https://doi.org/10.1016/j.jvscit.2026.102623"
+        "title": "Transhepatic portosystemic shunt creation through a large varix after bypass surgery.",
+        "journal": "Radiology case reports",
+        "pubDate": "2027 Mar",
+        "studyType": "Case Reports / Journal Article",
+        "authors": "Patel AG, Patel IJ, Ozen M",
+        "zhSummary": "该文聚焦门静脉高压症，属于病例研究。核心观点：经颈静脉肝内门体分流术（TIPS）是门脉高压并发症的一种既定治疗方法。 临床提示：TIPS 门静脉再通术 (PVR-TIPS) 为患有慢性门静脉血栓和门静脉海绵样变的患者提供了更多的治疗选择；然而，该程序可能不可行",
+        "abstract": "Transjugular intrahepatic portosystemic shunt (TIPS) is an established treatment for complications of portal hypertension. Portal vein recanalization with TIPS (PVR-TIPS) has expanded treatment options for patients with chronic portal vein thrombosis and cavernous transformation of the portal vein; however, the procedure may not be feasible when no native portal vein can be identified. We report the case of a 50-year-old woman with chronic thrombosis of the portal vein, superior mesenteric vein, and splenic vein secondary to a complication of gastric sleeve surgery who presented with abdominal pain and esophageal varices. Cross-sectional imaging demonstrated complete portomesenteric venous o...",
+        "pmid": "43219641",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43219641/",
+        "doiUrl": "https://doi.org/10.1016/j.radcr.2026.11.035",
+        "url": "https://doi.org/10.1016/j.radcr.2026.11.035"
       },
       {
-        "title": "Safety and efficacy of transjugular intrahepatic portosystemic shunt in patients over the age of 70: an Australian cohort study.",
-        "journal": "Internal medicine journal",
-        "pubDate": "2026 Dec 20",
+        "title": "Portal vein stenting to treat malignant portovenous obstruction: a multicentre retrospective analysis.",
+        "journal": "BMJ supportive & palliative care",
+        "pubDate": "2026 Dec 21",
         "studyType": "Journal Article",
-        "authors": "Tang A, Pow R, Crane H",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究。核心观点：该英文报道关注最新动态：Transjugular intrahepatic portosystemic shunt (TIPS) is considered in patients w... 临床提示：该英文报道关注最新动态：Portal hypertension from advanced cirrhosis leads to the development of potentia...",
-        "abstract": "Portal hypertension from advanced cirrhosis leads to the development of potentially life-threatening complications, including splanchnic varix formation and haemorrhage, ascites and hepatic hydrothorax. Transjugular intrahepatic portosystemic shunt (TIPS) is considered in patients whose disease cannot be controlled despite initial medical therapies; however, there are significant risks involved. Previous studies observed that older patients had a higher risk of developing hepatic encephalopathy (HE) and TIPS-related complications. To compare outcomes after TIPS in patients aged <70 to those aged >70, including differences in treatment failure, development of complications and mortality. We c...",
-        "pmid": "43217663",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43217663/",
-        "doiUrl": "https://doi.org/10.1111/imj.70738",
-        "url": "https://doi.org/10.1111/imj.70738"
-      },
-      {
-        "title": "Evaluation of clinically significant portal hypertension by non-invasive tests in obese and non-obese patients with cirrhosis due to MASH.",
-        "journal": "Clinics (Sao Paulo, Brazil)",
-        "pubDate": "2026 Dec 19",
-        "studyType": "Journal Article",
-        "authors": "Reinoso-Pereira GL, Paranaguá-Vezozzo DC, Zitelli PMY",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究（样本量约为 43）。核心观点：该英文报道关注最新动态：Non-Invasive Tests (NITs) are increasingly used to assess Clinically Significant... 临床提示：该英文报道关注最新动态：Their performance in patients with Metabolic dysfunction-Associated Steatohepati...",
-        "abstract": "Non-Invasive Tests (NITs) are increasingly used to assess Clinically Significant Portal Hypertension (CSPH) in cirrhosis. Their performance in patients with Metabolic dysfunction-Associated Steatohepatitis (MASH), particularly in the presence of obesity, remains insufficiently validated. We evaluated the diagnostic accuracy of NITs for CSPH in patients with MASH-related cirrhosis and examined the impact of obesity on test performance. In this cross-sectional study, 43 patients with biopsy-proven MASH cirrhosis underwent transient elastography (Liver Stiffness [LSM], Spleen Stiffness [SSM]), laboratory evaluation, and upper gastrointestinal endoscopy. The presence of esophageal varices was us...",
-        "pmid": "43216333",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43216333/",
-        "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101254",
-        "url": "https://doi.org/10.1016/j.clinsp.2026.101254"
+        "authors": "Holster J, Van De Wiel V, Maas A",
+        "zhSummary": "该文聚焦门静脉高压症，属于临床研究（样本量约为 54）。核心观点：门静脉（PV）支架植入术已成为恶性门静脉阻塞的治疗方法，有可能改善门静脉高压症状。 临床提示：然而，有关结果和最佳抗血栓治疗的数据仍然有限。",
+        "abstract": "Portal vein (PV) stenting has emerged as a treatment for malignant PV obstruction with the potential to improve symptoms of portal hypertension. However, data on outcomes and optimal antithrombotic management remain limited. We conducted a retrospective multicentre study including patients treated with PV stenting for malignant obstruction at two tertiary centres in the Netherlands. The study outcomes included technical and radiological success, complications, number of reinterventions, survival and stent patency. Antithrombotic regimens were recorded descriptively. A total of 54 patients with malignant PV obstruction were included, most commonly due to pancreatic carcinoma (57.4%) and bilia...",
+        "pmid": "43051985",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43051985/",
+        "doiUrl": "https://doi.org/10.1136/spcare-2026-006622",
+        "url": "https://doi.org/10.1136/spcare-2026-006622"
       }
     ]
   },
   "news": {
     "world": [
       {
-        "titleZh": "该英文报道关注最新动态：Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says...”。核心要点：该英文报道关注最新动态：Services across the bridge have been suspended as officials inspect ...",
+        "titleZh": "该英文报道关注最新动态：US Congress passes AI chip export restrictions in wake of Nvidia scandal...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：US Congress passes AI chip export restrictions in wake of Nvidia scandal...”。核心要点：该英文报道关注最新动态：China and the European Commission criticised the bill, with Beijing'...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 21 Dec 2026 06:32:34 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 22 Dec 2026 06:54:51 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Tens of thousands of Hezbollah supporters stage mass protest in central Beirut...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Tens of thousands of Hezbollah supporters stage mass protest in central Beirut...”。核心要点：该英文报道关注最新动态：The protest by the armed group's supporters comes amid the worst con...",
+        "titleZh": "该英文报道关注最新动态：Ukrainians in 'tormented city' see life upended by Russian strikes...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Ukrainians in 'tormented city' see life upended by Russian strikes...”。核心要点：该英文报道关注最新动态：Zaporizhzhia is closer to the front line than any other major Ukrain...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 21 Dec 2026 03:20:39 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Mon, 21 Dec 2026 18:35:49 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Stanford student charged with rape is back in class - many on campus want to kno...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Stanford student charged with rape is back in class - many on campus want to kno...”。核心要点：该英文报道关注最新动态：It comes after a case at another elite US university, Cornell, went ...",
+        "titleZh": "该英文报道关注最新动态：Large mosaic unearthed at school where Aristotle taught Alexander the Great...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Large mosaic unearthed at school where Aristotle taught Alexander the Great...”。核心要点：该英文报道关注最新动态：Greece's culture minister says the discovery is \"one of the most bea...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 21 Dec 2026 02:48:47 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Mon, 21 Dec 2026 17:59:27 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：US braces for storm that could bring Christmas travel disruption...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：US braces for storm that could bring Christmas travel disruption...”。核心要点：该英文报道关注最新动态：Rain, snow, and powerful winds are on the horizon for the US this we...",
+        "titleZh": "该英文报道关注最新动态：Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets B...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets B...”。核心要点：该英文报道关注最新动态：Israel's military says it was targeting Hamas fighters in the strike...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 21 Dec 2026 02:09:25 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Mon, 21 Dec 2026 22:44:35 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：UK warns Saudi Arabia that diplomats must obey law after report two fled country...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：UK warns Saudi Arabia that diplomats must obey law after report two fled country...”。核心要点：该英文报道关注最新动态：The Sun on Sunday reports the two diplomats fled the UK after allega...",
+        "titleZh": "该英文报道关注最新动态：Two polar bears killed in Iceland after rare sighting in country...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Two polar bears killed in Iceland after rare sighting in country...”。核心要点：该英文报道关注最新动态：The animals, thought to be mother and cub, were shot as they were \"u...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sun, 20 Dec 2026 21:06:14 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Mon, 21 Dec 2026 18:58:37 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
       {
-        "titleZh": "该英文报道关注最新动态：Keep the labels and sell it straight away - how to make money from unwanted Chri...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Keep the labels and sell it straight away - how to make money from unwanted Chri...”。核心要点：该英文报道关注最新动态：From keeping labels intact to avoiding online scammers, experts shar...",
+        "titleZh": "英伟达丑闻曝光后，美国国会通过人工智能芯片出口限制",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“英伟达丑闻曝光后，美国国会通过人工智能芯片出口限制”。核心要点：中国和欧盟委员会批评了该法案，北京商务部警告称，如果美国继续推进，将采取反制措施。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 21 Dec 2026 00:43:14 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 22 Dec 2026 06:54:51 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：'Dunesday' helps smash US box office record with $465m weekend...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：'Dunesday' helps smash US box office record with $465m weekend...”。核心要点：该英文报道关注最新动态：Avengers: Doomsday and Dune: Part Three joins forces to drive a mass...",
+        "titleZh": "美国通过法案禁止预测市场对死亡和战争的押注",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“美国通过法案禁止预测市场对死亡和战争的押注”。核心要点：在用户似乎通过有争议的赌注获利后，预测平台正面临越来越多的审查。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sun, 20 Dec 2026 20:05:13 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 22 Dec 2026 02:55:57 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：I asked an AI bot to make my phone calls. Here's what happened...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：I asked an AI bot to make my phone calls. Here's what happened...”。核心要点：该英文报道关注最新动态：AI bots are making phone calls on behalf of humans in their millions...",
+        "titleZh": "“他们最终可能成为你的老板”：职场恋情的风险和回报",
+        "summaryZh": "这是一条金融市场新闻，重点围绕““他们最终可能成为你的老板”：职场恋情的风险和回报”。核心要点：尽管存在许多情感和职业风险，但许多关系都是从工作开始的。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sun, 20 Dec 2026 00:40:33 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 22 Dec 2026 00:01:13 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Iran bans sale of GTA 6 over violence and nudity...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Iran bans sale of GTA 6 over violence and nudity...”。核心要点：该英文报道关注最新动态：The country's gaming regulator says it also features \"unconventional...",
+        "titleZh": "“我什至上了他的货车”：我如何在交出现金之前发现诈骗迹象",
+        "summaryZh": "这是一条金融市场新闻，重点围绕““我什至上了他的货车”：我如何在交出现金之前发现诈骗迹象”。核心要点：BBC 广播 4 台的《骗局秘密》听众 Em Chikan 讲述了她如何将在播客中听到的建议付诸行动。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Sun, 20 Dec 2026 09:37:08 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 22 Dec 2026 07:28:17 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Cartel of building firms overcharged for schools and hospitals, regulator says...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Cartel of building firms overcharged for schools and hospitals, regulator says...”。核心要点：该英文报道关注最新动态：An illegal cartel in the construction industry rigged bids for publi...",
+        "titleZh": "微软老板称新人工智能模型带来的“不断增加的税收”",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“微软老板称新人工智能模型带来的“不断增加的税收””。核心要点：萨蒂亚·纳德拉 (Satya Nadella) 批评主要专注于人工智能的公司制造的网络问题多于它们解决的网络问题。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Fri, 18 Dec 2026 12:20:42 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Mon, 21 Dec 2026 20:46:23 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
