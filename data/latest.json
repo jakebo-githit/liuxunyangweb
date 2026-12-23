@@ -1,119 +1,92 @@
 {
-  "updatedAt": "2026-12-22T07:32:09.625Z",
+  "updatedAt": "2026-12-23T07:13:24.115Z",
   "topics": {
     "htn_kidney": [],
-    "portal_hypertension": [
-      {
-        "title": "Transhepatic portosystemic shunt creation through a large varix after bypass surgery.",
-        "journal": "Radiology case reports",
-        "pubDate": "2027 Mar",
-        "studyType": "Case Reports / Journal Article",
-        "authors": "Patel AG, Patel IJ, Ozen M",
-        "zhSummary": "该文聚焦门静脉高压症，属于病例研究。核心观点：经颈静脉肝内门体分流术（TIPS）是门脉高压并发症的一种既定治疗方法。 临床提示：TIPS 门静脉再通术 (PVR-TIPS) 为患有慢性门静脉血栓和门静脉海绵样变的患者提供了更多的治疗选择；然而，该程序可能不可行",
-        "abstract": "Transjugular intrahepatic portosystemic shunt (TIPS) is an established treatment for complications of portal hypertension. Portal vein recanalization with TIPS (PVR-TIPS) has expanded treatment options for patients with chronic portal vein thrombosis and cavernous transformation of the portal vein; however, the procedure may not be feasible when no native portal vein can be identified. We report the case of a 50-year-old woman with chronic thrombosis of the portal vein, superior mesenteric vein, and splenic vein secondary to a complication of gastric sleeve surgery who presented with abdominal pain and esophageal varices. Cross-sectional imaging demonstrated complete portomesenteric venous o...",
-        "pmid": "43219641",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43219641/",
-        "doiUrl": "https://doi.org/10.1016/j.radcr.2026.11.035",
-        "url": "https://doi.org/10.1016/j.radcr.2026.11.035"
-      },
-      {
-        "title": "Portal vein stenting to treat malignant portovenous obstruction: a multicentre retrospective analysis.",
-        "journal": "BMJ supportive & palliative care",
-        "pubDate": "2026 Dec 21",
-        "studyType": "Journal Article",
-        "authors": "Holster J, Van De Wiel V, Maas A",
-        "zhSummary": "该文聚焦门静脉高压症，属于临床研究（样本量约为 54）。核心观点：门静脉（PV）支架植入术已成为恶性门静脉阻塞的治疗方法，有可能改善门静脉高压症状。 临床提示：然而，有关结果和最佳抗血栓治疗的数据仍然有限。",
-        "abstract": "Portal vein (PV) stenting has emerged as a treatment for malignant PV obstruction with the potential to improve symptoms of portal hypertension. However, data on outcomes and optimal antithrombotic management remain limited. We conducted a retrospective multicentre study including patients treated with PV stenting for malignant obstruction at two tertiary centres in the Netherlands. The study outcomes included technical and radiological success, complications, number of reinterventions, survival and stent patency. Antithrombotic regimens were recorded descriptively. A total of 54 patients with malignant PV obstruction were included, most commonly due to pancreatic carcinoma (57.4%) and bilia...",
-        "pmid": "43051985",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43051985/",
-        "doiUrl": "https://doi.org/10.1136/spcare-2026-006622",
-        "url": "https://doi.org/10.1136/spcare-2026-006622"
-      }
-    ]
+    "portal_hypertension": []
   },
   "news": {
     "world": [
       {
-        "titleZh": "该英文报道关注最新动态：US Congress passes AI chip export restrictions in wake of Nvidia scandal...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：US Congress passes AI chip export restrictions in wake of Nvidia scandal...”。核心要点：该英文报道关注最新动态：China and the European Commission criticised the bill, with Beijing'...",
+        "titleZh": "特朗普确认将白宫附近的历史财产出售给他的图书馆基金会的交易",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“特朗普确认将白宫附近的历史财产出售给他的图书馆基金会的交易”。核心要点：批评人士称，2500 万美元的标价只是红十字会总部价值的一小部分，而特朗普政府则表示其遵守了法律。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 22 Dec 2026 06:54:51 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 23 Dec 2026 01:08:35 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Ukrainians in 'tormented city' see life upended by Russian strikes...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Ukrainians in 'tormented city' see life upended by Russian strikes...”。核心要点：该英文报道关注最新动态：Zaporizhzhia is closer to the front line than any other major Ukrain...",
+        "titleZh": "特朗普在艾森科特会议后表示，没有立即对伊朗采取进一步军事行动的计划",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“特朗普在艾森科特会议后表示，没有立即对伊朗采取进一步军事行动的计划”。核心要点：在与美国总统的首次会面中，以色列新总理将特朗普描述为“以色列最好的朋友”。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 21 Dec 2026 18:35:49 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 23 Dec 2026 06:15:28 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Large mosaic unearthed at school where Aristotle taught Alexander the Great...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Large mosaic unearthed at school where Aristotle taught Alexander the Great...”。核心要点：该英文报道关注最新动态：Greece's culture minister says the discovery is \"one of the most bea...",
+        "titleZh": "圣诞节停火前夕，俄罗斯空袭乌克兰至少七人死亡",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“圣诞节停火前夕，俄罗斯空袭乌克兰至少七人死亡”。核心要点：在三次 48 小时停火中的第一次停火即将开始前的几个小时，双方还加强了对桥梁的攻击。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 21 Dec 2026 17:59:27 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 23 Dec 2026 03:54:52 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets B...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets B...”。核心要点：该英文报道关注最新动态：Israel's military says it was targeting Hamas fighters in the strike...",
+        "titleZh": "巴西亚马逊地区出现了一个与世隔绝的部落。现在应该发生什么？",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“巴西亚马逊地区出现了一个与世隔绝的部落。现在应该发生什么？”。核心要点：巴西与世隔绝部落之一的出现引发了对国家政策的质疑",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 21 Dec 2026 22:44:35 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 23 Dec 2026 00:36:26 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Two polar bears killed in Iceland after rare sighting in country...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Two polar bears killed in Iceland after rare sighting in country...”。核心要点：该英文报道关注最新动态：The animals, thought to be mother and cub, were shot as they were \"u...",
+        "titleZh": "哈西娜暗示将重返印度，孟加拉国紧张局势加剧",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“哈西娜暗示将重返印度，孟加拉国紧张局势加剧”。核心要点：这位在残酷镇压反政府抗议活动后流亡的前总理已承诺几天内返回。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 21 Dec 2026 18:58:37 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 23 Dec 2026 01:18:57 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
       {
-        "titleZh": "英伟达丑闻曝光后，美国国会通过人工智能芯片出口限制",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“英伟达丑闻曝光后，美国国会通过人工智能芯片出口限制”。核心要点：中国和欧盟委员会批评了该法案，北京商务部警告称，如果美国继续推进，将采取反制措施。",
+        "titleZh": "自大流行以来，《黄昏》使好莱坞票房首次突破 100 亿美元",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“自大流行以来，《黄昏》使好莱坞票房首次突破 100 亿美元”。核心要点：这一里程碑是在《沙丘：第三部分》和《复仇者联盟：世界末日》打破纪录的周末之后实现的。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 22 Dec 2026 06:54:51 GMT",
+        "publishedAt": "Wed, 23 Dec 2026 03:03:02 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "节日一便士超市蔬菜销售引起农民愤怒",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“节日一便士超市蔬菜销售引起农民愤怒”。核心要点：农民们对商店里的蔬菜袋售价为 1 便士感到愤怒，同时他们也在与成本上涨作斗争。",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Tue, 22 Dec 2026 15:02:11 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "中国和欧盟批评美国限制人工智能芯片出口的举措",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“中国和欧盟批评美国限制人工智能芯片出口的举措”。核心要点：北京商务部警告称，如果美国在通过新法律后继续推行，中国商务部将采取反制措施。",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Tue, 22 Dec 2026 14:38:28 GMT",
         "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "美国通过法案禁止预测市场对死亡和战争的押注",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“美国通过法案禁止预测市场对死亡和战争的押注”。核心要点：在用户似乎通过有争议的赌注获利后，预测平台正面临越来越多的审查。",
+        "titleZh": "英国政府11月借款低于预期",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“英国政府11月借款低于预期”。核心要点：官方数据显示，政府上个月借入87亿英镑，同时下调了经济增长。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 22 Dec 2026 02:55:57 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 22 Dec 2026 10:32:49 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "“他们最终可能成为你的老板”：职场恋情的风险和回报",
-        "summaryZh": "这是一条金融市场新闻，重点围绕““他们最终可能成为你的老板”：职场恋情的风险和回报”。核心要点：尽管存在许多情感和职业风险，但许多关系都是从工作开始的。",
+        "titleZh": "Roblox 因儿童安全问题“空头承诺”被起诉",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“Roblox 因儿童安全问题“空头承诺”被起诉”。核心要点：美国联邦机构指责该游戏平台将收入置于儿童安全之上。",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 22 Dec 2026 00:01:13 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "“我什至上了他的货车”：我如何在交出现金之前发现诈骗迹象",
-        "summaryZh": "这是一条金融市场新闻，重点围绕““我什至上了他的货车”：我如何在交出现金之前发现诈骗迹象”。核心要点：BBC 广播 4 台的《骗局秘密》听众 Em Chikan 讲述了她如何将在播客中听到的建议付诸行动。",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Tue, 22 Dec 2026 07:28:17 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "微软老板称新人工智能模型带来的“不断增加的税收”",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“微软老板称新人工智能模型带来的“不断增加的税收””。核心要点：萨蒂亚·纳德拉 (Satya Nadella) 批评主要专注于人工智能的公司制造的网络问题多于它们解决的网络问题。",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Mon, 21 Dec 2026 20:46:23 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Tue, 22 Dec 2026 11:56:42 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
