@@ -1,120 +1,106 @@
 {
-  "updatedAt": "2026-12-30T07:53:36.223Z",
+  "updatedAt": "2026-12-31T07:59:09.926Z",
   "topics": {
-    "htn_kidney": [
-      {
-        "title": "LSD1 Promotes Kidney Injury and Fibrosis in Angiotensin II-Induced Hypertension.",
-        "journal": "Hypertension (Dallas, Tex. : 1979)",
-        "pubDate": "2026 Dec 29",
-        "studyType": "Journal Article",
-        "authors": "Jiao B, Yang D, Tran M",
-        "zhSummary": "该文聚焦高血压肾病，属于临床研究。核心观点：培养的肾小管上皮细胞和成纤维细胞分别用于确定LSD1在调节肾小管去分化相关变化和成纤维细胞活化中的作用。 临床提示：高血压是慢性肾病的一个主要原因，但高血压慢性肾病的分子机制仍不完全清楚。",
-        "abstract": "Hypertension is a major contributor to chronic kidney disease, yet the molecular mechanisms underlying hypertensive chronic kidney disease remain incompletely understood. Whether LSD1 (lysine-specific demethylase 1), an epigenetic regulator, contributes to hypertensive kidney disease is unknown. Tamoxifen-inducible global LSD1 knockout mice were subjected to Ang II (angiotensin II)-induced hypertension to examine the role of LSD1 in maladaptive kidney repair and fibrosis. Cultured tubular epithelial cells and fibroblasts were used to determine the role of LSD1 in regulating tubular dedifferentiation-associated changes and fibroblast activation, respectively. LSD1 expression was significantly...",
-        "pmid": "43252427",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43252427/",
-        "doiUrl": "https://doi.org/10.1161/HYPERTENSIONAHA.126.27825",
-        "url": "https://doi.org/10.1161/HYPERTENSIONAHA.126.27825"
-      }
-    ],
+    "htn_kidney": [],
     "portal_hypertension": [
       {
-        "title": "Management and Outcomes of Bleeding Ectopic Varices in Patients With Liver Cirrhosis: A Systematic Review and Pooled Analysis.",
-        "journal": "Alimentary pharmacology & therapeutics",
-        "pubDate": "2027 Jan",
-        "studyType": "Journal Article / Systematic Review / Review",
-        "authors": "Zhu A, Rasaratnam K, Majeed A",
-        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：对于有临床意义的门脉高压和肝硬化患者来说，异位静脉曲张出血是一种罕见但危及生命的并发症，可用于指导治疗决策的证据有限。 临床提示：评估当前治疗异位静脉曲张出血的安全性和有效性。",
-        "abstract": "Bleeding ectopic varices is a rare but life-threatening complication in patients with clinically significant portal hypertension and liver cirrhosis, with limited evidence available to guide treatment decisions. To evaluate the safety and efficacy of current therapies for bleeding ectopic varices. A systematic review with pooled analysis was performed based on searches conducted in Embase, MEDLINE and Cochrane Library databases. Case series, retrospective and prospective studies including adults with a history of liver cirrhosis or portal hypertension presenting with bleeding ectopic varices were included. Individual patient data on interventions, rebleeding, complications and mortality were...",
-        "pmid": "42946657",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42946657/",
-        "doiUrl": "https://doi.org/10.1111/apt.71072",
-        "url": "https://doi.org/10.1111/apt.71072"
+        "title": "Acute variceal bleeding in the UK: Contemporary management and outcomes from a nationwide audit.",
+        "journal": "Hepatology communications",
+        "pubDate": "2027 Jan 1",
+        "studyType": "Journal Article / Multicenter Study",
+        "authors": "Nigam GB, Marjot T, Goodwin SW",
+        "zhSummary": "该文聚焦门静脉高压症，属于多中心临床研究（样本量约为 4279）。核心观点：该英文报道关注最新动态：While outcomes have improved with standardization of care, real-world data on ad... 临床提示：该英文报道关注最新动态：Acute variceal bleeding (AVB) remains a life-threatening complication of portal ...",
+        "abstract": "Acute variceal bleeding (AVB) remains a life-threatening complication of portal hypertension. While outcomes have improved with standardization of care, real-world data on adherence to best practice remain limited. We conducted a prospective, multicenter audit across 147 UK hospitals, capturing clinical, endoscopic, and organizational data for all acute upper gastrointestinal bleeding (AUGIB) presentations over an 8-week period in 2022. AVB management and outcomes were analyzed by liver disease etiology and hospital type and compared with a 2007 UK national audit. Of 4279 patients undergoing endoscopy, 418 (10%) had confirmed AVB. Despite patients being older and more comorbid than in 2007, ...",
+        "pmid": "43256892",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43256892/",
+        "doiUrl": "https://doi.org/10.1097/HC9.0000000000001096",
+        "url": "https://doi.org/10.1097/HC9.0000000000001096"
       }
     ]
   },
   "news": {
     "world": [
       {
-        "titleZh": "特朗普表示美国在袭击后“每天”与古巴对话",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“特朗普表示美国在袭击后“每天”与古巴对话”。核心要点：特朗普表示，马可·卢比奥正在与古巴人士进行“非常顺利的会谈”，但警告华盛顿的耐心并非无限。",
+        "titleZh": "该英文报道关注最新动态：Trump signs legislation to ban Chinese cars from US market...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Trump signs legislation to ban Chinese cars from US market...”。核心要点：该英文报道关注最新动态：The measure, one of the biggest motor industry actions by Washington...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 30 Dec 2026 07:34:28 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 31 Dec 2026 07:20:23 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "古巴的强烈反对导致美国和欧洲盟友之间的距离",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“古巴的强烈反对导致美国和欧洲盟友之间的距离”。核心要点：BBC 的汤姆·贝特曼 (Tom Bateman) 解释了联合国紧急会议如何拉开了美国与其欧洲盟友之间的距离。",
+        "titleZh": "该英文报道关注最新动态：New year ceasefire between Russia and Ukraine appears to be holding...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：New year ceasefire between Russia and Ukraine appears to be holding...”。核心要点：该英文报道关注最新动态：The truce, which is due to remain in place until the evening of 1 Ja...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 30 Dec 2026 01:33:11 GMT",
-        "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 31 Dec 2026 06:49:42 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "古巴人讲述了对美国袭击后可能发生的事情的焦虑和恐惧",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“古巴人讲述了对美国袭击后可能发生的事情的焦虑和恐惧”。核心要点：美国对哈瓦那造船厂的袭击让古巴人对接下来会发生什么感到不确定。",
+        "titleZh": "该英文报道关注最新动态：Woolworths says cyber-attack cost the Australian supermarket giant $647m...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Woolworths says cyber-attack cost the Australian supermarket giant $647m...”。核心要点：该英文报道关注最新动态：The retailer shut down its website earlier this month after hackers ...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 29 Dec 2026 21:34:32 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 31 Dec 2026 01:52:39 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "谷歌称尖端人工智能代码在圣诞节黑客攻击中被盗",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“谷歌称尖端人工智能代码在圣诞节黑客攻击中被盗”。核心要点：这次泄露加剧了与先进的新人工智能系统的兴起有关的网络攻击浪潮。",
+        "titleZh": "该英文报道关注最新动态：Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack...”。核心要点：该英文报道关注最新动态：The two potential presidential contenders have to balance Trump’s le...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 30 Dec 2026 03:43:45 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 30 Dec 2026 18:49:24 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "收养权活动家菲洛梅娜·李去世",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“收养权活动家菲洛梅娜·李去世”。核心要点：她对被迫放弃的儿子的寻找激发了奥斯卡提名电影《菲洛梅娜》的灵感，并导致了现实世界的变化。",
+        "titleZh": "该英文报道关注最新动态：Al Jazeera cameraman killed in drone strike on hotel in Sudan...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Al Jazeera cameraman killed in drone strike on hotel in Sudan...”。核心要点：该英文报道关注最新动态：Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid ...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 30 Dec 2026 05:07:00 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 31 Dec 2026 06:32:41 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
       {
-        "titleZh": "谷歌称尖端人工智能代码在圣诞节黑客攻击中被盗",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“谷歌称尖端人工智能代码在圣诞节黑客攻击中被盗”。核心要点：这次泄露加剧了与先进的新人工智能系统的兴起有关的网络攻击浪潮。",
+        "titleZh": "该英文报道关注最新动态：Trump signs legislation to ban Chinese cars from US market...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Trump signs legislation to ban Chinese cars from US market...”。核心要点：该英文报道关注最新动态：The measure, one of the biggest motor industry actions by Washington...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 30 Dec 2026 03:43:45 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 31 Dec 2026 07:20:23 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "世界末日？为什么一些专家感到担忧，而另一些专家则不然",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“世界末日？为什么一些专家感到担忧，而另一些专家则不然”。核心要点：2026 年出现了关于世界末日的世界末日预言。真正的威胁是什么？",
+        "titleZh": "该英文报道关注最新动态：Boss of Gucci owner apologises after saying they 'milk' big spenders like cows...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Boss of Gucci owner apologises after saying they 'milk' big spenders like cows...”。核心要点：该英文报道关注最新动态：Kering told media outlets the comments \"do not reflect the substance...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 30 Dec 2026 01:03:49 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 30 Dec 2026 16:27:31 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "折扣零售商 Poundstretcher 濒临破产边缘",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“折扣零售商 Poundstretcher 濒临破产边缘”。核心要点：随着继续努力寻找新的所有者，该公司现在有 10 个工作日的债权人喘息空间。",
+        "titleZh": "该英文报道关注最新动态：Rising costs and fears of blackouts: Inside the battle to keep Britain's lights ...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Rising costs and fears of blackouts: Inside the battle to keep Britain's lights ...”。核心要点：该英文报道关注最新动态：Questions are being raised about Britain's energy security and the s...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Tue, 29 Dec 2026 16:18:28 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 31 Dec 2026 00:07:05 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "印度最大的企业纠纷将于 2026 年公开",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“印度最大的企业纠纷将于 2026 年公开”。核心要点：印度最受尊敬的两家企业集团塔塔集团和 TVS 集团正在处理广为人知的董事会纠纷。",
+        "titleZh": "该英文报道关注最新动态：Woolworths says cyber-attack cost the Australian supermarket giant $647m...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Woolworths says cyber-attack cost the Australian supermarket giant $647m...”。核心要点：该英文报道关注最新动态：The retailer shut down its website earlier this month after hackers ...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 30 Dec 2026 01:40:10 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 31 Dec 2026 01:52:39 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "“我不是 10 号！” - 您退回圣诞礼物的权利",
-        "summaryZh": "这是一条金融市场新闻，重点围绕““我不是 10 号！” - 您退回圣诞礼物的权利”。核心要点：消费者拥有各种退货、换货或退款的权利，但商店在每年的这个时候往往会加倍努力。",
+        "titleZh": "该英文报道关注最新动态：Meta AI boss apologises for using slur and calling humans 'stupid' in leaked aud...",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Meta AI boss apologises for using slur and calling humans 'stupid' in leaked aud...”。核心要点：该英文报道关注最新动态：Alexandr Wang apologised for his language and said his comments had ...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Mon, 28 Dec 2026 09:25:52 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Wed, 30 Dec 2026 15:32:19 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
