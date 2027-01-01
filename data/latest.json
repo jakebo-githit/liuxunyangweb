@@ -1,106 +1,119 @@
 {
-  "updatedAt": "2026-12-31T07:59:09.926Z",
+  "updatedAt": "2027-01-01T08:15:53.641Z",
   "topics": {
     "htn_kidney": [],
     "portal_hypertension": [
       {
-        "title": "Acute variceal bleeding in the UK: Contemporary management and outcomes from a nationwide audit.",
-        "journal": "Hepatology communications",
-        "pubDate": "2027 Jan 1",
+        "title": "Impact of Sex and Age on Diagnostic and Prognostic Utility of Spleen and Liver Stiffness-Based Models for CSPH.",
+        "journal": "Liver international : official journal of the International Association for the Study of the Liver",
+        "pubDate": "2027 Feb",
         "studyType": "Journal Article / Multicenter Study",
-        "authors": "Nigam GB, Marjot T, Goodwin SW",
-        "zhSummary": "该文聚焦门静脉高压症，属于多中心临床研究（样本量约为 4279）。核心观点：该英文报道关注最新动态：While outcomes have improved with standardization of care, real-world data on ad... 临床提示：该英文报道关注最新动态：Acute variceal bleeding (AVB) remains a life-threatening complication of portal ...",
-        "abstract": "Acute variceal bleeding (AVB) remains a life-threatening complication of portal hypertension. While outcomes have improved with standardization of care, real-world data on adherence to best practice remain limited. We conducted a prospective, multicenter audit across 147 UK hospitals, capturing clinical, endoscopic, and organizational data for all acute upper gastrointestinal bleeding (AUGIB) presentations over an 8-week period in 2022. AVB management and outcomes were analyzed by liver disease etiology and hospital type and compared with a 2007 UK national audit. Of 4279 patients undergoing endoscopy, 418 (10%) had confirmed AVB. Despite patients being older and more comorbid than in 2007, ...",
-        "pmid": "43256892",
-        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43256892/",
-        "doiUrl": "https://doi.org/10.1097/HC9.0000000000001096",
-        "url": "https://doi.org/10.1097/HC9.0000000000001096"
+        "authors": "Höfinger P, Fortea JI, Turon F",
+        "zhSummary": "该文聚焦门静脉高压症，属于多中心临床研究。核心观点：该英文报道关注最新动态：Clinically significant portal hypertension (CSPH) drives hepatic decompensation ... 临床提示：该英文报道关注最新动态：Liver stiffness measurement (LSM) and spleen stiffness measurement (SSM) by vibr...",
+        "abstract": "Clinically significant portal hypertension (CSPH) drives hepatic decompensation in patients with compensated advanced chronic liver disease (cACLD). Liver stiffness measurement (LSM) and spleen stiffness measurement (SSM) by vibration-controlled transient elastography (VCTE) and derived criteria/models are recommended non-invasive tests (NITs) for CSPH. Notably, the impact of self-reported sex has only been evaluated for LSM-based models, while the impact of age on the diagnostic and prognostic performance of CSPH-NITs has yet to be investigated. 407 outpatients with cACLD/Child-Turcotte-Pugh A who underwent paired VCTE/hepatic venous pressure gradient (HVPG) measurement at 16 participating ...",
+        "pmid": "43262067",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43262067/",
+        "doiUrl": "https://doi.org/10.1111/liv.71062",
+        "url": "https://doi.org/10.1111/liv.71062"
+      },
+      {
+        "title": "ACR Appropriateness Criteria® Chronic Liver Disease: 2026 Update.",
+        "journal": "Journal of the American College of Radiology : JACR",
+        "pubDate": "2027 Jan",
+        "studyType": "Journal Article / Practice Guideline / Review",
+        "authors": "Expert Panel on Gastrointestinal Imaging, Fung A, El Khouli RH",
+        "zhSummary": "该文聚焦门静脉高压症，属于综述研究。核心观点：该英文报道关注最新动态：Chronic liver disease, caused by a range of etiologies, can lead to progressive ... 临床提示：该英文报道关注最新动态：With cirrhosis and end-stage liver disease, complications include portal hyperte...",
+        "abstract": "Chronic liver disease, caused by a range of etiologies, can lead to progressive liver function deterioration, hepatic fibrosis, cirrhosis, and, ultimately, end-stage liver disease. With cirrhosis and end-stage liver disease, complications include portal hypertension, gastrointestinal hemorrhage, refractory ascites, hepatic encephalopathy, and primary hepatocellular carcinoma. Imaging plays an important role in the diagnosis, treatment response assessment, and surveillance of chronic liver disease, specifically of hepatic hemochromatosis, steatosis, and fibrosis, in an effort to prevent progression to cirrhosis. This document reviews the imaging modalities best suited for these clinical scena...",
+        "pmid": "43055695",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43055695/",
+        "doiUrl": "https://doi.org/10.1016/j.jacr.2026.10.007",
+        "url": "https://doi.org/10.1016/j.jacr.2026.10.007"
       }
     ]
   },
   "news": {
     "world": [
       {
-        "titleZh": "该英文报道关注最新动态：Trump signs legislation to ban Chinese cars from US market...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Trump signs legislation to ban Chinese cars from US market...”。核心要点：该英文报道关注最新动态：The measure, one of the biggest motor industry actions by Washington...",
+        "titleZh": "该英文报道关注最新动态：More than 30 dead and dozens missing in Kashmir avalanche that buried village...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：More than 30 dead and dozens missing in Kashmir avalanche that buried village...”。核心要点：该英文报道关注最新动态：The death toll is expected to go up as rescue operations at the remo...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 31 Dec 2026 07:20:23 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 01 Jan 2027 07:50:49 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：New year ceasefire between Russia and Ukraine appears to be holding...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：New year ceasefire between Russia and Ukraine appears to be holding...”。核心要点：该英文报道关注最新动态：The truce, which is due to remain in place until the evening of 1 Ja...",
+        "titleZh": "该英文报道关注最新动态：Trump raises US auto tariffs on Canada in trade war escalation...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Trump raises US auto tariffs on Canada in trade war escalation...”。核心要点：该英文报道关注最新动态：Experts say the levies could disrupt North America's automotive sect...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 31 Dec 2026 06:49:42 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 01 Jan 2027 04:10:27 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Woolworths says cyber-attack cost the Australian supermarket giant $647m...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Woolworths says cyber-attack cost the Australian supermarket giant $647m...”。核心要点：该英文报道关注最新动态：The retailer shut down its website earlier this month after hackers ...",
+        "titleZh": "该英文报道关注最新动态：'The toughest year for Cubans' - BBC reports from Havana...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：'The toughest year for Cubans' - BBC reports from Havana...”。核心要点：该英文报道关注最新动态：The BBC's Will Grant reports from the streets of Havana, Cuba, where...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 31 Dec 2026 01:52:39 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Thu, 31 Dec 2026 21:09:02 GMT",
+        "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack...”。核心要点：该英文报道关注最新动态：The two potential presidential contenders have to balance Trump’s le...",
+        "titleZh": "该英文报道关注最新动态：Trump says US working to get stranded Americans out of Cuba...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Trump says US working to get stranded Americans out of Cuba...”。核心要点：该英文报道关注最新动态：The US president said he had been briefed on Israeli intelligence th...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Wed, 30 Dec 2026 18:49:24 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 01 Jan 2027 07:43:07 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "titleZh": "该英文报道关注最新动态：Al Jazeera cameraman killed in drone strike on hotel in Sudan...",
-        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Al Jazeera cameraman killed in drone strike on hotel in Sudan...”。核心要点：该英文报道关注最新动态：Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid ...",
+        "titleZh": "该英文报道关注最新动态：Tornado hits LA as powerful storm upends California New Year celebrations...",
+        "summaryZh": "这是一条世界时事新闻，重点围绕“该英文报道关注最新动态：Tornado hits LA as powerful storm upends California New Year celebrations...”。核心要点：该英文报道关注最新动态：Southern California is bracing for continued excessive rainfall, hig...",
         "source": "BBC",
         "sourceLang": "English",
-        "publishedAt": "Thu, 31 Dec 2026 06:32:41 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+        "publishedAt": "Fri, 01 Jan 2027 02:52:11 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
       }
     ],
     "finance": [
       {
-        "titleZh": "该英文报道关注最新动态：Trump signs legislation to ban Chinese cars from US market...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Trump signs legislation to ban Chinese cars from US market...”。核心要点：该英文报道关注最新动态：The measure, one of the biggest motor industry actions by Washington...",
+        "titleZh": "特朗普在贸易战升级中提高美国对加拿大的汽车关税",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“特朗普在贸易战升级中提高美国对加拿大的汽车关税”。核心要点：专家表示，这些征税可能会扰乱北美汽车行业——该行业是仅次于中国的全球第二大汽车行业。",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Fri, 01 Jan 2027 04:10:27 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "美国为何禁止中国汽车？",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“美国为何禁止中国汽车？”。核心要点：中国汽车比美国制造的汽车更先进还是国家补贴使它们更便宜？",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Thu, 31 Dec 2026 15:16:36 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "从 Gucci 到 Lululemon：老板的错误如何损害企业",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“从 Gucci 到 Lululemon：老板的错误如何损害企业”。核心要点：公司领导人的错误言论可能会引发强烈抵制，而这种抵制需要时间才能消除。",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Thu, 31 Dec 2026 12:06:55 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "春季家庭能源费用预计将下降，但仅下降 1%",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“春季家庭能源费用预计将下降，但仅下降 1%”。核心要点：能源咨询公司 Cornwall Insight 预测，继 1 月份大幅上涨之后，成本仍将保持在高位。",
+        "source": "BBC",
+        "sourceLang": "English",
+        "publishedAt": "Thu, 31 Dec 2026 09:21:59 GMT",
+        "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "titleZh": "特朗普签署立法禁止中国汽车进入美国市场",
+        "summaryZh": "这是一条金融市场新闻，重点围绕“特朗普签署立法禁止中国汽车进入美国市场”。核心要点：这项措施是华盛顿几十年来最大的汽车行业行动之一，是出于对国家安全和就业的担忧而采取的。",
         "source": "BBC",
         "sourceLang": "English",
         "publishedAt": "Thu, 31 Dec 2026 07:20:23 GMT",
         "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "该英文报道关注最新动态：Boss of Gucci owner apologises after saying they 'milk' big spenders like cows...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Boss of Gucci owner apologises after saying they 'milk' big spenders like cows...”。核心要点：该英文报道关注最新动态：Kering told media outlets the comments \"do not reflect the substance...",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Wed, 30 Dec 2026 16:27:31 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "该英文报道关注最新动态：Rising costs and fears of blackouts: Inside the battle to keep Britain's lights ...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Rising costs and fears of blackouts: Inside the battle to keep Britain's lights ...”。核心要点：该英文报道关注最新动态：Questions are being raised about Britain's energy security and the s...",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Thu, 31 Dec 2026 00:07:05 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "该英文报道关注最新动态：Woolworths says cyber-attack cost the Australian supermarket giant $647m...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Woolworths says cyber-attack cost the Australian supermarket giant $647m...”。核心要点：该英文报道关注最新动态：The retailer shut down its website earlier this month after hackers ...",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Thu, 31 Dec 2026 01:52:39 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "titleZh": "该英文报道关注最新动态：Meta AI boss apologises for using slur and calling humans 'stupid' in leaked aud...",
-        "summaryZh": "这是一条金融市场新闻，重点围绕“该英文报道关注最新动态：Meta AI boss apologises for using slur and calling humans 'stupid' in leaked aud...”。核心要点：该英文报道关注最新动态：Alexandr Wang apologised for his language and said his comments had ...",
-        "source": "BBC",
-        "sourceLang": "English",
-        "publishedAt": "Wed, 30 Dec 2026 15:32:19 GMT",
-        "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
       }
     ]
   }
